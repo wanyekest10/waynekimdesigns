@@ -29,7 +29,7 @@ facts:
 
 ## The question
 
-The LA River fed the Tongva long before a 1938 flood got it poured into a concrete channel. For years people didn't even count it as a river. In 2010 the EPA ruled it navigable, kayak tours began the next summer, and now two stretches open to paddlers each summer: two miles in the Sepulveda Basin and two and a half through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">LA Times</a>).
+The LA River fed the Tongva long before a 1938 flood got it poured into a concrete channel. For years people didn't even count it as a river. In 2010 the EPA ruled it navigable, kayak tours began the next summer, and now two stretches open to paddlers each summer: two miles in the Sepulveda Basin and two and a half through Elysian Valley. The <a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">LA Times photos</a> show what paddling it looks like: rapids, rocks, and tall reeds a few minutes from downtown.
 
 At the Elysian Valley put-in, a kayaker decides whether to go by looking at the water. I wanted to give them a way to ask: text a turtle floating at the launch, and it texts back what the river is doing. Before any of that, something has to live in the water. That housing is what I modeled.
 
