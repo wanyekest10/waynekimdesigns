@@ -103,7 +103,7 @@ My first mass check said 188 g, because every part was still set to the density 
 
 ## Where it could go
 
-The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calmer there, so it's a good place to see whether the sensors collect useful data and whether people actually care what the river reports, before trying it in a storm. Nothing past the housing is built yet.
+The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calmer there, so it's a good place to see whether the sensors collect useful data and whether people actually care what the river reports, before trying it in a storm. Past LA, the same housing could sit near river surf waves like the Eisbach in Munich or the Bend Whitewater Park in Oregon, where the wave changes with the flow and surfers watch the river level closely. Nothing past the housing is built yet.
 
 <div class="cols3">
   <div><h4>1. Sense</h4><p>A gyroscope for how much the buoy rocks and a distance sensor for water level. Later, maybe a temperature probe through a sealed port.</p></div>
