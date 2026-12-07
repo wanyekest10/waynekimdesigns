@@ -4,7 +4,7 @@ slug: turtle-buoy
 headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, built as the base for a river sensor."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
-order: 4.5
+order: 1.5
 featured: true
 label: "CAD"
 summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
