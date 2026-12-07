@@ -26,7 +26,7 @@ facts:
   - { label: "Role", value: "Designer, solo" }
   - { label: "Duration", value: "1 weekend, Dec 2026" }
   - { label: "SolidWorks", value: "Revolve · Global Variables · Revolved Cut · Split Line · Cosmetic Thread · Assembly · Interference Detection · Mass Properties · Override Mass · Section View · Drawings" }
-  - { label: "Parts", value: "Bottom shell · Dome · 99.5 × 3 mm O-ring · Tray · Arduino MKR WiFi 1010 · 2000 mAh LiPo · Ø36 × 4 mm steel disc" }
+  - { label: "Parts", value: "Bottom and top shell · O-ring · Tray · Arduino · LiPo battery · Steel disc" }
 ---
 
 ## Why I made it
