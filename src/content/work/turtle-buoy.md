@@ -4,9 +4,13 @@ slug: turtle-buoy
 headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, built as the base for a river sensor."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
+order: 4.5
+featured: false
 label: "CAD"
 summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
 hero: "/work/turtle-buoy-assets/closed.webp"
+card: "/work/turtle-buoy-assets/hero-loop-poster.webp"
+cardVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
 heroVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
 heroPoster: "/work/turtle-buoy-assets/hero-loop-poster.webp"
 heroAlt: "The closed turtle buoy floating in water in an isometric view, then a section plane sweeps in from the side to open it, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam"
