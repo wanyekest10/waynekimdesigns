@@ -20,7 +20,7 @@ skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
   - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
-  - { skill: "Interaction design", text: "Sketched ways the river could talk back: a text reply, a shell that glows, or open data for river groups" }
+  - { skill: "Interaction design", text: "Sketched ways the river could talk back: a text reply for kayakers or open data for river groups" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
   - { label: "Role", value: "Designer, solo" }
@@ -108,7 +108,7 @@ The first place I'd float one is the Elysian Valley stretch of the LA River, whe
 <div class="cols3">
   <div><h4>1. Sense</h4><p>A temperature probe through a sealed port, a gyroscope that feels how much the buoy rocks, and a distance sensor that tracks how high the water is.</p></div>
   <div><h4>2. Report</h4><p>Readings go out every few minutes over LoRa or cellular, since there's no WiFi on the river.</p></div>
-  <div><h4>3. Share</h4><p>A shell that glows a color you can read from the bank, a text reply for kayakers, or open data for river groups watching levels during storms.</p></div>
+  <div><h4>3. Share</h4><p>A text reply for kayakers at the put-in, or open data for river groups watching levels during storms.</p></div>
 </div>
 
 ## What I learned
