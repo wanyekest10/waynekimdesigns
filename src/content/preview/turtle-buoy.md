@@ -103,7 +103,7 @@ My first mass check said 188 g, because every part was still set to the density 
 
 ## Where it could go
 
-The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calm there, so it's a good place to test the sensors and see whether people care what the river reports. Later it could sit by river surf waves like the Eisbach in Munich or Bend, Oregon, where the wave depends on the flow.
+The first place I'd float one is the Elysian Valley stretch of the LA River, where <a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">kayakers launch each summer</a>. The water is calm there, so it's a good place to test the sensors and see whether people care what the river reports. Later it could sit by river surf waves like the <a href="https://www.muenchen.de/en/sights/eisbach-surferwelle" target="_blank" rel="noopener">Eisbach in Munich</a> or <a href="https://bendparksandrec.org/bend-whitewater-park/" target="_blank" rel="noopener">Bend, Oregon</a>, where the wave depends on the flow.
 
 <div class="cols3">
   <div><h4>1. Sense</h4><p>A gyroscope for how rough the water is, a distance sensor for water level.</p></div>
