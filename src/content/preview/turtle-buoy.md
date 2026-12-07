@@ -33,7 +33,7 @@ facts:
 
 I wanted to use what I learned in SolidWorks through the LACI Product Design Fellowship on a real problem, and I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. Most people still judge it just by looking at it.
 
-I surf, and I check Surfline and offshore buoy data before I paddle out. It changes what I decide to do. The river doesn't have anything like that. A sealed housing that floats upright is the first step, and once it's dry inside, a gyroscope could feel how rough the water is and a distance sensor could track how high it's rising.
+I surf, and I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a> before I paddle out. It changes what I decide to do. The river doesn't have anything like that. A sealed housing that floats upright is the first step, and once it's dry inside, a gyroscope could feel how rough the water is and a distance sensor could track how high it's rising.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
