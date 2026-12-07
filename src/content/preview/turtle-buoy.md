@@ -18,16 +18,20 @@ short:
   - { lead: "What I built.", text: "The hard part underneath: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Engineering, Interaction design]
 contributions:
-  - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, thin features, equations, split lines, cosmetic threads, drawings" }
+  - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
   - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
   - { skill: "Interaction design", text: "Framed the interaction: a paddler texts a number at the put-in and gets plain-language conditions back" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
   - { label: "Role", value: "Designer, solo" }
   - { label: "Duration", value: "1 weekend, Dec 2026" }
-  - { label: "SolidWorks", value: "Revolve · Revolve-Thin · Global Variables · Revolved Cut · Split Line · Cosmetic Thread · Assembly · Interference Detection · Mass Properties · Override Mass · Section View · Drawings" }
+  - { label: "SolidWorks", value: "Revolve · Global Variables · Revolved Cut · Split Line · Cosmetic Thread · Assembly · Interference Detection · Mass Properties · Override Mass · Section View · Drawings" }
   - { label: "Parts", value: "Bottom shell · Dome · 99.5 × 3 mm O-ring · Tray · Arduino MKR WiFi 1010 · 2000 mAh LiPo · Ø36 × 4 mm steel disc" }
 ---
+
+## Why I made it
+
+The CSWA program gave me a set of SolidWorks tools, and I wanted to use them on a real problem instead of a practice part. I chose a hard one for a first build: keeping electronics dry in water. The timing made it feel real. Forecasters expect this winter's El Niño to be one of the strongest on record, which means more rain and a faster, higher LA River.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
