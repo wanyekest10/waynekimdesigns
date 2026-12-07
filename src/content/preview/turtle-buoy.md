@@ -113,9 +113,8 @@ The first place I'd float one is the Elysian Valley stretch of the LA River, whe
 
 ## What I learned
 
-- **Equations make a design changeable.** Driving the groove from the O-ring size means a different O-ring is a one-number change, and the seal follows.
-- **A hard stop matters more than tight tolerances.** The flanges meeting flat set the squeeze every time the dome is closed, no matter how hard someone twists.
-- **One origin, no mates.** Sketching every part around the same origin and axis meant all seven parts dropped into the assembly already lined up.
+- **Practice parts hand you the numbers. Real parts make you choose them.** CSWA practice parts come fully dimensioned. On the buoy I had to pick every number myself, like how much to squeeze the O-ring and how heavy the ballast should be, and look up guidelines to back each one.
+- **The checks became the point.** On the exam, interference detection and mass properties are questions with one right answer. Here they told me whether the seal would hold and whether the buoy would float upright.
 - **Check your defaults.** Mass properties said 188 g until I set real materials. The model is only as honest as its inputs.
 
 ## Where the APC can help
