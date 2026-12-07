@@ -1,7 +1,7 @@
 ---
 title: Turtle Buoy
 slug: turtle-buoy
-headline: "A sealed, floating housing for an Arduino, modeled in SolidWorks as the first step toward a turtle buoy you can text about the LA River."
+headline: "A turtle-shaped buoy for the LA River that keeps electronics dry and floats upright: a foundation for sensing what the river is doing."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 label: "CAD"
@@ -14,13 +14,13 @@ jumps:
   - { label: "Skip to why the LA River", to: "why-river" }
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
-  - { lead: "The question.", text: "What if paddlers could text the LA River to ask how it's doing?" }
+  - { lead: "The question.", text: "What if the LA River could tell you how it's doing?" }
   - { lead: "What I built.", text: "The hard part underneath: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
   - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
-  - { skill: "Interaction design", text: "Framed the interaction: a paddler texts a number at the put-in and gets plain-language conditions back" }
+  - { skill: "Interaction design", text: "Sketched ways the river could talk back: a text reply, a shell that glows, or open data for river groups" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
   - { label: "Role", value: "Designer, solo" }
@@ -31,7 +31,7 @@ facts:
 
 ## Why I made it
 
-The CSWA program gave me a set of SolidWorks tools, and I wanted to use them on a real problem instead of a practice part. I chose a hard one for a first build: keeping electronics dry in water. The timing made it feel real. Forecasters expect this winter's El Niño to be one of the strongest on record, which means more rain and a faster, higher LA River.
+The CSWA program gave me a set of SolidWorks tools, and I wanted to use them on a real problem. I chose one: keeping electronics dry in water. The timing made it feel real. Forecasters expect this winter's El Niño to be one of the strongest on record, which means more rain and a faster, higher LA River.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
@@ -101,16 +101,16 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 ## Why the LA River
 
-Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: text a turtle floating at the put-in, and it texts back what the river is doing.
+Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: a turtle floating at the put-in that senses the water and shares what it finds.
 
 ### How it would work
 
-Nothing here is built yet. v1 is the housing that would make it possible.
+Nothing here is built yet. v1 is the dry, upright housing that every version below would need.
 
 <div class="cols3">
   <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
   <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
-  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words, something like "62°F and calm right now. The zone is open."</p></div>
+  <div><h4>3. It tells you</h4><p>A few ways it could talk back: a paddler texts a number posted at the put-in and gets plain words back, the shell glows a color you can read from the bank, or the readings go to river groups and researchers as open data.</p></div>
 </div>
 
 ## What I learned
@@ -131,4 +131,4 @@ LACI's Advanced Prototyping Center (APC) is where this would go next. v1 is a mo
   <div><h4>4. Float test</h4><p>Put the steel ballast in real water and check it floats upright where the model predicts: 250 g, center of mass 9 mm low.</p></div>
 </div>
 
-After that, the first sensor, a water temperature probe through a sealed gland, and the first text from the river.
+After that, the first sensor, a water temperature probe through a sealed gland, and the first reading from the river.
