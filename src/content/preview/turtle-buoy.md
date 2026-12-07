@@ -114,12 +114,12 @@ The first place I'd float one is the Elysian Valley stretch of the LA River, whe
 ## What I learned
 
 - **How O-rings actually work.** I didn't know much about them going in. The ring only seals if it's squeezed the right amount, so the groove has to be sized around it. That's why I drove the groove from the O-ring with equations.
-- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so they lined up in the assembly without me fighting mates.
+- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so mating them was simple: line up the front, top, and right planes, and each part drops into place.
 - **Mass properties, and checking the inputs.** It said 188 g until I set real materials and the real weights of the board and battery. Once those were right, it showed me where the center of mass was and how much steel I needed at the bottom.
 
 ## Where the APC can help
 
-LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now it's a model. The first experiment I'd run is small. Print the shells, dunk them to test the seal, and float the whole thing to see if the ballast works the way the model says.
+LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now it's a model, and I'd want the APC's advice on best practices for housing electronics outdoors in water, like handling condensation and sealing where cables come through. The first experiment I'd run is small. Print the shells, dunk them to test the seal, and float the whole thing to see if the ballast works the way the model says.
 
 <div class="cols3" style="grid-template-columns:1fr 1fr">
   <div><h4>1. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
