@@ -79,9 +79,9 @@ Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so t
 
 The first mass check said 188 g because every part defaulted to the density of water. With real materials, the real weights of the board and battery, and a 32 g steel ballast disc, the buoy weighs 250 g with its center of mass 9 mm below center. My hand calculation predicts it floats with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
 
-<figure class="medium">
-  <img src="/work/turtle-buoy-assets/mass-numbers.webp" alt="SolidWorks Mass Properties of the buoy: mass 250.25 grams, center of mass Y = -9.17 mm"/>
-  <figcaption>Mass Properties for the full assembly.</figcaption>
+<figure class="wide">
+  <img src="/work/turtle-buoy-assets/mass.webp" alt="SolidWorks Mass Properties dialog for the buoy assembly (250.25 grams, center of mass Y = -9.17 mm) next to the cutaway model showing the steel ballast disc at the bottom"/>
+  <figcaption>Mass Properties next to the cutaway. The steel disc at the bottom pulls the center of mass down.</figcaption>
 </figure>
 
 <div id="the-drawings" style="scroll-margin-top:88px"></div>
