@@ -33,7 +33,7 @@ facts:
 
 I wanted to put what I learned in the CSWA program to work on a real problem: keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, which means a faster, higher LA River that most people still judge just by looking at it.
 
-A sealed housing that floats upright is the first step. Inside it, a gyroscope could feel how rough the water is, a distance sensor could track how high it's rising, and a temperature probe could read the water itself.
+As a surfer, I check Surfline and offshore buoy data before I paddle out, so I know how much better decisions get when the water reports on itself. A sealed housing that floats upright is the first step toward that for the river. Inside it, a gyroscope could feel how rough the water is, a distance sensor could track how high it's rising, and a temperature probe could read the water itself.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
