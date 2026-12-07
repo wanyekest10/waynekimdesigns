@@ -15,7 +15,7 @@ jumps:
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
   - { lead: "The question.", text: "What if the LA River could tell you how it's doing?" }
-  - { lead: "What I built.", text: "The hard part underneath: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
+  - { lead: "What I built.", text: "The foundation: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
@@ -103,16 +103,16 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 ## Why the LA River
 
-Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: a turtle floating at the put-in that senses the water and shares what it finds.
+Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The idea: a turtle floating at the put-in that senses the water and shares what it finds.
 
 ### How it would work
 
 Nothing here is built yet. v1 is the dry, upright housing that every version below would need.
 
 <div class="cols3">
-  <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
+  <div><h4>1. The turtle senses</h4><p>A temperature probe through a sealed port, a gyroscope that feels how much the buoy rocks, and a distance sensor that tracks how high the water is.</p></div>
   <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
-  <div><h4>3. It tells you</h4><p>A few ways it could talk back: a paddler texts a number posted at the put-in and gets plain words back, the shell glows a color you can read from the bank, or the readings go to river groups and researchers as open data.</p></div>
+  <div><h4>3. It tells you</h4><p>A few ways it could talk back: a kayaker texts a number posted at the put-in and gets plain words back, the shell glows a color you can read from the bank, or the readings go to river groups and researchers as open data.</p></div>
 </div>
 
 ## What I learned
