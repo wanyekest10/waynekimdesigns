@@ -6,8 +6,8 @@ context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 order: 1.5
 featured: true
-label: "CAD"
-summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
+label: "CAD and waterproofing"
+summary: "A river buoy that keeps electronics dry."
 hero: "/work/turtle-buoy-assets/closed.webp"
 card: "/work/turtle-buoy-assets/hero-loop-poster.webp"
 cardVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
