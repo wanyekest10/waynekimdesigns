@@ -14,7 +14,7 @@ jumps:
   - { label: "Skip to where it could go", to: "why-river" }
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
-  - { lead: "The question.", text: "What if the LA River could tell you how it's doing?" }
+  - { lead: "The question.", text: "What if the LA River had its own buoys, like the ocean does?" }
   - { lead: "What I built.", text: "The foundation: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Engineering, Interaction design]
 contributions:
