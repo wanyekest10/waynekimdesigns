@@ -56,7 +56,7 @@ There are seven parts. I sketched each one around the same origin and revolved i
 
 ## How I built it
 
-The idea came from my blender cup. I can leave it upside down full of smoothie and it doesn't leak. The threads pull the lid down onto a gasket, and a ledge keeps it from going too far. I borrowed all of that.
+The idea came from my blender cup. I can leave it upside down full of smoothie and it doesn't leak. The threads pull the lid down onto a gasket, and a ledge keeps it from going too far.
 
 <figure class="pair">
   <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
