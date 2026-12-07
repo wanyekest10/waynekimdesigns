@@ -57,7 +57,7 @@ Nothing here is built yet. v1 is the housing that would make it possible.
 
 Seven parts, each sketched around one shared origin and revolved, so they drop into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring. The flanges meet flat as a hard stop. A drop-in tray holds the board, with the battery taped under its floor, so the electronics lift out as one piece.
 
-<figure class="v3d-fig wide">
+<figure class="v3d-fig">
   <div class="v3d" data-model="buoy" data-src="/work/turtle-buoy-assets/buoy.glb"><canvas aria-label="3D model of the turtle buoy. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
   <div class="v3d-ui">
     <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Buoy</button><button type="button" data-view="stack">All parts</button></div>
@@ -70,6 +70,18 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
   <img src="/work/turtle-buoy-assets/exploded.webp" alt="Linear exploded view of the seven parts: dome, Arduino, tray, battery, steel disc, O-ring, bottom shell"/>
   <figcaption>The seven parts in assembly order.</figcaption>
 </figure>
+
+## How I built it
+
+<figure class="quad">
+  <img src="/work/turtle-buoy-assets/shell-wire.webp" alt="Bottom shell wireframe with the flange and collar drawn as one L-shaped sketch"/>
+  <img src="/work/turtle-buoy-assets/dome-sketch.webp" alt="Dome sketch: a thin revolve arc plus the L-shaped flange dimensioned 44.3, 58 and 5"/>
+  <img src="/work/turtle-buoy-assets/tray.webp" alt="The tray as one closed 8-line profile being revolved"/>
+  <img src="/work/turtle-buoy-assets/threads.webp" alt="Shaded cosmetic threads inside the dome's thread ring"/>
+  <figcaption>Revolve and shell for the bottom, a thin revolve for the dome, one closed profile for the tray, and cosmetic threads. The real thread profile is a question for the APC.</figcaption>
+</figure>
+
+The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass and float numbers stay the same.
 
 ## Staying dry
 
@@ -94,18 +106,6 @@ The first mass check said 188 g because every part defaulted to the density of w
   <img src="/work/turtle-buoy-assets/mass-viz.webp" alt="Assembly Visualization ranking parts by mass: steel ballast 32 g, bottom shell 73 g, dome 66 g, battery 38 g"/>
   <figcaption>250 g total. Assembly Visualization shows where the weight sits.</figcaption>
 </figure>
-
-## How I built it
-
-<figure class="quad">
-  <img src="/work/turtle-buoy-assets/shell-wire.webp" alt="Bottom shell wireframe with the flange and collar drawn as one L-shaped sketch"/>
-  <img src="/work/turtle-buoy-assets/dome-sketch.webp" alt="Dome sketch: a thin revolve arc plus the L-shaped flange dimensioned 44.3, 58 and 5"/>
-  <img src="/work/turtle-buoy-assets/tray.webp" alt="The tray as one closed 8-line profile being revolved"/>
-  <img src="/work/turtle-buoy-assets/threads.webp" alt="Shaded cosmetic threads inside the dome's thread ring"/>
-  <figcaption>Revolve and shell for the bottom, a thin revolve for the dome, one closed profile for the tray, and cosmetic threads. The real thread profile is a question for the APC.</figcaption>
-</figure>
-
-The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass and float numbers stay the same.
 
 <div id="the-drawings" style="scroll-margin-top:88px"></div>
 
