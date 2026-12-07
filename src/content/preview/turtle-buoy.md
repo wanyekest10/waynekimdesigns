@@ -64,10 +64,14 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
   <figcaption>Drag to turn it. Slide to pull the parts apart in assembly order, and tap a part to name it.</figcaption>
 </figure>
 
-<figure class="pair">
+<figure class="medium">
   <img src="/work/turtle-buoy-assets/cutaway.webp" alt="3/4 cutaway of the turtle buoy: scute-pattern dome, Arduino on its tray, battery under the tray, steel ballast at the bottom, orange O-ring at the seam"/>
+  <figcaption>A cutaway in SolidWorks.</figcaption>
+</figure>
+
+<figure class="medium">
   <img src="/work/turtle-buoy-assets/exploded.webp" alt="Linear exploded view of the seven parts: dome, Arduino, tray, battery, steel disc, O-ring, bottom shell"/>
-  <figcaption>A cutaway in SolidWorks, and the parts in assembly order.</figcaption>
+  <figcaption>The seven parts in assembly order.</figcaption>
 </figure>
 
 ## Staying dry
