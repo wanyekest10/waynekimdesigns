@@ -63,12 +63,7 @@ The turtle shell came last: a hexagon and six spokes projected onto the dome wit
 
 ## Staying dry
 
-Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so the groove sizes itself from the O-ring. Interference detection then checks the result: the only overlap in the whole assembly is the O-ring against the dome.
-
-<div class="stats">
-  <div class="focal"><b>447 mm³</b><p>O-ring squeeze found by interference detection. My hand calculation said about 447.</p></div>
-  <div><b>2.25 × 4.2 mm</b><p>Groove depth and width, driven by equations.</p></div>
-</div>
+Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so the groove sizes itself from the O-ring. That works out to a groove 2.25 mm deep and 4.2 mm wide. Interference detection then checks the result: the only overlap in the whole assembly is the O-ring against the dome, 447 mm³, which matches my hand calculation.
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = 2.25, and groove_w = 4.20. Right: the groove sketch, whose width and depth are both driven by those equations."/>
@@ -82,12 +77,7 @@ Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so t
 
 ## Floating upright
 
-The first mass check said 188 g because every part defaulted to the density of water. With real materials, the real weights of the board and battery, and a steel ballast disc, my hand calculation predicts it floats with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
-
-<div class="stats">
-  <div class="focal"><b>250 g</b><p>Total mass, with a 32 g steel disc at the bottom.</p></div>
-  <div><b>−9 mm</b><p>Center of mass below the sphere's center, so it rights itself.</p></div>
-</div>
+The first mass check said 188 g because every part defaulted to the density of water. With real materials, the real weights of the board and battery, and a 32 g steel ballast disc, the buoy weighs 250 g with its center of mass 9 mm below center. My hand calculation predicts it floats with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
 
 <figure class="medium">
   <img src="/work/turtle-buoy-assets/mass-numbers.webp" alt="SolidWorks Mass Properties of the buoy: mass 250.25 grams, center of mass Y = -9.17 mm"/>
