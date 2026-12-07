@@ -32,8 +32,8 @@ facts:
 LA has two stretches of river people can paddle. At the Elysian Valley put-in, a kayaker decides whether to go by looking at the water. I wanted to give them a way to ask: text a turtle floating at the launch, and it texts back what the river is doing. Before any of that, something has to live in the water. That housing is what I modeled.
 
 <figure class="pair">
-  <img src="/work/turtle-buoy-assets/cup.webp" alt="My NutriBullet blender cup held up in front of the SolidWorks cutaway of the buoy"/>
-  <img src="/work/turtle-buoy-assets/cutaway.webp" alt="3/4 cutaway of the turtle buoy: scute-pattern dome, Arduino on its tray, battery under the tray, steel ballast at the bottom, orange O-ring at the seam"/>
+  <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
+  <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
   <figcaption>It started with my blender cup: threads pull the lid down, a gasket seals, a ledge stops it. The buoy uses all three.</figcaption>
 </figure>
 
@@ -43,10 +43,19 @@ LA has two stretches of river people can paddle. At the Elysian Valley put-in, a
 
 Seven parts, each sketched around one shared origin and revolved, so they drop into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring. The flanges meet flat as a hard stop. A drop-in tray holds the board, with the battery taped under its floor, so the electronics lift out as one piece.
 
-<figure class="pair portrait">
+<figure class="v3d-fig wide">
+  <div class="v3d" data-model="buoy" data-src="/work/turtle-buoy-assets/buoy.glb"><canvas aria-label="3D model of the turtle buoy. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
+  <div class="v3d-ui">
+    <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Buoy</button><button type="button" data-view="stack">All parts</button></div>
+    <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
+  </div>
+  <figcaption>Drag to turn it. Slide to pull the parts apart in assembly order, and tap a part to name it.</figcaption>
+</figure>
+
+<figure class="pair">
+  <img src="/work/turtle-buoy-assets/cutaway.webp" alt="3/4 cutaway of the turtle buoy: scute-pattern dome, Arduino on its tray, battery under the tray, steel ballast at the bottom, orange O-ring at the seam"/>
   <img src="/work/turtle-buoy-assets/exploded.webp" alt="Linear exploded view of the seven parts: dome, Arduino, tray, battery, steel disc, O-ring, bottom shell"/>
-  <img src="/work/turtle-buoy-assets/ballast.webp" alt="The ballast sketch: an 18 by 4 mm rectangle placed 43 mm below the origin, revolved into a disc"/>
-  <figcaption>The parts in assembly order, and the ballast sketch placed from the origin.</figcaption>
+  <figcaption>A cutaway in SolidWorks, and the parts in assembly order.</figcaption>
 </figure>
 
 ## Staying dry

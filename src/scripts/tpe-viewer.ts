@@ -31,7 +31,27 @@ const VIEWS: Record<string, { target: [number, number, number]; dir: [number, nu
   sensor: { target: [-15, -240, 68], dir: [-0.7, 0.35, 0.85], dist: 260 },
 };
 
+// Turtle Buoy: Y is up, sphere center at the origin. Parts lift straight up in assembly order.
+const BUOY_PARTS: Record<string, { label: string; explode: [number, number, number] }> = {
+  bottom: { label: 'Bottom shell, with the O-ring groove and thread collar', explode: [0, 0, 0] },
+  oring: { label: 'O-ring, 99.5 × 3 mm Buna-N', explode: [0, 30, 0] },
+  ballast: { label: 'Steel ballast disc, 32 g', explode: [0, 95, 0] },
+  lipo: { label: '2000 mAh LiPo, taped under the tray', explode: [0, 128, 0] },
+  tray: { label: 'Drop-in tray', explode: [0, 158, 0] },
+  board: { label: 'Arduino MKR WiFi 1010', explode: [0, 196, 0] },
+  dome: { label: 'Dome with turtle scutes, threads onto the collar', explode: [0, 232, 0] },
+};
+const BUOY_VIEWS: Record<string, { target: [number, number, number]; dir: [number, number, number]; dist: number }> = {
+  whole: { target: [0, 0, 0], dir: [0.75, 0.5, 1], dist: 420 },
+  stack: { target: [0, 120, 0], dir: [0.75, 0.3, 1], dist: 720 },
+};
+const CONFIGS: Record<string, { parts: typeof BUOY_PARTS; views: typeof BUOY_VIEWS }> = {
+  tpe: { parts: PARTS, views: VIEWS },
+  buoy: { parts: BUOY_PARTS, views: BUOY_VIEWS },
+};
+
 export function mount(root: HTMLElement) {
+  const cfg = CONFIGS[root.dataset.model ?? 'tpe'] ?? CONFIGS.tpe;
   const canvas = root.querySelector('canvas') as HTMLCanvasElement;
   const loading = root.querySelector('.v3d-load') as HTMLElement;
   const chip = root.querySelector('.v3d-part') as HTMLElement;
@@ -66,7 +86,7 @@ export function mount(root: HTMLElement) {
   // Camera moves ease between views.
   let tween: { from: THREE.Vector3; to: THREE.Vector3; tf: THREE.Vector3; tt: THREE.Vector3; t: number } | null = null;
   const goTo = (name: string, instant = false) => {
-    const v = VIEWS[name];
+    const v = cfg.views[name];
     const tt = new THREE.Vector3(...v.target);
     const to = tt.clone().add(new THREE.Vector3(...v.dir).normalize().multiplyScalar(v.dist));
     viewBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === name)));
@@ -88,7 +108,7 @@ export function mount(root: HTMLElement) {
 
   new GLTFLoader().load(root.dataset.src!, (gltf) => {
     gltf.scene.traverse((o) => {
-      const p = PARTS[o.name];
+      const p = cfg.parts[o.name];
       if (p && o !== gltf.scene) nodes.push({ obj: o, base: o.position.clone(), dir: new THREE.Vector3(...p.explode) });
       if ((o as THREE.Mesh).isMesh) {
         const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial;
@@ -113,8 +133,8 @@ export function mount(root: HTMLElement) {
     ray.setFromCamera(ptr, camera);
     const hit = ray.intersectObjects(nodes.map((n) => n.obj), true)[0];
     let o: THREE.Object3D | null = hit ? hit.object : null;
-    while (o && !PARTS[o.name]) o = o.parent;
-    if (o) { chip.textContent = PARTS[o.name].label; chip.hidden = false; } else chip.hidden = true;
+    while (o && !cfg.parts[o.name]) o = o.parent;
+    if (o) { chip.textContent = cfg.parts[o.name].label; chip.hidden = false; } else chip.hidden = true;
   };
   canvas.addEventListener('pointerdown', () => { downAt = performance.now(); });
   canvas.addEventListener('pointerup', (e) => { if (performance.now() - downAt < 250) pick(e); });
