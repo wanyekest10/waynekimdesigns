@@ -65,7 +65,7 @@ The idea came from my blender cup. I can leave it upside down full of smoothie a
   <figcaption>Bottom shell, dome, tray, and cosmetic threads. Each part is one sketch revolved around the same axis.</figcaption>
 </figure>
 
-I did the turtle shell last, late at night. It's a hexagon and six spokes projected onto the dome with split lines, then colored face by face. Getting the split lines to land on the outside of the dome took me a few tries. It doesn't add any material, so the mass didn't change.
+I did the turtle shell last. It's a hexagon and six spokes projected onto the dome with split lines, then colored face by face. Getting the split lines to land on the outside of the dome took me a few tries. It doesn't add any material, so the mass didn't change.
 
 ## Staying dry
 
