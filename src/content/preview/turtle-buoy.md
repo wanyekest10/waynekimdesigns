@@ -103,12 +103,12 @@ My first mass check said 188 g, because every part was still set to the density 
 
 ## Where it could go
 
-The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calmer there, so it's a good place to see whether the sensors collect useful data and whether people actually care what the river reports, before trying it in a storm. Past LA, the same housing could sit near river surf waves like the Eisbach in Munich or the Bend Whitewater Park in Oregon, where the wave changes with the flow and surfers watch the river level closely. Nothing past the housing is built yet.
+The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calm there, so it's a good place to test the sensors and see whether people care what the river reports. Later it could sit by river surf waves like the Eisbach in Munich or Bend, Oregon, where the wave depends on the flow.
 
 <div class="cols3">
-  <div><h4>1. Sense</h4><p>A gyroscope for how much the buoy rocks and a distance sensor for water level. Later, maybe a temperature probe through a sealed port.</p></div>
-  <div><h4>2. Report</h4><p>Readings go out every few minutes over LoRa or cellular, since there's no WiFi on the river.</p></div>
-  <div><h4>3. Share</h4><p>Maybe a text reply for kayakers at the put-in. Maybe open data for river groups watching levels during storms.</p></div>
+  <div><h4>1. Sense</h4><p>A gyroscope for how rough the water is, a distance sensor for water level.</p></div>
+  <div><h4>2. Report</h4><p>Readings every few minutes over LoRa or cellular.</p></div>
+  <div><h4>3. Share</h4><p>A text reply for kayakers, or open data for river groups during storms.</p></div>
 </div>
 
 ## What I learned
