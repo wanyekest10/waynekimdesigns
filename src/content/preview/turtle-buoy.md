@@ -99,24 +99,6 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: text a turtle floating at the put-in, and it texts back what the river is doing.
 
-<figure class="medium" aria-label="Schematic map of the Elysian Valley recreation zone: put-in at Rattlesnake Park on Fletcher Drive, the Taylor Yard bridge midway, and the take-out near the 5 freeway">
-<svg viewBox="0 0 900 600" role="img" aria-hidden="true" style="width:100%;height:auto;font-family:inherit;background:#F4F4F2;border-radius:6px">
-<path d="M 640 0 C 600 150, 470 210, 400 310 S 230 480, 150 600" fill="none" stroke="#DADAD6" stroke-width="16"/>
-<text x="560" y="40" font-size="22" fill="#6E6E6B">I-5</text>
-<path d="M 150 60 C 260 130, 330 200, 420 280 S 620 420, 760 560" fill="none" stroke="#7FA7C9" stroke-width="22" stroke-linecap="round"/>
-<text x="470" y="245" font-size="24" fill="#002BBA" transform="rotate(38 470 245)">Los Angeles River</text>
-<line x1="470" y1="290" x2="560" y2="360" stroke="#141414" stroke-width="6"/>
-<text x="580" y="350" font-size="22" fill="#141414">Taylor Yard bridge</text>
-<circle cx="176" cy="80" r="26" fill="#2E5034" stroke="#FFFFFF" stroke-width="5"/>
-<text x="220" y="72" font-size="26" fill="#141414" font-weight="500">Put-in, turtle #1</text>
-<text x="220" y="102" font-size="21" fill="#6E6E6B">Rattlesnake Park, Fletcher Dr</text>
-<circle cx="740" cy="540" r="14" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
-<text x="560" y="590" font-size="21" fill="#141414">Take-out near the 5</text>
-<text x="30" y="585" font-size="18" fill="#6E6E6B">Schematic, not to scale</text>
-</svg>
-<figcaption>The Elysian Valley stretch, about 2.5 miles. Turtle #1 sits where everyone launches.</figcaption>
-</figure>
-
 ### How it would work
 
 Nothing here is built yet. v1 is the housing that would make it possible.
