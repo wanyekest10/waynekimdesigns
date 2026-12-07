@@ -1,7 +1,7 @@
 ---
 title: Turtle Buoy
 slug: turtle-buoy
-headline: "A turtle-shaped buoy for the LA River that keeps electronics dry and floats upright: a foundation for sensing what the river is doing."
+headline: "A turtle-shaped buoy for the LA River that keeps electronics dry and floats upright. It's the base for a river sensor."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 label: "CAD"
@@ -15,7 +15,7 @@ jumps:
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
   - { lead: "The question.", text: "What if the LA River had its own buoys, like the ocean does?" }
-  - { lead: "What I built.", text: "The foundation: a sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
+  - { lead: "What I built.", text: "A sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
@@ -31,15 +31,15 @@ facts:
 
 ## Why I made it
 
-I wanted to put what I learned in the CSWA program to work on a real problem: keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, which means a faster, higher LA River that most people still judge just by looking at it.
+I wanted to use what I learned in the CSWA program on a real problem, and I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. Most people still judge it just by looking at it.
 
-As a surfer, I check Surfline and offshore buoy data before I paddle out, so I know how much better decisions get when the water reports on itself. A sealed housing that floats upright is the first step toward that for the river. Inside it, a gyroscope could feel how rough the water is, a distance sensor could track how high it's rising, and a temperature probe could read the water itself.
+I surf, and I check Surfline and offshore buoy data before I paddle out. It changes what I decide to do. The river doesn't have anything like that. A sealed housing that floats upright is the first step, and once it's dry inside, a gyroscope could feel how rough the water is and a distance sensor could track how high it's rising.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
 ## The model
 
-Seven parts, each sketched around one shared origin and revolved, so they drop into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring, and the flanges meet flat as a hard stop. A drop-in tray holds the board with the battery taped underneath, so the electronics lift out as one piece.
+There are seven parts. I sketched each one around the same origin and revolved it, so they dropped into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
 
 <figure class="v3d-fig wide">
   <div class="v3d" data-model="buoy" data-src="/work/turtle-buoy-assets/buoy.glb"><canvas aria-label="3D model of the turtle buoy. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
@@ -52,7 +52,7 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
 
 ## How I built it
 
-The idea came from my blender cup. It sits upside down full of smoothie and doesn't leak: threads pull the lid down, a gasket seals, and a ledge stops it. The buoy uses all three.
+The idea came from my blender cup. I can leave it upside down full of smoothie and it doesn't leak. The threads pull the lid down onto a gasket, and a ledge keeps it from going too far. I borrowed all of that.
 
 <figure class="pair">
   <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
@@ -65,11 +65,11 @@ The idea came from my blender cup. It sits upside down full of smoothie and does
   <figcaption>Bottom shell, dome, tray, and cosmetic threads. Each part is one sketch revolved around the same axis.</figcaption>
 </figure>
 
-The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass stays the same.
+I did the turtle shell last, late at night. It's a hexagon and six spokes projected onto the dome with split lines, then colored face by face. Getting the split lines to land on the outside of the dome took me a few tries. It doesn't add any material, so the mass didn't change.
 
 ## Staying dry
 
-Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so the groove sizes itself from the O-ring. That works out to a groove 2.25 mm deep and 4.2 mm wide. Interference detection then checks the result: the only overlap in the whole assembly is the O-ring against the dome, 447 mm³, which matches my hand calculation.
+Face seals want about 20 to 30 percent squeeze. I put that into global variables so the groove sizes itself off the O-ring, which came out to 2.25 mm deep and 4.2 mm wide. Then I ran interference detection. The only overlap in the whole assembly is the O-ring against the dome, 447 mm³, and that lines up with my hand calculation.
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = 2.25, and groove_w = 4.20. Right: the groove sketch, whose width and depth are both driven by those equations."/>
@@ -83,7 +83,7 @@ Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so t
 
 ## Floating upright
 
-The first mass check said 188 g because every part defaulted to the density of water. With real materials, the real weights of the board and battery, and a 32 g steel ballast disc, the buoy weighs 250 g with its center of mass 9 mm below center. My hand calculation predicts it floats with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
+My first mass check said 188 g, because every part was still set to the density of water. Once I set real materials, added the real weights of the board and battery, and put a 32 g steel disc at the bottom, it came to 250 g with the center of mass 9 mm below center. By my hand calculation it should float with the seam just above the water and right itself if it tips. I haven't tested that in real water yet, and that's where I'd want the APC's help.
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/mass.webp" alt="SolidWorks Mass Properties dialog for the buoy assembly (250.25 grams, center of mass Y = -9.17 mm) next to the cutaway model showing the steel ballast disc at the bottom"/>
@@ -103,23 +103,23 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 ## Where it could go
 
-The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). It's a calmer place to test: I could see how well the sensors collect data and how people actually engage with what the river reports, before it faces a storm. Nothing past the housing is built yet, but every version would start from it.
+The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The water is calmer there, so it's a good place to see whether the sensors collect useful data and whether people actually care what the river reports, before trying it in a storm. Nothing past the housing is built yet.
 
 <div class="cols3">
-  <div><h4>1. Sense</h4><p>A temperature probe through a sealed port, a gyroscope that feels how much the buoy rocks, and a distance sensor that tracks how high the water is.</p></div>
+  <div><h4>1. Sense</h4><p>A gyroscope for how much the buoy rocks and a distance sensor for water level. Later, maybe a temperature probe through a sealed port.</p></div>
   <div><h4>2. Report</h4><p>Readings go out every few minutes over LoRa or cellular, since there's no WiFi on the river.</p></div>
-  <div><h4>3. Share</h4><p>A text reply for kayakers at the put-in, or open data for river groups watching levels during storms.</p></div>
+  <div><h4>3. Share</h4><p>Maybe a text reply for kayakers at the put-in. Maybe open data for river groups watching levels during storms.</p></div>
 </div>
 
 ## What I learned
 
-- **Practice parts hand you the numbers. Real parts make you choose them.** CSWA practice parts come fully dimensioned. On the buoy I had to pick every number myself, like how much to squeeze the O-ring and how heavy the ballast should be, and look up guidelines to back each one.
-- **The checks became the point.** On the exam, interference detection and mass properties are questions with one right answer. Here they told me whether the seal would hold and whether the buoy would float upright.
-- **Check your defaults.** Mass properties said 188 g until I set real materials. The model is only as honest as its inputs.
+- **Nobody gives you the dimensions.** CSWA practice parts come fully dimensioned. On the buoy I had to pick every number myself, like how much to squeeze the O-ring and how heavy the ballast should be, and look things up to back them.
+- **Interference detection and mass properties stopped being exam questions.** On the test they have one right answer. Here they were how I found out whether the seal would hold and whether it would float upright.
+- **Check your defaults.** Mass properties said 188 g until I set real materials. It's an easy thing to miss.
 
 ## Where the APC can help
 
-LACI's Advanced Prototyping Center (APC) is where this would go next. v1 is a model. To turn it into something that floats in the river, I'd start with one small experiment: print the shells, dunk-test the seal, and float-test the ballast against the model's prediction.
+LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now it's a model. The first experiment I'd run is small. Print the shells, dunk them to test the seal, and float the whole thing to see if the ballast works the way the model says.
 
 <div class="cols3" style="grid-template-columns:1fr 1fr">
   <div><h4>1. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
@@ -128,4 +128,4 @@ LACI's Advanced Prototyping Center (APC) is where this would go next. v1 is a mo
   <div><h4>4. Float test</h4><p>Put the steel ballast in real water and check it floats upright where the model predicts: 250 g, center of mass 9 mm low.</p></div>
 </div>
 
-After that, the first sensor, a water temperature probe through a sealed gland, and the first reading from the river.
+After that I'd add the first sensor and get the first reading from the river.
