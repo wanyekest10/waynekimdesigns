@@ -31,11 +31,9 @@ facts:
 
 ## Why I made it
 
-The CSWA program gave me a set of SolidWorks tools, and I wanted to use them on a real problem instead of a practice part. I chose to explore how to keep electronics dry in water, because almost anything you'd want to learn about a river starts with a sensor that can survive being in it.
+I wanted to put what I learned in the CSWA program to work on a real problem: keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, which means a faster, higher LA River that most people still judge just by looking at it.
 
-The timing made it feel real. Forecasters expect this winter's El Niño to be one of the strongest on record, which means more rain and a faster, higher LA River. Much of the year the river is calm enough to kayak, but after a storm the concrete channel can fill fast. Right now, most people judge it just by looking at it.
-
-A sealed housing that floats upright opens that up. Inside it, a gyroscope could feel how rough the water is, a distance sensor could track how high it's rising, and a temperature probe could read the water itself. That helps kayakers deciding whether to launch, river groups watching conditions over time, and anyone near the banks when a storm rolls in.
+A sealed housing that floats upright is the first step. Inside it, a gyroscope could feel how rough the water is, a distance sensor could track how high it's rising, and a temperature probe could read the water itself.
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
