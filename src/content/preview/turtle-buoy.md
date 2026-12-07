@@ -7,7 +7,9 @@ year: "2026"
 label: "CAD"
 summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
 hero: "/work/turtle-buoy-assets/closed.webp"
-heroAlt: "The turtle buoy modeled in SolidWorks: a 100 mm sphere with a green scute-pattern dome and a sand-colored flange at the seam"
+heroVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
+heroPoster: "/work/turtle-buoy-assets/hero-loop-poster.webp"
+heroAlt: "The turtle buoy cut in half, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam, then turning to show the closed shell with its green turtle scutes"
 jumps:
   - { label: "Skip to the model", to: "the-model" }
   - { label: "Skip to the drawings", to: "the-drawings" }
