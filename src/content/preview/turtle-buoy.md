@@ -51,13 +51,11 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
 
 ## Staying dry
 
-Face seals want 20 to 30 percent squeeze. I wrote that as global variables so the groove sizes itself from the O-ring: 2.25 mm deep, 4.2 mm wide. Linking the dimension snapped the sketch from 2.79 to 2.25. Interference detection then found one overlap in the whole assembly, O-ring against dome, 447 mm³. My hand calculation said about 447.
+Face seals want 20 to 30 percent squeeze. I wrote that as global variables so the groove sizes itself from the O-ring: 2.25 mm deep, 4.2 mm wide. Interference detection then found one overlap in the whole assembly, O-ring against dome, 447 mm³. My hand calculation said about 447.
 
-<figure class="trio row">
-  <img src="/work/turtle-buoy-assets/globals.webp" alt="SolidWorks Global Variables: oring_cs 3, squeeze 0.25, groove_d 2.25, groove_w 4.20"/>
-  <img src="/work/turtle-buoy-assets/groove-279.webp" alt="The groove sketch before linking: depth reads 2.79 while typing groove_d"/>
-  <img src="/work/turtle-buoy-assets/groove-225.webp" alt="The groove sketch after linking: 4.20 wide and 2.25 deep, both driven by equations"/>
-  <figcaption>Equations drive the groove. Change the O-ring and the seal updates.</figcaption>
+<figure class="wide">
+  <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = oring_cs times (1 minus squeeze) = 2.25, and groove_w = 1.4 times oring_cs = 4.20. Right: the groove sketch, whose 4.20 width and 2.25 depth are both marked with a sigma, meaning they are driven by those equations."/>
+  <figcaption>Four variables (left) drive the groove sketch (right). A 3 mm O-ring at 25% squeeze gives a groove 2.25 deep and 4.2 wide. Change the O-ring and the groove resizes.</figcaption>
 </figure>
 
 <figure class="wide">
