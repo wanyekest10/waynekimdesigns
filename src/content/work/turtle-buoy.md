@@ -111,11 +111,18 @@ Others are already doing parts of this. In New York, <a href="https://www.floodn
 
 I'd start on the Elysian Valley stretch of the LA River, where <a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">kayakers launch each summer</a>. The water is calm there, so it's a good place to test the sensors and see whether people care what the river reports. Later it could sit by river surf waves like the <a href="https://www.muenchen.de/en/sights/eisbach-surferwelle" target="_blank" rel="noopener">Eisbach in Munich</a> or <a href="https://bendparksandrec.org/bend-whitewater-park/" target="_blank" rel="noopener">Bend, Oregon</a>, where the wave depends on the flow.
 
-<div class="cols3">
-  <div><h4>1. Sense</h4><p>A gyroscope for how rough the water is, a distance sensor for water level.</p></div>
-  <div><h4>2. Report</h4><p>Readings every few minutes over LoRa or cellular.</p></div>
-  <div><h4>3. Share</h4><p>A text reply for kayakers and river surfers, or open data for river groups during storms.</p></div>
+### One shell, different insides
+
+The shell, seal, and ballast stay the same. What goes inside depends on who it's for.
+
+<div class="cols3" style="grid-template-columns:1fr 1fr">
+  <div><h4>Paddle buoy</h4><p><b>For kayakers.</b> Is it cold? Is it rough? A temperature probe and a motion sensor.</p></div>
+  <div><h4>Wave buoy</h4><p><b>For river surfers.</b> Is the wave working? Flow readings, paired with a nearby gauge.</p></div>
+  <div><h4>Storm buoy</h4><p><b>For people near the banks.</b> Is the river rising? Paired with a level sensor mounted on a bridge.</p></div>
+  <div><h4>River health buoy</h4><p><b>For river groups.</b> Is the water clean? Turbidity and conductivity sensors.</p></div>
 </div>
+
+Every version also carries a humidity sensor inside the shell, to answer one more question: is it still dry? Readings would go out every few minutes over LoRa or cellular.
 
 ## What I learned
 
