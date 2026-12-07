@@ -11,7 +11,7 @@ heroVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
 heroPoster: "/work/turtle-buoy-assets/hero-loop-poster.webp"
 heroAlt: "The closed turtle buoy floating in water in an isometric view, then a section plane sweeps in from the side to open it, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam"
 jumps:
-  - { label: "Skip to the model", to: "the-model" }
+  - { label: "Skip to why the LA River", to: "why-river" }
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
   - { lead: "The question.", text: "What if paddlers could text the LA River to ask how it's doing?" }
@@ -28,28 +28,6 @@ facts:
   - { label: "SolidWorks", value: "Revolve · Revolve-Thin · Global Variables · Revolved Cut · Split Line · Cosmetic Thread · Assembly · Interference Detection · Mass Properties · Override Mass · Section View · Drawings" }
   - { label: "Parts", value: "Bottom shell · Dome · 99.5 × 3 mm O-ring · Tray · Arduino MKR WiFi 1010 · 2000 mAh LiPo · Ø36 × 4 mm steel disc" }
 ---
-
-## The question
-
-The LA River fed the Tongva long before a 1938 flood got it poured into a concrete channel. For years people didn't even count it as a river. In 2010 the EPA ruled it navigable, kayak tours began the next summer, and now two stretches open to paddlers each summer: two miles in the Sepulveda Basin and two and a half through Elysian Valley. The <a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">LA Times photos</a> show what paddling it looks like: rapids, rocks, and tall reeds a few minutes from downtown.
-
-At the Elysian Valley put-in, a kayaker decides whether to go by looking at the water. I wanted to give them a way to ask: text a turtle floating at the launch, and it texts back what the river is doing. Before any of that, something has to live in the water. That housing is what I modeled.
-
-<figure class="pair">
-  <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
-  <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
-  <figcaption>It started with my blender cup: threads pull the lid down, a gasket seals, a ledge stops it. The buoy uses all three.</figcaption>
-</figure>
-
-## How it would work
-
-Nothing here is built yet. v1 is the housing that would make it possible.
-
-<div class="cols3">
-  <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
-  <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
-  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words, something like "62°F and calm right now. The zone is open."</p></div>
-</div>
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
@@ -72,6 +50,12 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
 </figure>
 
 ## How I built it
+
+<figure class="pair">
+  <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
+  <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
+  <figcaption>It started with my blender cup: threads pull the lid down, a gasket seals, a ledge stops it. The buoy uses all three.</figcaption>
+</figure>
 
 <figure class="quad">
   <img src="/work/turtle-buoy-assets/shell-wire.webp" alt="Bottom shell wireframe with the flange and collar drawn as one L-shaped sketch"/>
@@ -115,6 +99,22 @@ The first mass check said 188 g because every part defaulted to the density of w
   <img src="/work/turtle-buoy-assets/drawing-1.webp" alt="Drawing sheet 1: front view, Section A-A, and a 4:1 detail of the O-ring groove with 4.2 and 2.25 dimensions"/>
   <figcaption>How it seals: front view, Section A-A, and a 4:1 detail of the O-ring groove. Laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
 </figure>
+
+<div id="why-river" style="scroll-margin-top:88px"></div>
+
+## Why the LA River
+
+Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: text a turtle floating at the put-in, and it texts back what the river is doing.
+
+### How it would work
+
+Nothing here is built yet. v1 is the housing that would make it possible.
+
+<div class="cols3">
+  <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
+  <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
+  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words, something like "62°F and calm right now. The zone is open."</p></div>
+</div>
 
 ## What I learned
 
