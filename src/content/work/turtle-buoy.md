@@ -20,10 +20,10 @@ jumps:
 short:
   - { lead: "The question.", text: "What if the LA River had its own buoys, like the ocean does?" }
   - { lead: "What I built.", text: "A sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
-skills: [CAD, Engineering, Interaction design]
+skills: [CAD, Seal and ballast, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, equations, split lines, cosmetic threads, drawings" }
-  - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
+  - { skill: "Seal and ballast", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
   - { skill: "Interaction design", text: "Sketched ways the river could talk back: a text reply for kayakers or open data for river groups" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
