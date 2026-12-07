@@ -31,7 +31,7 @@ facts:
 
 ## Why I made it
 
-I wanted to use what I learned in the CSWA program on a real problem, and I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. Most people still judge it just by looking at it.
+I wanted to use what I learned in SolidWorks through the LACI Product Design Fellowship on a real problem, and I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. Most people still judge it just by looking at it.
 
 I surf, and I check Surfline and offshore buoy data before I paddle out. It changes what I decide to do. The river doesn't have anything like that. A sealed housing that floats upright is the first step, and once it's dry inside, a gyroscope could feel how rough the water is and a distance sensor could track how high it's rising.
 
