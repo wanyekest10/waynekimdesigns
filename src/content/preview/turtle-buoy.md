@@ -113,9 +113,9 @@ The first place I'd float one is the Elysian Valley stretch of the LA River, whe
 
 ## What I learned
 
-- **Nobody gives you the dimensions.** CSWA practice parts come fully dimensioned. On the buoy I had to pick every number myself, like how much to squeeze the O-ring and how heavy the ballast should be, and look things up to back them.
-- **Interference detection and mass properties stopped being exam questions.** On the test they have one right answer. Here they were how I found out whether the seal would hold and whether it would float upright.
-- **Check your defaults.** Mass properties said 188 g until I set real materials. It's an easy thing to miss.
+- **How O-rings actually work.** I didn't know much about them going in. The ring only seals if it's squeezed the right amount, so the groove has to be sized around it. That's why I drove the groove from the O-ring with equations.
+- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so they lined up in the assembly without me fighting mates.
+- **Mass properties, and checking the inputs.** It said 188 g until I set real materials and the real weights of the board and battery. Once those were right, it showed me where the center of mass was and how much steel I needed at the bottom.
 
 ## Where the APC can help
 
