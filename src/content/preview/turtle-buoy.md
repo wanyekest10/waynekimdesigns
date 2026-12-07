@@ -1,7 +1,7 @@
 ---
 title: Turtle Buoy
 slug: turtle-buoy
-headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, built as the base for an LA River sensor."
+headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, built as the base for a river sensor."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 label: "CAD"
