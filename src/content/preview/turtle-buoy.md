@@ -18,7 +18,7 @@ skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, thin features, equations, split lines, cosmetic threads, drawings" }
   - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
-  - { skill: "Interaction design", text: "Framed the buoy as a river you can text, starting with paddlers in Elysian Valley" }
+  - { skill: "Interaction design", text: "Designed how it would talk: a paddler texts a number, the turtle answers with water temperature, motion, and whether the zone is open" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
   - { label: "Role", value: "Designer, solo" }
@@ -38,6 +38,16 @@ At the Elysian Valley put-in, a kayaker decides whether to go by looking at the 
   <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
   <figcaption>It started with my blender cup: threads pull the lid down, a gasket seals, a ledge stops it. The buoy uses all three.</figcaption>
 </figure>
+
+## How it would work
+
+Nothing here is built yet. v1 is the housing that would make it possible.
+
+<div class="cols3">
+  <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
+  <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
+  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words: "62°F and calm right now. The zone is open."</p></div>
+</div>
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
