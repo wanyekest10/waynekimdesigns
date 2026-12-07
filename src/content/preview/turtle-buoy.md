@@ -107,6 +107,15 @@ The turtle shell came last: a hexagon and six spokes projected onto the dome wit
   <figcaption>How it seals, what's inside, and how it goes together. Drawing package laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
 </figure>
 
-## Next
+## Where the APC can help
 
-If selected for Demo Day, I'd work with the fabrication team to design a real thread, print it, leak-test it, and check that it floats where the model says. Then the first sensor, a water temperature probe through a sealed gland, and the first text from the river.
+v1 is a model. To turn it into something that floats in the river, I need help in four places.
+
+<div class="cols3" style="grid-template-columns:1fr 1fr">
+  <div><h4>1. Printing in ABS</h4><p>Print both shells and the tray in ABS, and learn what wall thickness and finish keep water out.</p></div>
+  <div><h4>2. Real threads</h4><p>The model only has cosmetic threads. I need to prototype a printable thread profile, pitch, and clearance that pulls the flanges together and squeezes the O-ring.</p></div>
+  <div><h4>3. Ballast in real life</h4><p>Test the steel disc in water and check that it floats where the model predicts, upright with the seam just above the surface.</p></div>
+  <div><h4>4. Electronics in cold water</h4><p>Find out how the board and battery hold up in cold, wet conditions: condensation inside the shell, battery life when it's cold, and how long the seal lasts.</p></div>
+</div>
+
+After that, the first sensor, a water temperature probe through a sealed gland, and the first text from the river.
