@@ -7,7 +7,7 @@ year: "2026"
 order: 1.5
 featured: true
 label: "CAD and waterproofing"
-summary: "River buoy that keeps electronics dry."
+summary: "A river buoy that keeps electronics dry."
 hero: "/work/turtle-buoy-assets/closed.webp"
 card: "/work/turtle-buoy-assets/hero-loop-poster.webp"
 cardVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
