@@ -108,7 +108,7 @@ The first place I'd float one is the Elysian Valley stretch of the LA River, whe
 <div class="cols3">
   <div><h4>1. Sense</h4><p>A gyroscope for how rough the water is, a distance sensor for water level.</p></div>
   <div><h4>2. Report</h4><p>Readings every few minutes over LoRa or cellular.</p></div>
-  <div><h4>3. Share</h4><p>A text reply for kayakers, or open data for river groups during storms.</p></div>
+  <div><h4>3. Share</h4><p>A text reply for kayakers and river surfers, or open data for river groups during storms.</p></div>
 </div>
 
 ## What I learned
