@@ -9,7 +9,7 @@ summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
 hero: "/work/turtle-buoy-assets/closed.webp"
 heroVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
 heroPoster: "/work/turtle-buoy-assets/hero-loop-poster.webp"
-heroAlt: "The closed turtle buoy in an isometric view, then a section plane sweeps in from the side to open it, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam"
+heroAlt: "The closed turtle buoy floating in water in an isometric view, then a section plane sweeps in from the side to open it, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam"
 jumps:
   - { label: "Skip to the model", to: "the-model" }
   - { label: "Skip to the drawings", to: "the-drawings" }
