@@ -33,62 +33,65 @@ facts:
 
 ## The model
 
-Seven parts, each sketched around one shared origin and revolved, so they drop into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring. The flanges meet flat as a hard stop. A drop-in tray holds the board, with the battery taped under its floor, so the electronics lift out as one piece.
+Seven parts, each sketched around one shared origin and revolved, so they drop into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring, and the flanges meet flat as a hard stop. A drop-in tray holds the board with the battery taped underneath, so the electronics lift out as one piece.
 
-<figure class="v3d-fig">
+<figure class="v3d-fig wide">
   <div class="v3d" data-model="buoy" data-src="/work/turtle-buoy-assets/buoy.glb"><canvas aria-label="3D model of the turtle buoy. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
   <div class="v3d-ui">
     <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Buoy</button><button type="button" data-view="stack">All parts</button></div>
     <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
   </div>
-  <figcaption>Drag to turn it. Slide to pull the parts apart in assembly order, and tap a part to name it.</figcaption>
-</figure>
-
-<figure class="medium">
-  <img src="/work/turtle-buoy-assets/exploded.webp" alt="Linear exploded view of the seven parts: dome, Arduino, tray, battery, steel disc, O-ring, bottom shell"/>
-  <figcaption>The seven parts in assembly order.</figcaption>
+  <figcaption>Drag to turn it. Slide to see the parts in assembly order.</figcaption>
 </figure>
 
 ## How I built it
 
+The idea came from my blender cup. It sits upside down full of smoothie and doesn't leak: threads pull the lid down, a gasket seals, and a ledge stops it. The buoy uses all three.
+
 <figure class="pair">
   <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
   <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
-  <figcaption>It started with my blender cup: threads pull the lid down, a gasket seals, a ledge stops it. The buoy uses all three.</figcaption>
+  <figcaption>The blender cup, and the cup in front of the model.</figcaption>
 </figure>
 
-<figure class="quad">
-  <img src="/work/turtle-buoy-assets/shell-wire.webp" alt="Bottom shell wireframe with the flange and collar drawn as one L-shaped sketch"/>
-  <img src="/work/turtle-buoy-assets/dome-sketch.webp" alt="Dome sketch: a thin revolve arc plus the L-shaped flange dimensioned 44.3, 58 and 5"/>
-  <img src="/work/turtle-buoy-assets/tray.webp" alt="The tray as one closed 8-line profile being revolved"/>
-  <img src="/work/turtle-buoy-assets/threads.webp" alt="Shaded cosmetic threads inside the dome's thread ring"/>
-  <figcaption>Revolve and shell for the bottom, a thin revolve for the dome, one closed profile for the tray, and cosmetic threads. The real thread profile is a question for the APC.</figcaption>
+<figure class="wide">
+  <img src="/work/turtle-buoy-assets/process.webp" alt="Four SolidWorks steps in a grid: the bottom shell wireframe with its flange and collar sketch, the dome's thin revolve sketch with the L-shaped flange, the tray's closed profile being revolved, and shaded cosmetic threads inside the dome ring"/>
+  <figcaption>Bottom shell, dome, tray, and cosmetic threads. Each part is one sketch revolved around the same axis.</figcaption>
 </figure>
 
-The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass and float numbers stay the same.
+The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass stays the same.
 
 ## Staying dry
 
-Face seals want 20 to 30 percent squeeze. I wrote that as global variables so the groove sizes itself from the O-ring: 2.25 mm deep, 4.2 mm wide. Interference detection then found one overlap in the whole assembly, O-ring against dome, 447 mm³. My hand calculation said about 447.
+Face seals want 20 to 30 percent squeeze. I wrote that as global variables, so the groove sizes itself from the O-ring. Interference detection then checks the result: the only overlap in the whole assembly is the O-ring against the dome.
+
+<div class="stats">
+  <div class="focal"><b>447 mm³</b><p>O-ring squeeze found by interference detection. My hand calculation said about 447.</p></div>
+  <div><b>2.25 × 4.2 mm</b><p>Groove depth and width, driven by equations.</p></div>
+</div>
 
 <figure class="wide">
-  <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = oring_cs times (1 minus squeeze) = 2.25, and groove_w = 1.4 times oring_cs = 4.20. Right: the groove sketch, whose 4.20 width and 2.25 depth are both marked with a sigma, meaning they are driven by those equations."/>
-  <figcaption>Four variables (left) drive the groove sketch (right). A 3 mm O-ring at 25% squeeze gives a groove 2.25 deep and 4.2 wide. Change the O-ring and the groove resizes.</figcaption>
+  <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = 2.25, and groove_w = 4.20. Right: the groove sketch, whose width and depth are both driven by those equations."/>
+  <figcaption>Four variables drive the groove. Change the O-ring and the groove resizes.</figcaption>
 </figure>
 
-<figure class="wide">
-  <img src="/work/turtle-buoy-assets/interference.webp" alt="Interference Detection: one result, dome shell versus O-ring, 447.17 cubic millimeters, shown as a red ring in the cutaway"/>
+<figure class="medium">
+  <img src="/work/turtle-buoy-assets/interference.webp" alt="Interference Detection result: Interference1, 447.17 cubic millimeters, between the dome shell and the O-ring, shown as a red ring in the cutaway"/>
   <figcaption>The only interference is the designed squeeze.</figcaption>
 </figure>
 
 ## Floating upright
 
-The first mass check said 188 g because every part defaulted to the density of water. I set real materials, overrode the board and battery with their real weights, and made the ballast steel. Now it's 250 g with the center of mass 9 mm below center. My hand calculation predicts it sits with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
+The first mass check said 188 g because every part defaulted to the density of water. With real materials, the real weights of the board and battery, and a steel ballast disc, my hand calculation predicts it floats with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
 
-<figure class="wide stack">
-  <img src="/work/turtle-buoy-assets/mass.webp" alt="Mass Properties of the assembly: 250.25 grams, center of mass Y = -9.17 mm"/>
-  <img src="/work/turtle-buoy-assets/mass-viz.webp" alt="Assembly Visualization ranking parts by mass: steel ballast 32 g, bottom shell 73 g, dome 66 g, battery 38 g"/>
-  <figcaption>250 g total. Assembly Visualization shows where the weight sits.</figcaption>
+<div class="stats">
+  <div class="focal"><b>250 g</b><p>Total mass, with a 32 g steel disc at the bottom.</p></div>
+  <div><b>−9 mm</b><p>Center of mass below the sphere's center, so it rights itself.</p></div>
+</div>
+
+<figure class="medium">
+  <img src="/work/turtle-buoy-assets/mass-numbers.webp" alt="SolidWorks Mass Properties of the buoy: mass 250.25 grams, center of mass Y = -9.17 mm"/>
+  <figcaption>Mass Properties for the full assembly.</figcaption>
 </figure>
 
 <div id="the-drawings" style="scroll-margin-top:88px"></div>
@@ -97,7 +100,7 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/drawing-1.webp" alt="Drawing sheet 1: front view, Section A-A, and a 4:1 detail of the O-ring groove with 4.2 and 2.25 dimensions"/>
-  <figcaption>How it seals: front view, Section A-A, and a 4:1 detail of the O-ring groove. Laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
+  <figcaption>Front view, Section A-A, and a 4:1 detail of the seal. Laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
 </figure>
 
 <div id="why-river" style="scroll-margin-top:88px"></div>
@@ -105,6 +108,24 @@ The first mass check said 188 g because every part defaulted to the density of w
 ## Why the LA River
 
 Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Paddlers decide whether to launch by looking at the water. The idea: text a turtle floating at the put-in, and it texts back what the river is doing.
+
+<figure class="medium" aria-label="Schematic map of the Elysian Valley recreation zone: put-in at Rattlesnake Park on Fletcher Drive, the Taylor Yard bridge midway, and the take-out near the 5 freeway">
+<svg viewBox="0 0 900 600" role="img" aria-hidden="true" style="width:100%;height:auto;font-family:inherit;background:#F4F4F2;border-radius:6px">
+<path d="M 640 0 C 600 150, 470 210, 400 310 S 230 480, 150 600" fill="none" stroke="#DADAD6" stroke-width="16"/>
+<text x="560" y="40" font-size="22" fill="#6E6E6B">I-5</text>
+<path d="M 150 60 C 260 130, 330 200, 420 280 S 620 420, 760 560" fill="none" stroke="#7FA7C9" stroke-width="22" stroke-linecap="round"/>
+<text x="470" y="245" font-size="24" fill="#002BBA" transform="rotate(38 470 245)">Los Angeles River</text>
+<line x1="470" y1="290" x2="560" y2="360" stroke="#141414" stroke-width="6"/>
+<text x="580" y="350" font-size="22" fill="#141414">Taylor Yard bridge</text>
+<circle cx="176" cy="80" r="26" fill="#2E5034" stroke="#FFFFFF" stroke-width="5"/>
+<text x="220" y="72" font-size="26" fill="#141414" font-weight="500">Put-in, turtle #1</text>
+<text x="220" y="102" font-size="21" fill="#6E6E6B">Rattlesnake Park, Fletcher Dr</text>
+<circle cx="740" cy="540" r="14" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="560" y="590" font-size="21" fill="#141414">Take-out near the 5</text>
+<text x="30" y="585" font-size="18" fill="#6E6E6B">Schematic, not to scale</text>
+</svg>
+<figcaption>The Elysian Valley stretch, about 2.5 miles. Turtle #1 sits where everyone launches.</figcaption>
+</figure>
 
 ### How it would work
 
