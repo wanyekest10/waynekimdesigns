@@ -11,7 +11,7 @@ heroVideo: "/work/turtle-buoy-assets/hero-loop.mp4"
 heroPoster: "/work/turtle-buoy-assets/hero-loop-poster.webp"
 heroAlt: "The closed turtle buoy floating in water in an isometric view, then a section plane sweeps in from the side to open it, showing the Arduino on its tray, the battery, the steel ballast and the O-ring at the seam"
 jumps:
-  - { label: "Skip to why the LA River", to: "why-river" }
+  - { label: "Skip to where it could go", to: "why-river" }
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
   - { lead: "The question.", text: "What if the LA River could tell you how it's doing?" }
@@ -101,18 +101,14 @@ The first mass check said 188 g because every part defaulted to the density of w
 
 <div id="why-river" style="scroll-margin-top:88px"></div>
 
-## Why the LA River
+## Where it could go
 
-Since the EPA ruled the LA River navigable in 2010, two stretches open to kayakers each summer, including two and a half miles through Elysian Valley (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). The idea: a turtle floating at the put-in that senses the water and shares what it finds.
-
-### How it would work
-
-Nothing here is built yet. v1 is the dry, upright housing that every version below would need.
+The first place I'd float one is the Elysian Valley stretch of the LA River, where kayakers launch each summer (<a href="https://www.latimes.com/travel/story/2022-07-14/kayak-los-angeles-river-elysian-valley-sepulveda-basin" target="_blank" rel="noopener">see the LA Times photos</a>). Nothing past the housing is built yet, but every version would start from it.
 
 <div class="cols3">
-  <div><h4>1. The turtle senses</h4><p>A temperature probe through a sealed port, a gyroscope that feels how much the buoy rocks, and a distance sensor that tracks how high the water is.</p></div>
-  <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
-  <div><h4>3. It tells you</h4><p>A few ways it could talk back: a kayaker texts a number posted at the put-in and gets plain words back, the shell glows a color you can read from the bank, or the readings go to river groups and researchers as open data.</p></div>
+  <div><h4>1. Sense</h4><p>A temperature probe through a sealed port, a gyroscope that feels how much the buoy rocks, and a distance sensor that tracks how high the water is.</p></div>
+  <div><h4>2. Report</h4><p>Readings go out every few minutes over LoRa or cellular, since there's no WiFi on the river.</p></div>
+  <div><h4>3. Share</h4><p>A shell that glows a color you can read from the bank, a text reply for kayakers, or open data for river groups watching levels during storms.</p></div>
 </div>
 
 ## What I learned
