@@ -31,7 +31,7 @@ facts:
 
 ## Why I made it
 
-The LACI Product Design Fellowship ends with an individual SolidWorks project. I wanted mine to be a real problem, so I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. There's data on the river, from weekly water tests to county flood gauges, but most of it is built for agencies, not for the people who actually spend time along it.
+The <a href="https://laci.org/" target="_blank" rel="noopener">LACI</a> Product Design Fellowship ends with an individual SolidWorks project. I wanted mine to be a real problem, so I picked keeping electronics dry in water. This winter's El Niño is forecast to be one of the strongest on record, so the LA River will likely run faster and higher than usual. There's data on the river, from weekly water tests to county flood gauges, but most of it is built for agencies, not for the people who actually spend time along it.
 
 I surf, and I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a> before I paddle out. It changes what I decide to do. The river doesn't have anything like that. A sealed housing that floats upright is the first step, and once it's dry inside, a gyroscope could feel how rough the water is and a distance sensor could track how high it's rising.
 
