@@ -18,7 +18,7 @@ skills: [CAD, Engineering, Interaction design]
 contributions:
   - { skill: "CAD", text: "Modeled 7 parts and an assembly in SolidWorks: revolves, thin features, equations, split lines, cosmetic threads, drawings" }
   - { skill: "Engineering", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
-  - { skill: "Interaction design", text: "Designed how it would talk: a paddler texts a number, the turtle answers with water temperature, motion, and whether the zone is open" }
+  - { skill: "Interaction design", text: "Framed the interaction: a paddler texts a number at the put-in and gets plain-language conditions back" }
 facts:
   - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
   - { label: "Role", value: "Designer, solo" }
@@ -46,7 +46,7 @@ Nothing here is built yet. v1 is the housing that would make it possible.
 <div class="cols3">
   <div><h4>1. The turtle senses</h4><p>A water temperature probe through a sealed port, and a motion sensor that feels how much the buoy is rocking, a stand-in for how fast and rough the water is.</p></div>
   <div><h4>2. It reports in</h4><p>Every few minutes it sends readings over LoRa or cellular, since there's no WiFi in the river. A server adds the recreation zone's open or closed status.</p></div>
-  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words: "62°F and calm right now. The zone is open."</p></div>
+  <div><h4>3. You text it</h4><p>A paddler texts a phone number posted at the put-in. The reply comes back in plain words, something like "62°F and calm right now. The zone is open."</p></div>
 </div>
 
 <div id="the-model" style="scroll-margin-top:88px"></div>
@@ -62,11 +62,6 @@ Seven parts, each sketched around one shared origin and revolved, so they drop i
     <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
   </div>
   <figcaption>Drag to turn it. Slide to pull the parts apart in assembly order, and tap a part to name it.</figcaption>
-</figure>
-
-<figure class="medium">
-  <img src="/work/turtle-buoy-assets/cutaway.webp" alt="3/4 cutaway of the turtle buoy: scute-pattern dome, Arduino on its tray, battery under the tray, steel ballast at the bottom, orange O-ring at the seam"/>
-  <figcaption>A cutaway in SolidWorks.</figcaption>
 </figure>
 
 <figure class="medium">
@@ -90,7 +85,7 @@ Face seals want 20 to 30 percent squeeze. I wrote that as global variables so th
 
 ## Floating upright
 
-The first mass check said 188 g because every part defaulted to the density of water. I set real materials, overrode the board and battery with their real weights, and made the ballast steel. Now it's 250 g with the center of mass 9 mm below center, so it sits with the seam just above the water and rights itself.
+The first mass check said 188 g because every part defaulted to the density of water. I set real materials, overrode the board and battery with their real weights, and made the ballast steel. Now it's 250 g with the center of mass 9 mm below center. My hand calculation predicts it sits with the seam just above the water and rights itself when tipped. Testing that in real water is where I'd want the APC's help.
 
 <figure class="wide stack">
   <img src="/work/turtle-buoy-assets/mass.webp" alt="Mass Properties of the assembly: 250.25 grams, center of mass Y = -9.17 mm"/>
@@ -105,7 +100,7 @@ The first mass check said 188 g because every part defaulted to the density of w
   <img src="/work/turtle-buoy-assets/dome-sketch.webp" alt="Dome sketch: a thin revolve arc plus the L-shaped flange dimensioned 44.3, 58 and 5"/>
   <img src="/work/turtle-buoy-assets/tray.webp" alt="The tray as one closed 8-line profile being revolved"/>
   <img src="/work/turtle-buoy-assets/threads.webp" alt="Shaded cosmetic threads inside the dome's thread ring"/>
-  <figcaption>Revolve and shell for the bottom, a thin revolve for the dome, one closed profile for the tray, and cosmetic threads. The real thread profile is a question for the fabrication team.</figcaption>
+  <figcaption>Revolve and shell for the bottom, a thin revolve for the dome, one closed profile for the tray, and cosmetic threads. The real thread profile is a question for the APC.</figcaption>
 </figure>
 
 The turtle shell came last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass and float numbers stay the same.
@@ -114,16 +109,21 @@ The turtle shell came last: a hexagon and six spokes projected onto the dome wit
 
 ## The drawings
 
-<figure class="wide stack">
+<figure class="wide">
   <img src="/work/turtle-buoy-assets/drawing-1.webp" alt="Drawing sheet 1: front view, Section A-A, and a 4:1 detail of the O-ring groove with 4.2 and 2.25 dimensions"/>
-  <img src="/work/turtle-buoy-assets/drawing-2.webp" alt="Drawing sheet 2: linear exploded front view with balloons and a bill of materials"/>
-  <img src="/work/turtle-buoy-assets/drawing-3.webp" alt="Drawing sheet 3: exploded isometric of the turtle buoy with six assembly steps"/>
-  <figcaption>How it seals, what's inside, and how it goes together. Drawing package laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
+  <figcaption>How it seals: front view, Section A-A, and a 4:1 detail of the O-ring groove. Laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
 </figure>
+
+## What I learned
+
+- **Equations make a design changeable.** Driving the groove from the O-ring size means a different O-ring is a one-number change, and the seal follows.
+- **A hard stop matters more than tight tolerances.** The flanges meeting flat set the squeeze every time the dome is closed, no matter how hard someone twists.
+- **One origin, no mates.** Sketching every part around the same origin and axis meant all seven parts dropped into the assembly already lined up.
+- **Check your defaults.** Mass properties said 188 g until I set real materials. The model is only as honest as its inputs.
 
 ## Where the APC can help
 
-v1 is a model. To turn it into something that floats in the river, I'd start with one small experiment: print the shells, dunk-test the seal, and float-test the ballast against the model's prediction.
+LACI's Advanced Prototyping Center (APC) is where this would go next. v1 is a model. To turn it into something that floats in the river, I'd start with one small experiment: print the shells, dunk-test the seal, and float-test the ballast against the model's prediction.
 
 <div class="cols3" style="grid-template-columns:1fr 1fr">
   <div><h4>1. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
