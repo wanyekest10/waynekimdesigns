@@ -14,7 +14,7 @@ const STATUS: Record<string, string> = {
 const row = (w: any) => ({ status: STATUS[w.id], name: (w.data as any).cardTitle ?? w.data.title, sub: w.data.label, line: w.data.summary, year: String(w.data.year), href: `/${(w.data as any).listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`, image: w.data.card ?? w.data.hero, preview: (w.data as any).cardVideo });
 // Grouped by the kind of work, so each team finds theirs first. Shipped work sits next to prototypes.
 const GROUPS = [
-  { title: 'Physical products', sub: 'Objects and spaces, built with electronics and fabrication.', ids: ['toilet-paper-elevator', 'cloffice-desk', 'turtle-buoy', 'room-tone', 'linee', 'lume'] },
+  { title: 'Physical products', sub: 'Objects and spaces, built with electronics and fabrication.', ids: ['toilet-paper-elevator', 'turtle-buoy', 'room-tone', 'linee', 'lume'] },
   { title: 'AI and software', sub: 'Apps and AI, from prototypes to shipped products.', ids: ['living-fm', 'glorify-groups', 'raiseme-portal'] },
   { title: 'Play and games', sub: 'Games that get people playing.', ids: ['bureau-of-sanctioned-sketching', 'mirrored-canvas'] },
   { title: 'Strategy and facilitation', sub: 'Helping teams decide what to make.', ids: ['designit-futures', 'facilitation'] },

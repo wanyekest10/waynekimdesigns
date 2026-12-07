@@ -5,7 +5,7 @@ headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, b
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 order: 4.5
-featured: false
+featured: true
 label: "CAD"
 summary: "A waterproof, self-righting buoy housing modeled in SolidWorks."
 hero: "/work/turtle-buoy-assets/closed.webp"

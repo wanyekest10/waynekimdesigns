@@ -5,7 +5,8 @@ headline: "A built-in desk for my cloffice, aka closet office, modeled in SolidW
 context: "Personal project, LACI Product Design Fellowship, 2026"
 year: "2026"
 order: 5
-featured: true
+featured: false
+listIn: experiments
 label: "CAD and fabrication"
 summary: "Modeled in SolidWorks, built in a week."
 hero: "/work/cloffice-desk-assets/card.webp"
