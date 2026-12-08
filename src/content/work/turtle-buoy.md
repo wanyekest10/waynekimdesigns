@@ -43,7 +43,7 @@ I already rely on sensors like this. Before I surf, I check <a href="https://med
 
 ## The model
 
-There are seven parts. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
+There are seven parts, each modeled on its own in SolidWorks and then put together in an assembly. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
 
 <figure class="wide">
   <video src="/work/turtle-buoy-assets/explode-loop.mp4" poster="/work/turtle-buoy-assets/explode-loop-poster.webp" autoplay muted loop playsinline aria-label="The buoy pulls apart into its seven parts, labeled: dome with turtle shell, Arduino MKR WiFi 1010, drop-in tray, LiPo battery, steel ballast disc, O-ring, and bottom shell. Then it closes back up." style="width:100%;height:auto;display:block;border-radius:6px"></video>
