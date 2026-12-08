@@ -69,9 +69,7 @@ I did the turtle shell last: a hexagon and six spokes projected onto the dome wi
 
 ## Staying dry
 
-It's a face-seal O-ring, sized per the <a href="https://www.parker.com/us/en/divisions/o-ring-and-engineered-seals-division/resources/oring-ehandbook.html" target="_blank" rel="noopener">Parker O-Ring Handbook</a>: 25% squeeze, 75% gland fill, and seated for pressure from outside. I put those numbers into global variables so the groove sizes itself off the O-ring, which came out to 2.25 mm deep and 4.2 mm wide. Then I ran interference detection. The only overlap in the whole assembly is the O-ring against the dome, 447 mm³, and that lines up with my hand calculation.
-
-Next is leak-testing it in printed plastic, where tolerances and surface finish matter more than the math.
+I sized the O-ring groove using the <a href="https://www.parker.com/us/en/divisions/o-ring-and-engineered-seals-division/resources/oring-ehandbook.html" target="_blank" rel="noopener">Parker O-Ring Handbook</a>'s guidance for face seals: about 25% squeeze. I put that into global variables so the groove sizes itself off the O-ring, which came out to 2.25 mm deep and 4.2 mm wide. Then I ran interference detection. The only overlap in the whole assembly is the O-ring against the dome, 447 mm³, and that lines up with my hand calculation.
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/equations-groove.webp" alt="Left: the SolidWorks Global Variables table with oring_cs = 3, squeeze = 0.25, groove_d = 2.25, and groove_w = 4.20. Right: the groove sketch, whose width and depth are both driven by those equations."/>
