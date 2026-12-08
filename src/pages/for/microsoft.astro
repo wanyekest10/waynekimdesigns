@@ -18,6 +18,7 @@ const lines = {
   'turtle-buoy': 'River data for the people along it.',
 };
 const labels = { 'turtle-buoy': 'Prototyping and civic data' };
+const images = { 'raiseme-portal': '/work/raiseme-assets/journey-map.webp' };
 
 const travel = [
   { src: '/about/travel-camino-perdon.webp', alt: 'Five hikers in front of rusted metal pilgrim silhouettes on a hilltop', caption: 'Alto del Perdón' },
@@ -51,7 +52,7 @@ const tailor = { home: '/for/microsoft/', links: [{ href: '/for/microsoft/#work'
 
   <section id="work" class="block">
     <h2 class="section-title">Selected projects</h2>
-    <Cards items={work} lines={lines} labels={labels} />
+    <Cards items={work} lines={lines} labels={labels} images={images} />
     <p class="more"><a href="/for/microsoft/archive/">See the archive →</a></p>
   </section>
 

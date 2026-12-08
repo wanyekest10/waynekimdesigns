@@ -84,6 +84,8 @@ Each issue looked small. Together they wore down trust, and the people renewing 
 
 Before moving into research, I worked in Partner Success with these colleges. I could see the gap between what partners struggled with and what was on the roadmap.
 
+<figure class="wide"><a class="zoom" href="/work/raiseme-assets/journey-map.webp" target="_blank" rel="noopener"><img src="/work/raiseme-assets/journey-map.webp" alt="A partner journey map for college data operators, from awareness to loyalty, with rows for channels, ideal actions, actual actions, thoughts and emotions, wants, and opportunities"/></a><figcaption>The data operator journey, from first hearing about RaiseMe to renewal: what partners should have been doing, what they actually did, and where the opportunities were. Click to open full size.</figcaption></figure>
+
 ## Hack Week: the assumption broke
 
 I used RaiseMe's first Hack Week to study how colleges moved our data into their CRMs. With three engineers and three people from Sales and Partner Success, we ran five interviews, five surveys, and three usability tests with data operators in four days.

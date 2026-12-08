@@ -1,13 +1,13 @@
 ---
 // Case study cards: image (a short loop plays over it on hover, if there is one), then title and year, the one-liner, and the skill label.
-// `lines` lets a tailored page swap a card's one-liner by project id, e.g. to lead with a result. `labels` does the same for the skill label.
-const { items, lines = {}, labels = {} } = Astro.props;
+// `lines` lets a tailored page swap a card's one-liner by project id, e.g. to lead with a result. `labels` does the same for the skill label, `images` for the card image.
+const { items, lines = {}, labels = {}, images = {} } = Astro.props;
 ---
 <div class="cards">
   {items.map((w) => (
     <a class="card" href={`/${(w.data as any).listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`}>
       <div class="card-img">
-        <img src={w.data.card ?? w.data.hero} alt={w.data.cardAlt ?? w.data.heroAlt} loading="lazy" class={w.data.cardFit === 'contain' ? 'contain' : undefined} />
+        <img src={images[w.id] ?? w.data.card ?? w.data.hero} alt={w.data.cardAlt ?? w.data.heroAlt} loading="lazy" class={w.data.cardFit === 'contain' ? 'contain' : undefined} />
         {(w.data as any).cardVideo && <video class="card-vid" src={(w.data as any).cardVideo} muted loop playsinline preload="none" aria-hidden="true"></video>}
       </div>
       <div class="card-text">
