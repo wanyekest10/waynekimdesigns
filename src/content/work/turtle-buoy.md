@@ -45,13 +45,9 @@ I already rely on sensors like this. Before I surf, I check <a href="https://med
 
 There are seven parts. I sketched each one around the same origin and revolved it, so they dropped into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
 
-<figure class="v3d-fig wide">
-  <div class="v3d" data-model="buoy" data-src="/work/turtle-buoy-assets/buoy.glb"><canvas aria-label="3D model of the turtle buoy. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
-  <div class="v3d-ui">
-    <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Buoy</button><button type="button" data-view="stack">All parts</button></div>
-    <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
-  </div>
-  <figcaption>Drag to turn it. Slide to see the parts in assembly order.</figcaption>
+<figure class="wide">
+  <video src="/work/turtle-buoy-assets/explode-loop.mp4" poster="/work/turtle-buoy-assets/explode-loop-poster.webp" autoplay muted loop playsinline aria-label="The buoy pulls apart into its seven parts, labeled: dome with turtle shell, Arduino MKR WiFi 1010, drop-in tray, LiPo battery, steel ballast disc, O-ring, and bottom shell. Then it closes back up." style="width:100%;height:auto;display:block;border-radius:6px"></video>
+  <figcaption>The seven parts, in assembly order.</figcaption>
 </figure>
 
 ## How I built it
