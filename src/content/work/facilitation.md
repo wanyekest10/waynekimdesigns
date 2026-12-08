@@ -50,7 +50,7 @@ The 2025 CIID Global Design Workshop for Busan Design Council participants.
 
 ## CIID x Bergamo
 
-<p class="ws-meta"><span>Student housing</span> · <span>13 exploratory interviews</span> · <span>Service design</span></p>
+<p class="ws-meta"><span>2025</span> · <span>Student housing</span> · <span>13 exploratory interviews</span> · <span>Service design</span></p>
 
 Bergamo looked like it had a housing shortage. Interviews with students, landlords, agencies, and university housing offices showed the real blocker: landlords had no way to verify a tenant they didn't know. So we designed landlord-facing materials that carried the credibility of Cerco Alloggio, an established nonprofit, over to students, then tested and refined them with landlords.
 
@@ -71,16 +71,6 @@ A design thinking workshop that turned C-suite priorities into product direction
   <img src="/work/facilitation-assets/wipro-wall.webp" alt="A participant presenting in front of walls covered in sticky notes"/>
 </figure>
 
-## CIID Final Project Brainstorm
-
-<p class="ws-meta"><span>June 2025</span> · <span>Final project brainstorm</span> · <span>Designed and facilitated</span></p>
-
-A brainstorm for the Bureau of Sanctioned Sketching with classmates. Before any ideas, I grounded the room in permission: it was okay to get weird and bold, and the goal was 100+ ideas, not good ones. Then the constraints arrived one per minute, so nobody had time to judge their first instinct.
-
-<figure class="frame"><video src="/work/facilitation-assets/ideation-welcome.mp4" poster="/work/facilitation-assets/ideation-welcome-poster.jpg" autoplay muted loop playsinline></video><figcaption>Opening the session: permission first.</figcaption></figure>
-
-<figure class="frame"><video src="/work/facilitation-assets/ideation-constraints.mp4" poster="/work/facilitation-assets/ideation-constraints-poster.jpg" autoplay muted loop playsinline></video><figcaption>Then one new constraint every minute.</figcaption></figure>
-
 ## A Fortune 500 HVAC company, at Designit
 
 <p class="ws-meta"><span>Remote</span> · <span>Employee experience</span> · <span>Supported</span></p>
@@ -91,3 +81,13 @@ I supported a session that moved from pain points to personas to a prioritized o
   <img src="/work/facilitation-assets/hvac-designit-board-a.webp" alt="A remote workshop board with an icebreaker, agenda, pain points, and three personas"/>
   <img src="/work/facilitation-assets/hvac-designit-board-b.webp" alt="A remote workshop board with How Might We prompts, pain points, opportunity areas, and concept generation"/>
 </figure>
+
+## CIID Final Project Brainstorm
+
+<p class="ws-meta"><span>June 2025</span> · <span>Final project brainstorm</span> · <span>Designed and facilitated</span></p>
+
+A brainstorm for the Bureau of Sanctioned Sketching with classmates. Before any ideas, I grounded the room in permission: it was okay to get weird and bold, and the goal was 100+ ideas, not good ones. Then the constraints arrived one per minute, so nobody had time to judge their first instinct.
+
+<figure class="frame"><video src="/work/facilitation-assets/ideation-welcome.mp4" poster="/work/facilitation-assets/ideation-welcome-poster.jpg" autoplay muted loop playsinline></video><figcaption>Opening the session: permission first.</figcaption></figure>
+
+<figure class="frame"><video src="/work/facilitation-assets/ideation-constraints.mp4" poster="/work/facilitation-assets/ideation-constraints-poster.jpg" autoplay muted loop playsinline></video><figcaption>Then one new constraint every minute.</figcaption></figure>
