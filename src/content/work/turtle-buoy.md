@@ -101,14 +101,10 @@ With real materials, the real weights of the board and battery, and a 32 g steel
 
 ## The drawings
 
-<figure class="wide">
+<figure class="pair">
   <img src="/work/turtle-buoy-assets/drawing-1.webp" alt="Drawing sheet 1: front view, Section A-A, and a 4:1 detail of the O-ring groove with 4.2 and 2.25 dimensions"/>
-  <figcaption>Front view, Section A-A, and a 4:1 detail of the seal. Laid out with AI assistance from my model; my native SolidWorks drawing is in progress.</figcaption>
-</figure>
-
-<figure class="wide">
   <img src="/work/turtle-buoy-assets/drawing-2.webp" alt="Drawing sheet 2: exploded front view of all seven parts with numbered balloons, and a bill of materials listing bottom shell, dome shell, O-ring, tray, MKR WiFi 1010, LiPo battery, and ballast disc"/>
-  <figcaption>Exploded view with balloons and a bill of materials. Also laid out with AI assistance; my native SolidWorks version is next.</figcaption>
+  <figcaption>Sheet 1: front view, Section A-A, and a 4:1 detail of the seal. Sheet 2: exploded view with balloons and a bill of materials. Both laid out with AI assistance from my model; my native SolidWorks drawings are in progress.</figcaption>
 </figure>
 
 <div id="why-river" style="scroll-margin-top:88px"></div>
