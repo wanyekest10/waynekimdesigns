@@ -902,3 +902,11 @@ article figure.rt-sync figcaption { margin-top: 14px; }
 /* Two images stacked full width, e.g. a model and its drawing */
 article figure.stack img { display: block; width: 100%; height: auto; border-radius: 6px; }
 article figure.stack img + img { margin-top: 16px; }
+
+/* The brief: a short framing panel (insight, How Might We, principles, constraints) */
+.brief { max-width: var(--measure); margin: 32px 0; padding: 20px 24px 8px; background: var(--panel); border-radius: 6px; }
+.brief .brief-title { font: var(--meta); letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); margin: 0 0 8px; }
+.brief .brow { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); color: var(--ink); }
+.brief .k { font: var(--meta); color: var(--gray); letter-spacing: -0.02em; }
+.brief .focal span:last-child { color: var(--accent); font-weight: 500; }
+@media (max-width: 720px) { .brief { padding: 16px 16px 4px; } .brief .brow { grid-template-columns: 1fr; gap: 2px; } }

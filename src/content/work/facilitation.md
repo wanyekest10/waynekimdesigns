@@ -43,6 +43,14 @@ The CEO and the VPs of Product, Engineering, Content, and Marketing had strong o
 
 Bergamo looked like it had a housing shortage. Interviews with students, landlords, agencies, and university housing offices showed the real blocker: landlords had no way to verify a tenant they didn't know. So we designed landlord-facing materials that carried the credibility of Cerco Alloggio, an established nonprofit, over to students, then tested and refined them with landlords.
 
+<div class="brief" role="group" aria-label="The brief">
+  <p class="brief-title">The brief</p>
+  <div class="brow"><span class="k">Insight</span><span>Landlords can't verify a tenant they don't know.</span></div>
+  <div class="brow focal"><span class="k">How might we</span><span>lend students the trust of someone landlords already know?</span></div>
+  <div class="brow"><span class="k">Principles</span><span>Borrow credibility · Meet landlords where they look · Keep it light to act on</span></div>
+  <div class="brow"><span class="k">Constraints</span><span>No budget for a new platform · Cerco Alloggio's existing process</span></div>
+</div>
+
 <figure class="pair natural">
   <a class="zoom" href="/work/facilitation-assets/bergamo-stakeholders.webp" target="_blank" rel="noopener"><img src="/work/facilitation-assets/bergamo-stakeholders.webp" alt="A stakeholder map with students at the center and rings for their circles, search systems, middlemen, and the target: landlords, with Cerco Alloggio as the bridge"/></a>
   <a class="zoom" href="/work/facilitation-assets/bergamo-blueprint.webp" target="_blank" rel="noopener"><img src="/work/facilitation-assets/bergamo-blueprint.webp" alt="A service blueprint for the landlord journey in five phases, from vacancy to signing, with touchpoints, frontstage and backstage actors, systems, and processes"/></a>
