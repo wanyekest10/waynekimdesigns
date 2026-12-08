@@ -43,7 +43,7 @@ I already rely on sensors like this. Before I surf, I check <a href="https://med
 
 ## The model
 
-There are seven parts. I sketched each one around the same origin and revolved it, so they dropped into the assembly already lined up. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
+There are seven parts. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
 
 <figure class="wide">
   <video src="/work/turtle-buoy-assets/explode-loop.mp4" poster="/work/turtle-buoy-assets/explode-loop-poster.webp" autoplay muted loop playsinline aria-label="The buoy pulls apart into its seven parts, labeled: dome with turtle shell, Arduino MKR WiFi 1010, drop-in tray, LiPo battery, steel ballast disc, O-ring, and bottom shell. Then it closes back up." style="width:100%;height:auto;display:block;border-radius:6px"></video>
@@ -65,7 +65,7 @@ The idea came from my blender cup. I can leave it upside down full of smoothie a
   <figcaption>Bottom shell, dome, tray, and cosmetic threads. Each part is one sketch revolved around the same axis.</figcaption>
 </figure>
 
-I did the turtle shell last. It's a hexagon and six spokes projected onto the dome with split lines, then colored face by face. Getting the split lines to land on the outside of the dome took me a few tries. It doesn't add any material, so the mass didn't change.
+I did the turtle shell last: a hexagon and six spokes projected onto the dome with split lines, then colored face by face. It adds no material, so the mass didn't change.
 
 ## Staying dry
 
@@ -83,7 +83,7 @@ Face seals want about 20 to 30 percent squeeze. I put that into global variables
 
 ## Floating upright
 
-My first mass check said 188 g, because every part was still set to the density of water. Once I set real materials, added the real weights of the board and battery, and put a 32 g steel disc at the bottom, it came to 250 g with the center of mass 9 mm below center. By my hand calculation it should float with the seam just above the water and right itself if it tips. I haven't tested that in real water yet, and that's where I'd want the APC's help.
+With real materials, the real weights of the board and battery, and a 32 g steel disc at the bottom, it comes to 250 g with the center of mass 9 mm below center. By my hand calculation it should float with the seam just above the water and right itself if it tips.
 
 <figure class="wide">
   <img src="/work/turtle-buoy-assets/mass.webp" alt="SolidWorks Mass Properties dialog for the buoy assembly (250.25 grams, center of mass Y = -9.17 mm) next to the cutaway model showing the steel ballast disc at the bottom"/>
@@ -122,7 +122,7 @@ Every version also carries a humidity sensor inside the shell, to answer one mor
 
 ## Where the APC can help
 
-LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now it's a model, and I'd want the APC's advice on best practices for housing electronics outdoors in water, like handling condensation and sealing where cables come through. The first experiment I'd run is small. Print the shells, dunk them to test the seal, and float the whole thing to see if the ballast works the way the model says.
+LACI's Advanced Prototyping Center (APC) is where I'd take this next. I'd want their advice on housing electronics in water, like condensation and sealing cable entries, and to start small: print the shells, dunk them, and float them.
 
 <div class="cols3" style="grid-template-columns:1fr 1fr">
   <div><h4>1. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
@@ -135,6 +135,6 @@ After that I'd add the first sensor and get the first reading from the river.
 
 ## What I learned
 
-- **How O-rings actually work.** I didn't know much about them going in. The ring only seals if it's squeezed the right amount, so the groove has to be sized around it. That's why I drove the groove from the O-ring with equations.
-- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so mating them was simple: line up the front, top, and right planes, and each part drops into place.
-- **Mass properties, and checking the inputs.** It said 188 g until I set real materials and the real weights of the board and battery. Once those were right, it showed me where the center of mass was and how much steel I needed at the bottom.
+- **How O-rings work.** They only seal when squeezed the right amount, so I sized the groove around the O-ring with equations.
+- **Using the origin on purpose.** All seven parts share one origin and axis, so mating them was just lining up planes.
+- **Checking the inputs.** Mass properties said 188 g until I set real materials and weights. Then it showed me the center of mass and how much steel I needed.
