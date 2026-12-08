@@ -2,7 +2,7 @@
 title: Facilitation
 slug: facilitation
 headline: "Workshops I've designed and run, from a three-day client sprint to a classroom brainstorm: getting a room to put ideas on the wall and build on each other's."
-context: "Designit, Busan Design Council, Glorify"
+context: "Designit, Busan Design Council, Glorify, CIID Bergamo"
 order: 9
 year: "2022–25"
 featured: false
@@ -22,7 +22,7 @@ contributions:
 facts:
   - { label: "Where", value: "Designit · CIID · Glorify" }
   - { label: "Role", value: "Designer and facilitator" }
-  - { label: "Methods", value: "Workshop design, How Might We, synthesis" }
+  - { label: "Methods", value: "Workshop design, How Might We, synthesis, stakeholder mapping, service blueprints" }
 ---
 
 ## Glorify
@@ -46,6 +46,18 @@ The 2025 CIID Global Design Workshop for Busan Design Council participants.
 <figure class="pair">
   <img src="/work/facilitation-assets/busan-wall.webp" alt="Wayne talking participants through a wall of sticky notes"/>
   <img src="/work/facilitation-assets/busan-group.webp" alt="Group photo of participants holding a banner reading 2025 CIID Global Design Workshop"/>
+</figure>
+
+## CIID x Bergamo
+
+<p class="ws-meta"><span>Student housing</span> · <span>13 exploratory interviews</span> · <span>Service design</span></p>
+
+Bergamo looked like it had a housing shortage. Interviews with students, landlords, agencies, and university housing offices showed the real blocker: landlords had no way to verify a tenant they didn't know. So we designed landlord-facing materials that carried the credibility of Cerco Alloggio, an established nonprofit, over to students, then tested and refined them with landlords.
+
+<figure class="pair natural">
+  <a class="zoom" href="/work/facilitation-assets/bergamo-stakeholders.webp" target="_blank" rel="noopener"><img src="/work/facilitation-assets/bergamo-stakeholders.webp" alt="A stakeholder map with students at the center and rings for their circles, search systems, middlemen, and the target: landlords, with Cerco Alloggio as the bridge"/></a>
+  <a class="zoom" href="/work/facilitation-assets/bergamo-blueprint.webp" target="_blank" rel="noopener"><img src="/work/facilitation-assets/bergamo-blueprint.webp" alt="A service blueprint for the landlord journey in five phases, from vacancy to signing, with touchpoints, frontstage and backstage actors, systems, and processes"/></a>
+  <figcaption>Who students turn to for housing, from 13 interviews, and the service blueprint for the landlord journey. Click either to open full size.</figcaption>
 </figure>
 
 ## Wipro at Designit
