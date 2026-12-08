@@ -11,12 +11,13 @@ const work = pick.map((id) => all.find((w) => w.id === id)!);
 // Card one-liners lead with what changed because of the work.
 const lines = {
   'facilitation': 'One workshop set a year of research.',
-  'designit-futures': 'A futures sprint set in 2122.',
+  'designit-futures': 'A futures POV that opened new doors.',
   'raiseme-portal': 'Research that got the portal rebuilt.',
   'glorify-groups': '82 people tested it. Then it shipped.',
   'living-fm': 'An AI speaker that knows when to hush.',
   'turtle-buoy': 'River data for the people along it.',
 };
+const labels = { 'turtle-buoy': 'Prototyping and civic data' };
 
 const travel = [
   { src: '/about/travel-camino-perdon.webp', alt: 'Five hikers in front of rusted metal pilgrim silhouettes on a hilltop', caption: 'Alto del Perdón' },
@@ -43,14 +44,14 @@ const tailor = { home: '/for/microsoft/', links: [{ href: '/for/microsoft/#work'
 ---
 <Base title="Wayne Kim, Design strategist" tailor={tailor} noindex>
   <header class="intro">
-    <h1 class="brush" aria-label="Design strategist who makes the future tangible">Design strategist who makes the future tangible</h1>
+    <h1 class="brush" aria-label="Design strategist who prototypes a tangible future">Design strategist who prototypes a tangible future</h1>
     <p class="method">I run workshops that help teams agree on what’s next.<br class="wide-br"> Then I build prototypes so people can see it and try it.</p>
     <p class="status"><span class="dot" aria-hidden="true"></span><span>Based in Los Angeles, open to design strategy roles</span></p>
   </header>
 
   <section id="work" class="block">
     <h2 class="section-title">Selected projects</h2>
-    <Cards items={work} lines={lines} />
+    <Cards items={work} lines={lines} labels={labels} />
     <p class="more"><a href="/for/microsoft/archive/">See the archive →</a></p>
   </section>
 
@@ -60,7 +61,7 @@ const tailor = { home: '/for/microsoft/', links: [{ href: '/for/microsoft/#work'
       <p>I'm Wayne, a designer and strategist in LA.</p>
       <p>For seven years I ran research and workshops at <a class="peek" href="/work/designit-futures/">Designit<span class="peek-pics" aria-hidden="true"><img src="/about/designit-drivers-map.webp" alt="" loading="lazy" /></span></a>, Glorify, and RaiseMe, helping leaders decide what to build next. One workshop became a company’s research agenda for the year. One study with 82 people became a feature for 1.8M+ users.</p>
       <p>Then I studied interaction design at <a class="peek" href="https://ciid.dk/">CIID<span class="peek-pics" aria-hidden="true"><img src="/about/ciid-studio-night.webp" alt="" loading="lazy" /></span></a> to get better at the other half: building the idea so people can try it. Lately that means AI and hardware, like <a href="/work/living-fm/">Living.fm</a> and a river buoy I modeled as a Product Design Fellow at <a href="https://laci.org/">LACI</a>.</p>
-      <p>I’d love to bring both to helping customers see what AI could do for them.</p>
+      <p>I’d love to bring both to helping Microsoft’s customers see what AI could do for them.</p>
       <p>Outside of work, I <span class="peek" tabindex="0">surf<span class="peek-pics" aria-hidden="true"><img src="/about/surf-turn.webp" alt="" loading="lazy" /><img src="/about/surf-paddle.webp" alt="" loading="lazy" /></span></span> and go to museums.</p>
     </div>
     <p class="about-links"><CopyEmail label="Email" /><a href="/resume.pdf">Resume</a><a href="https://www.linkedin.com/in/waynewkim/">LinkedIn</a></p>

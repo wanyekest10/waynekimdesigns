@@ -12,7 +12,7 @@ const workRow = (id: string) => {
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
 const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'turtle-buoy'];
 const GROUPS = [
-  { title: 'Selected for Microsoft', rows: pick.map((id) => id === 'turtle-buoy' ? { ...workRow(id), line: 'A river buoy built to share LA River data with the people along it.' } : workRow(id)) },
+  { title: 'Selected for Microsoft', rows: pick.map((id) => id === 'turtle-buoy' ? { ...workRow(id), line: 'A river buoy built to share LA River data with the people along it.', sub: 'Prototyping and civic data' } : workRow(id)) },
   { title: 'More prototypes', rows: [
     workRow('toilet-paper-elevator'), workRow('room-tone'), workRow('linee'), workRow('lume'), playRow('A Serious Fan'), playRow('Cloffice Desk'),
   ] },
