@@ -61,6 +61,8 @@ People told us the same things in different ways. Labels translate too literally
 
 ## What I took from it
 
-The most useful idea wasn't a feature. It was knowing when the AI should step back and hand you to a person. I'd seen the same thing with [Living.fm](/work/living-fm/), which learned when to stay quiet.
+The idea I'd keep isn't a feature. It's a rule: AI should know its limits. Ordering coffee, the app is enough. At a doctor's office, where one wrong word can hurt someone, it should offer a human interpreter instead of guessing.
+
+I learned the same thing building [Living.fm](/work/living-fm/). Interrupting people while they scrolled felt like nagging, so it worked better when it stayed quiet.
 
 <figure class="embed"><iframe src="https://www.youtube-nocookie.com/embed/Ppt_WJyy7a0?rel=0&modestbranding=1&playsinline=1" title="AI translation video prototype" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe><figcaption>The video prototype.</figcaption></figure>
