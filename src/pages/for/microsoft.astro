@@ -5,7 +5,7 @@ import Cards from '../../components/Cards.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
 // Unlisted homepage for the Microsoft Senior Design Strategist conversation with Jane Ottensmeyer (Dec 2026). Not in search, not linked from the site.
 // 2x3: strategy and research work on top, two prototypes at the bottom.
-const pick = ['facilitation', 'ai-translation', 'glorify-groups', 'designit-futures', 'living-fm', 'raiseme-portal'];
+const pick = ['facilitation', 'ai-translation', 'raiseme-portal', 'glorify-groups', 'designit-futures', 'living-fm'];
 const all = await getCollection('work');
 const work = pick.map((id) => all.find((w) => w.id === id)!);
 // Card one-liners lead with what changed because of the work.
