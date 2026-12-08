@@ -37,17 +37,6 @@ The CEO and the VPs of Product, Engineering, Content, and Marketing had strong o
   <figcaption>The workshop board, and the research roadmap it became. Click either to open full size.</figcaption>
 </figure>
 
-## CIID Busan
-
-<p class="ws-meta"><span>Sept 2025</span> · <span>Co-facilitated with Michael Brenner and Hun Han</span></p>
-
-The 2025 CIID Global Design Workshop for Busan Design Council participants.
-
-<figure class="pair">
-  <img src="/work/facilitation-assets/busan-wall.webp" alt="Wayne talking participants through a wall of sticky notes"/>
-  <img src="/work/facilitation-assets/busan-group.webp" alt="Group photo of participants holding a banner reading 2025 CIID Global Design Workshop"/>
-</figure>
-
 ## CIID x Bergamo
 
 <p class="ws-meta"><span>2025</span> · <span>Student housing</span> · <span>13 exploratory interviews</span> · <span>Service design</span></p>
@@ -80,6 +69,17 @@ I supported a session that moved from pain points to personas to a prioritized o
 <figure class="pair">
   <img src="/work/facilitation-assets/hvac-designit-board-a.webp" alt="A remote workshop board with an icebreaker, agenda, pain points, and three personas"/>
   <img src="/work/facilitation-assets/hvac-designit-board-b.webp" alt="A remote workshop board with How Might We prompts, pain points, opportunity areas, and concept generation"/>
+</figure>
+
+## CIID Busan
+
+<p class="ws-meta"><span>Sept 2025</span> · <span>Co-facilitated with Michael Brenner and Hun Han</span></p>
+
+The 2025 CIID Global Design Workshop for Busan Design Council participants.
+
+<figure class="pair">
+  <img src="/work/facilitation-assets/busan-wall.webp" alt="Wayne talking participants through a wall of sticky notes"/>
+  <img src="/work/facilitation-assets/busan-group.webp" alt="Group photo of participants holding a banner reading 2025 CIID Global Design Workshop"/>
 </figure>
 
 ## CIID Final Project Brainstorm
