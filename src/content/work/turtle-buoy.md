@@ -69,7 +69,7 @@ I did the turtle shell last: a hexagon and six spokes projected onto the dome wi
 
 ## Staying dry
 
-It's a face-seal O-ring, sized per the <a href="https://parker.com/promotionsite/oring-ehandbook/us/en/ehome/Face-Type-Seals" target="_blank" rel="noopener">Parker O-Ring Handbook</a>: 25% squeeze, 75% gland fill, and seated for pressure from outside. I put those numbers into global variables so the groove sizes itself off the O-ring, which came out to 2.25 mm deep and 4.2 mm wide. Then I ran interference detection. The only overlap in the whole assembly is the O-ring against the dome, 447 mm³, and that lines up with my hand calculation.
+It's a face-seal O-ring, sized per the <a href="https://www.parker.com/us/en/divisions/o-ring-and-engineered-seals-division/resources/oring-ehandbook.html" target="_blank" rel="noopener">Parker O-Ring Handbook</a>: 25% squeeze, 75% gland fill, and seated for pressure from outside. I put those numbers into global variables so the groove sizes itself off the O-ring, which came out to 2.25 mm deep and 4.2 mm wide. Then I ran interference detection. The only overlap in the whole assembly is the O-ring against the dome, 447 mm³, and that lines up with my hand calculation.
 
 Next is leak-testing it in printed plastic, where tolerances and surface finish matter more than the math.
 
