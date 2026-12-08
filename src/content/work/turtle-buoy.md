@@ -120,12 +120,6 @@ The shell, seal, and ballast stay the same. What goes inside depends on who it's
 
 Every version also carries a humidity sensor inside the shell, to answer one more question: is it still dry? Readings would go out every few minutes over LoRa or cellular.
 
-## What I learned
-
-- **How O-rings actually work.** I didn't know much about them going in. The ring only seals if it's squeezed the right amount, so the groove has to be sized around it. That's why I drove the groove from the O-ring with equations.
-- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so mating them was simple: line up the front, top, and right planes, and each part drops into place.
-- **Mass properties, and checking the inputs.** It said 188 g until I set real materials and the real weights of the board and battery. Once those were right, it showed me where the center of mass was and how much steel I needed at the bottom.
-
 ## Where the APC can help
 
 LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now it's a model, and I'd want the APC's advice on best practices for housing electronics outdoors in water, like handling condensation and sealing where cables come through. The first experiment I'd run is small. Print the shells, dunk them to test the seal, and float the whole thing to see if the ballast works the way the model says.
@@ -138,3 +132,9 @@ LACI's Advanced Prototyping Center (APC) is where I'd take this next. Right now 
 </div>
 
 After that I'd add the first sensor and get the first reading from the river.
+
+## What I learned
+
+- **How O-rings actually work.** I didn't know much about them going in. The ring only seals if it's squeezed the right amount, so the groove has to be sized around it. That's why I drove the groove from the O-ring with equations.
+- **Using the origin on purpose.** I sketched all seven parts around the same origin and axis, so mating them was simple: line up the front, top, and right planes, and each part drops into place.
+- **Mass properties, and checking the inputs.** It said 188 g until I set real materials and the real weights of the board and battery. Once those were right, it showed me where the center of mass was and how much steel I needed at the bottom.
