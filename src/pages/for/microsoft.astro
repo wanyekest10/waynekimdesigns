@@ -5,7 +5,7 @@ import Cards from '../../components/Cards.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
 // Unlisted homepage for the Microsoft Senior Design Strategist conversation with Jane Ottensmeyer (Dec 2026). Not in search, not linked from the site.
 // 2x3: strategy and research work on top, two prototypes at the bottom.
-const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'turtle-buoy'];
+const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'ai-translation'];
 const all = await getCollection('work');
 const work = pick.map((id) => all.find((w) => w.id === id)!);
 // Card one-liners lead with what changed because of the work.
@@ -15,9 +15,9 @@ const lines = {
   'raiseme-portal': 'Research that got the portal rebuilt.',
   'glorify-groups': '82 people tested it. Then it shipped.',
   'living-fm': 'An AI speaker that knows when to hush.',
-  'turtle-buoy': 'River data for the people along it.',
+  'ai-translation': 'A translator you talk to like a friend.',
 };
-const labels = { 'turtle-buoy': 'Prototyping and civic data' };
+const labels = { 'turtle-buoy': 'Prototyping and civic data' };  // used if Turtle Buoy returns to the grid
 const images = { 'raiseme-portal': '/work/raiseme-assets/journey-map.webp' };
 
 const travel = [

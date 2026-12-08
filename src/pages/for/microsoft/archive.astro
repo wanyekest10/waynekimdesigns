@@ -10,11 +10,11 @@ const workRow = (id: string) => {
   return { name: w.data.cardTitle ?? w.data.title, sub: w.data.label, line: w.data.summary, year: String(w.data.year), href: `/${w.data.listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`, image: w.data.card ?? w.data.hero, preview: w.data.cardVideo };
 };
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
-const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'turtle-buoy'];
+const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'ai-translation'];
 const GROUPS = [
   { title: 'Selected for Microsoft', rows: pick.map((id) => id === 'turtle-buoy' ? { ...workRow(id), line: 'A river buoy built to share LA River data with the people along it.', sub: 'Prototyping and civic data' } : workRow(id)) },
   { title: 'More prototypes', rows: [
-    workRow('toilet-paper-elevator'), workRow('room-tone'), workRow('linee'), workRow('lume'), playRow('A Serious Fan'), playRow('Cloffice Desk'),
+    { ...workRow('turtle-buoy'), line: 'A river buoy built to share LA River data with the people along it.', sub: 'Prototyping and civic data' }, workRow('toilet-paper-elevator'), workRow('room-tone'), workRow('linee'), workRow('lume'), playRow('A Serious Fan'), playRow('Cloffice Desk'),
   ] },
   { title: 'Installations and play', rows: [
     playRow('Mosaic of Memories'), workRow('bureau-of-sanctioned-sketching'), playRow('Mirrored Canvas'), playRow('Disco Never Died'), playRow('Dear Theo, Ever Yours'), playRow('Larvae Lagoon'), playRow('Tamer Kebap Eating Club'),
