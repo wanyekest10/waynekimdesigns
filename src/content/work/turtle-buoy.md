@@ -45,6 +45,13 @@ I already rely on sensors like this. Before I surf, I check <a href="https://med
 
 There are seven parts, each modeled on its own in SolidWorks and then put together in an assembly. The dome threads onto a collar and squeezes a stock O-ring until the flanges meet flat. The board sits on a drop-in tray with the battery taped underneath, so the electronics lift out together.
 
+**Key decisions**
+
+- **Flanges meet flat as a hard stop,** so the O-ring gets the same squeeze every time, no matter how hard someone twists.
+- **Threads instead of screws,** so it opens by hand to swap the battery, with fewer parts to lose.
+- **A drop-in tray,** so the electronics come out without disturbing the seal.
+- **Steel ballast at the bottom,** so the center of mass sits low and it rights itself.
+
 <figure class="wide">
   <video src="/work/turtle-buoy-assets/explode-loop.mp4" poster="/work/turtle-buoy-assets/explode-loop-poster.webp" autoplay muted loop playsinline aria-label="The buoy pulls apart into its seven parts, labeled: dome with turtle shell, Arduino MKR WiFi 1010, drop-in tray, LiPo battery, steel ballast disc, O-ring, and bottom shell. Then it closes back up." style="width:100%;height:auto;display:block;border-radius:6px"></video>
   <figcaption>The seven parts, in assembly order.</figcaption>
@@ -142,4 +149,5 @@ After that I'd add the first sensor and get the first reading from the river.
 
 - **How O-rings work.** They only seal when squeezed the right amount, so I sized the groove around the O-ring with equations.
 - **Using the origin on purpose.** All seven parts share one origin and axis, so mating them was just lining up planes.
+- **Split lines take patience.** Getting the turtle shell lines onto the outside of the dome took several tries and taught me how projection direction works.
 - **Checking the inputs.** Mass properties said 188 g until I set real materials and weights. Then it showed me the center of mass and how much steel I needed.
