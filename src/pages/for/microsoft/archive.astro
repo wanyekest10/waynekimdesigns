@@ -1,0 +1,40 @@
+---
+// Archive for the Microsoft page (/for/microsoft/): the six selected first, then every other project. Unlisted.
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import Rows from '../../../components/Rows.astro';
+import { experiments } from '../../../data/experiments';
+const all = await getCollection('work');
+const workRow = (id: string) => {
+  const w: any = all.find((x) => x.id === id)!;
+  return { name: w.data.cardTitle ?? w.data.title, sub: w.data.label, line: w.data.summary, year: String(w.data.year), href: `/${w.data.listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`, image: w.data.card ?? w.data.hero, preview: w.data.cardVideo };
+};
+const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
+const pick = ['facilitation', 'designit-futures', 'raiseme-portal', 'glorify-groups', 'living-fm', 'turtle-buoy'];
+const GROUPS = [
+  { title: 'Selected for Microsoft', rows: pick.map((id) => id === 'turtle-buoy' ? { ...workRow(id), line: 'A river buoy built to share LA River data with the people along it.' } : workRow(id)) },
+  { title: 'More prototypes', rows: [
+    workRow('toilet-paper-elevator'), workRow('room-tone'), workRow('linee'), workRow('lume'), playRow('A Serious Fan'), playRow('Cloffice Desk'),
+  ] },
+  { title: 'Installations and play', rows: [
+    playRow('Mosaic of Memories'), workRow('bureau-of-sanctioned-sketching'), playRow('Mirrored Canvas'), playRow('Disco Never Died'), playRow('Dear Theo, Ever Yours'), playRow('Larvae Lagoon'), playRow('Tamer Kebap Eating Club'),
+  ] },
+];
+const tailor = { home: '/for/microsoft/', links: [{ href: '/for/microsoft/#work', label: 'Work' }, { href: '/for/microsoft/archive/', label: 'Archive' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/microsoft/', label: '← Selected projects' }, closing: { prompt: 'Building the future of AI with customers? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: pick.map((id) => `/work/${id}/`) };
+---
+<Base title="Archive, Wayne Kim" tailor={tailor} noindex>
+  <p class="back"><a href="/for/microsoft/">← Selected projects</a></p>
+  <h1>Archive</h1>
+  <p class="lead">Strategy and research first, then the things I’ve built.</p>
+  {GROUPS.map((g) => (
+  <section class="block">
+    <h2 class="section-title">{g.title}</h2>
+    <Rows rows={g.rows} />
+  </section>
+  ))}
+</Base>
+<style>
+  .back { margin-bottom: 24px; }
+  .lead { margin-bottom: 48px; max-width: 34em; }
+  .block + .block { margin-top: 64px; }
+</style>
