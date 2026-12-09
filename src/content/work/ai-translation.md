@@ -11,6 +11,7 @@ summary: "A translator you talk to like a friend."
 hero: "/work/ai-translation-assets/screens.webp"
 heroAlt: "Three app screens: choosing your preferred mode of translation, a chat suggesting phrases for a pharmacy visit, and a document previewing while it translates"
 hideHero: true
+hidden: true
 jumps:
   - { label: "Skip to the concepts", to: "five-concepts" }
 short:
