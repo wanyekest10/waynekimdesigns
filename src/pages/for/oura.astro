@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import Cards from '../../components/Cards.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
 // Unlisted homepage for the Oura Hardware Interaction Designer application (Nov 2026). Not in search, not linked from the site.
-const pick = ['toilet-paper-elevator', 'room-tone', 'living-fm', 'linee', 'cloffice-desk', 'glorify-groups'];
+const pick = ['toilet-paper-elevator', 'turtle-buoy', 'room-tone', 'living-fm', 'linee', 'glorify-groups'];
 const all = await getCollection('work');
 const work = pick.map((id) => all.find((w) => w.id === id)!);
 // Card one-liners say what each thing is or what changed, in plain words.
@@ -13,9 +13,12 @@ const lines = {
   'room-tone': 'A room that asks, not alarms.',
   'living-fm': 'An AI speaker that knows when to hush.',
   'linee': 'A soft knock each hour, not an alarm.',
-  'cloffice-desk': 'Modeled in SolidWorks, built in a week.',
+  'turtle-buoy': 'Sealed electronics, modeled to float upright.',
   'glorify-groups': '82 people tested it. Then it shipped.',
 };
+// Turtle Buoy shows its cutaway on this page, with a hardware-first tag.
+const labels = { 'turtle-buoy': 'CAD and physical prototyping' };
+const images = { 'turtle-buoy': '/work/turtle-buoy-assets/cutaway.webp' };
 
 const travel = [
   { src: '/about/travel-camino-perdon.webp', alt: 'Five hikers in front of rusted metal pilgrim silhouettes on a hilltop', caption: 'Alto del Perdón' },
@@ -39,7 +42,7 @@ const years = [
   { when: "'10–'14", what: 'B.A. Sociology, Colby College', note: 'Coursework in Philosophy and STS (Science, Technology, and Society).' },
 ];
 ---
-<Base title="Wayne Kim, Interaction designer, physical and digital" tailor={{ home: '/for/oura/', links: [{ href: '/for/oura/#work', label: 'Work' }, { href: '/for/oura/archive/', label: 'Archive' }, { href: '/resume-oura.pdf', label: 'Resume' }], back: { href: '/for/oura/', label: '← Selected projects' }, closing: { prompt: 'Hiring for Oura? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-oura.pdf', picks: ['/work/toilet-paper-elevator/', '/work/room-tone/', '/work/living-fm/', '/work/linee/', '/work/cloffice-desk/', '/work/glorify-groups/'] }} noindex>
+<Base title="Wayne Kim, Interaction designer, physical and digital" tailor={{ home: '/for/oura/', links: [{ href: '/for/oura/#work', label: 'Work' }, { href: '/for/oura/archive/', label: 'Archive' }, { href: '/resume-oura.pdf', label: 'Resume' }], back: { href: '/for/oura/', label: '← Selected projects' }, closing: { prompt: 'Hiring for Oura? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-oura.pdf', picks: ['/work/toilet-paper-elevator/', '/work/turtle-buoy/', '/work/room-tone/', '/work/living-fm/', '/work/linee/', '/work/glorify-groups/'] }} noindex>
   <header class="intro">
     <h1 class="brush" aria-label="Interaction designer, physical and digital">Interaction designer, physical and digital</h1>
     <p class="method">I design how objects signal, with light, motion, and sound.<br class="wide-br"> Then I build them and test them with people.</p>
@@ -48,7 +51,7 @@ const years = [
 
   <section id="work" class="block">
     <h2 class="section-title">Selected projects</h2>
-    <Cards items={work} lines={lines} />
+    <Cards items={work} lines={lines} labels={labels} images={images} />
     <p class="more"><a href="/for/oura/archive/">See the archive →</a></p>
   </section>
 

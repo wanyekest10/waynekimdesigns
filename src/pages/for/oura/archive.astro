@@ -12,9 +12,9 @@ const workRow = (id: string) => {
 };
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
 const GROUPS = [
-  { title: 'Selected for Oura', rows: ['toilet-paper-elevator', 'room-tone', 'living-fm', 'linee', 'cloffice-desk', 'glorify-groups'].map(workRow) },
+  { title: 'Selected for Oura', rows: ['toilet-paper-elevator', 'turtle-buoy', 'room-tone', 'living-fm', 'linee', 'glorify-groups'].map(workRow).map((r) => r.href === '/work/turtle-buoy/' ? { ...r, sub: 'CAD and physical prototyping', line: 'Sealed electronics, modeled to float upright.', image: '/work/turtle-buoy-assets/cutaway.webp' } : r) },
   { title: 'More physical and wearable prototypes', rows: [
-    workRow('lume'), playRow('A Serious Fan'), playRow('Mirrored Canvas'),
+    workRow('cloffice-desk'), workRow('lume'), playRow('A Serious Fan'), playRow('Mirrored Canvas'),
   ] },
   { title: 'Play', rows: [
     playRow('Disco Never Died'), playRow('Dear Theo, Ever Yours'), playRow('Mosaic of Memories'), playRow('Tamer Kebap Eating Club'),
@@ -23,7 +23,7 @@ const GROUPS = [
     { ...workRow('facilitation'), line: 'Workshops for Glorify, the Busan Design Council, and Wipro.' }, workRow('raiseme-portal'), workRow('designit-futures'),
   ] },
 ];---
-<Base title="Archive, Wayne Kim" tailor={{ home: '/for/oura/', links: [{ href: '/for/oura/#work', label: 'Work' }, { href: '/for/oura/archive/', label: 'Archive' }, { href: '/resume-oura.pdf', label: 'Resume' }], back: { href: '/for/oura/', label: '← Selected projects' }, closing: { prompt: 'Hiring for Oura? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-oura.pdf', picks: ['/work/toilet-paper-elevator/', '/work/room-tone/', '/work/living-fm/', '/work/linee/', '/work/cloffice-desk/', '/work/glorify-groups/'] }} noindex>
+<Base title="Archive, Wayne Kim" tailor={{ home: '/for/oura/', links: [{ href: '/for/oura/#work', label: 'Work' }, { href: '/for/oura/archive/', label: 'Archive' }, { href: '/resume-oura.pdf', label: 'Resume' }], back: { href: '/for/oura/', label: '← Selected projects' }, closing: { prompt: 'Hiring for Oura? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-oura.pdf', picks: ['/work/toilet-paper-elevator/', '/work/turtle-buoy/', '/work/room-tone/', '/work/living-fm/', '/work/linee/', '/work/glorify-groups/'] }} noindex>
   <p class="back"><a href="/for/oura/">← Selected projects</a></p>
   <h1>Archive</h1>
   <p class="lead">I work across physical computing, hardware, AI, play, and research.</p>
