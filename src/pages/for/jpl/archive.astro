@@ -10,7 +10,7 @@ const workRow = (id: string) => {
   return { name: w.data.cardTitle ?? w.data.title, sub: w.data.label, line: w.data.summary, year: String(w.data.year), href: `/${w.data.listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`, image: w.data.card ?? w.data.hero, preview: w.data.cardVideo };
 };
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
-const pick = ['raiseme-portal', 'glorify-groups', 'lume', 'living-fm', 'ai-translation', 'facilitation'];
+const pick = ['ai-translation', 'raiseme-portal', 'lume', 'living-fm', 'glorify-groups', 'facilitation'];
 const GROUPS = [
   { title: 'Selected for JPL', rows: pick.map(workRow) },
   { title: 'More research', rows: [workRow('designit-futures')] },

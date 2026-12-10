@@ -4,8 +4,8 @@ import { getCollection } from 'astro:content';
 import Cards from '../../components/Cards.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
 // Unlisted homepage for JPL's User Experience Designer II role, Human-Centered Design Group (Dec 2026). Not in search, not linked from the site.
-// 2x3: research on complex tools on top, then human-automation prototypes, then group research.
-const pick = ['raiseme-portal', 'glorify-groups', 'lume', 'living-fm', 'ai-translation', 'facilitation'];
+// 2x3: interfaces first (AI Translation screens, the RaiseMe data tool, Lume's HUD, Living.fm's testing UI), then research.
+const pick = ['ai-translation', 'raiseme-portal', 'lume', 'living-fm', 'glorify-groups', 'facilitation'];
 const all = await getCollection('work');
 const work = pick.map((id) => all.find((w) => w.id === id)!);
 // Card one-liners lead with what changed because of the work.
@@ -17,8 +17,9 @@ const lines = {
   'ai-translation': '12 use cases became one interaction.',
   'facilitation': 'Group sessions that set the roadmap.',
 };
-const labels = { 'lume': 'Situation awareness and VR', 'living-fm': 'Human-AI interaction' };
-const images = { 'raiseme-portal': '/work/raiseme-assets/journey-map.webp' };
+const labels = { 'ai-translation': 'Interaction design and AI', 'raiseme-portal': 'Research and workflow design', 'lume': 'Situation awareness and VR', 'living-fm': 'Human-AI interaction' };
+// Interface-first images: the screens and HUDs, not the rigs.
+const images = { 'raiseme-portal': '/work/raiseme-assets/journey-map.webp', 'living-fm': '/work/living-assets/testing-interface.webp', 'lume': '/work/lume-assets/card-hud.webp' };
 
 const travel = [
   { src: '/about/travel-camino-perdon.webp', alt: 'Five hikers in front of rusted metal pilgrim silhouettes on a hilltop', caption: 'Alto del Perdón' },
@@ -47,7 +48,7 @@ const tailor = { home: '/for/jpl/', links: [{ href: '/for/jpl/#work', label: 'Wo
   <header class="intro">
     <h1 class="brush" aria-label="User interface designer for complex work">User interface designer for complex work</h1>
     <p class="method">I research how people work inside complex tools,<br class="wide-br"> then design, prototype, and test the interface with them.</p>
-    <p class="status"><span class="dot" aria-hidden="true"></span><span>Based in Los Angeles, open to UI and UX design roles</span></p>
+    <p class="status"><span class="dot" aria-hidden="true"></span><span>Based in Los Angeles</span></p>
   </header>
 
   <section id="work" class="block">
