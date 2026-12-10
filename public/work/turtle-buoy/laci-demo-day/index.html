@@ -108,7 +108,7 @@ body.shownotes #notes{display:block}
 <div class="col grow fragment" style="gap:16px;"><div style="display:flex; flex-direction:column; gap:8px; height:420px;"><img src="/work/turtle-buoy/laci-demo-day/river-calm.webp" alt="The LA River on a calm, sunny day: a shallow channel between concrete banks with trees and islands" style="width:100%; height:206px; object-fit:cover; border-radius:8px;"><img src="/work/turtle-buoy/laci-demo-day/66abfa2d.webp" alt="Aerial view of the LA River swollen with fast brown floodwater, trees half submerged" style="width:100%; height:206px; object-fit:cover; border-radius:8px;"></div><p class="n">3</p><h3>The LA River and El Niño</h3><p style="font-size:28px; line-height:1.35;">Storms already flood it, and El Niño is coming. What would people along it ask? Is it rising? Is it safe to paddle?</p></div>
 </div>
 
-<p class="credit">Photos: <a href="https://goliathgames.us/?p=7291">Wahu Mystery Key Treasure Challenge</a>, Goliath Games &nbsp;/&nbsp; wave buoy, <a href="https://cdip.ucsd.edu/">CDIP, Scripps</a> &nbsp;/&nbsp; surf report, <a href="https://www.surfline.com/">Surfline</a> &nbsp;/&nbsp; LA River flooding, Feb 2024, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding">The Guardian</a></p>
+<p class="credit">Photos: <a href="https://goliathgames.us/?p=7291">Wahu Mystery Key Treasure Challenge</a>, Goliath Games &nbsp;/&nbsp; wave buoy, <a href="https://cdip.ucsd.edu/">CDIP, Scripps</a> &nbsp;/&nbsp; surf report, <a href="https://www.surfline.com/">Surfline</a> &nbsp;/&nbsp; LA River calm and flooding, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding">The Guardian</a></p>
 </section>
 
 <section data-notes="So what am I actually building? Something that stays dry in water, like this: my blender cup, full, upside down, not leaking. Why doesn&#x27;t it leak? That&#x27;s what I wanted to explore in SolidWorks. (about 15 s)" id="cupflip" style="padding:0;">
@@ -150,17 +150,17 @@ body.shownotes #notes{display:block}
 
 </section>
 
-<section data-notes="Three steps. One, the rule: squeeze a 3 mm O-ring about 25 percent. Two, I wrote that as equations, so the groove sizes itself: 2.25 deep, 4.2 wide. Swap the O-ring and the groove updates. Three, interference detection: the only overlap in the assembly is the O-ring against the dome, which means it&#x27;s squeezed the way I planned. That checks the geometry. A leak test is still next. (about 30 s)" id="dry">
+<section data-notes="The problem: two halves meet at a seam, and the seam has to stay dry every time it closes. Squeeze the O-ring too little and it leaks; too much and it gets damaged. One, the rule: a face seal wants about 25 percent squeeze on a 3 mm O-ring. Two, I put that into global variables, so the groove sizes itself: 2.25 deep, 4.2 wide. The flanges meet flat, so every close squeezes the same. Three, interference detection: the only overlap is the O-ring against the dome, so it&#x27;s squeezed the way I planned. Next is a real leak test. (about 25 s)" id="dry">
 <p class="progress">○ ● ○&nbsp;&nbsp;How</p>
 <h2>Sizing the O-ring seal</h2>
 <p class="note" style="margin-top:16px;">SolidWorks skills: global variables, linked dimensions, interference detection</p>
 <div class="row" style="margin-top:44px; gap:40px; align-items:flex-start;">
 <div class="col" style="width:528px; gap:18px;">
-<div style="width:528px; height:520px; background:#EFEFEF; border-radius:8px; box-sizing:border-box; padding:48px 40px; display:flex; flex-direction:column; justify-content:center; gap:20px;"><p style="font-family:'Geist Mono', monospace; font-size:28px; color:#141414;">oring_cs = 3</p><p style="font-family:'Geist Mono', monospace; font-size:28px; color:#141414;">squeeze = 0.25</p><p style="font-family:'Geist Mono', monospace; font-size:28px; color:#2B63C2;">groove_d = 3 × 0.75 = 2.25</p><p style="font-family:'Geist Mono', monospace; font-size:28px; color:#2B63C2;">groove_w = 1.4 × 3 = 4.2</p><p class="note" style="margin-top:12px;">SolidWorks global variables</p></div>
+<img src="/work/turtle-buoy/laci-demo-day/748da18e.webp" alt="SolidWorks Global Variables: oring_cs 3, squeeze 0.25, groove_d 2.25, groove_w 4.20" style="width:528px; height:520px; object-fit:contain; background:#EFEFEF; border-radius:8px;">
 <p class="n">1</p><h3>Rule</h3><p style="font-size:30px; line-height:1.35;">Squeeze a 3 mm O-ring about 25%.</p>
 </div>
 <div class="col" style="width:528px; gap:18px;">
-<img src="/work/turtle-buoy/laci-demo-day/groove.webp" alt="Groove sketch with dimensions linked to groove_w 4.20 and groove_d 2.25" style="width:528px; height:520px; object-fit:contain; background:#EFEFEF; border-radius:8px;">
+<img src="/work/turtle-buoy/laci-demo-day/0dc6ee41.webp" alt="Groove sketch with dimensions linked to groove_w 4.20 and groove_d 2.25" style="width:528px; height:520px; object-fit:contain; background:#EFEFEF; border-radius:8px;">
 <p class="n">2</p><h3>Equations</h3><p style="font-size:30px; line-height:1.35;">The groove sizes itself: 2.25 mm deep, 4.2 mm wide.</p>
 </div>
 <div class="col" style="width:528px; gap:18px;">
@@ -177,7 +177,7 @@ body.shownotes #notes{display:block}
 <p class="note" style="margin-top:16px;">SolidWorks skills: materials, mass properties, override mass</p>
 <div class="row" style="margin-top:44px; gap:72px; align-items:flex-start;">
 <div class="col" style="width:880px; gap:16px;">
-<img src="/work/turtle-buoy/laci-demo-day/massmodel.webp" alt="Section view of the assembled buoy in SolidWorks: dome, board on its tray, battery and ballast" style="width:880px; height:600px; object-fit:contain; background:#EFEFEF; border-radius:8px;">
+<img src="/work/turtle-buoy/laci-demo-day/2d6db19e.webp" alt="Mass Properties of the final turtle buoy: 250.25 grams, center of mass Y = -9.17 mm" style="width:880px; height:600px; object-fit:contain; background:#EFEFEF; border-radius:8px;">
 <p style="font-size:28px; line-height:1.35;">Board and battery use their real weights (15 g, 38 g) via Override Mass. The steel disc does the rest.</p>
 </div>
 <div class="col grow" style="gap:40px; padding-top:8px;">
