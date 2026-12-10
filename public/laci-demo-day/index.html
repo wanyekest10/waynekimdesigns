@@ -73,16 +73,16 @@ body.shownotes #notes{display:block}
 
 </section>
 
-<section data-notes="This is Turtle Buoy: a floating, sealed shell for river sensors. Why a turtle? Turtles live in the river and seem to know it. A turtle is something people recognize and might talk to, more like a neighbor than an instrument. I didn&#x27;t design one product. I designed a foundation. The shell, the seal and the ballast stay the same, and what goes inside depends on who it&#x27;s for. Kayakers might ask: is it rough? River surfers: is the wave on? People near the banks: is it rising? River groups: is it clean? And every version carries a humidity sensor inside to answer one more question: is it still dry? So where did this come from? (about 35 s)" id="pathways">
+<section data-notes="This is Turtle Buoy: a floating, sealed shell for river sensors. (Click) Why a turtle? Turtles live in the river and seem to know it. A turtle is something people recognize and might talk to, more like a neighbor than an instrument. (Click) I didn&#x27;t design one product. I designed a foundation. The shell, the seal and the ballast stay the same, and what goes inside depends on who it&#x27;s for. Kayakers might ask: is it rough? River surfers: is the wave on? People near the banks: is it rising? River groups: is it clean? And every version carries a humidity sensor inside to answer one more question: is it still dry? So where did this come from? (about 35 s)" id="pathways">
 <p class="progress">● ○ ○&nbsp;&nbsp;Why</p>
 <h2>One shell, different insides</h2>
 <p class="lede" style="margin-top:16px;">The shell, seal and ballast stay the same. What goes inside depends on who it's for.</p>
 <div class="row" style="margin-top:28px; gap:40px; align-items:center; justify-content:center;">
-<div class="col" style="width:517px; gap:10px; text-align:right;"><h3>A turtle on purpose</h3><p class="small">Turtles live in the river. A familiar creature people can engage with, not an instrument.</p></div>
+<div class="col fragment" data-fragment-index="1" style="width:517px; gap:10px; text-align:right;"><h3><span style="color:#2b63c2">Why a "turtle"?</span></h3><p class="small">Turtles live in the river. A familiar creature people can engage with, not an instrument.</p></div>
 <video poster="/laci-demo-day/a0c1d390.webp" src="/laci-demo-day/hero-loop.mp4" muted loop playsinline preload="auto" aria-label="The turtle buoy floating in water, then opening from the side to show the parts inside" style="width:510px; height:340px; object-fit:cover; border-radius:12px;"></video>
-<div class="col" style="width:517px; gap:10px;"><h3 style="color:#2B63C2;">Every version</h3><p class="small">A humidity sensor inside answers one more question: is it still dry?</p></div>
+<div class="col fragment" data-fragment-index="2" style="width:517px; gap:10px;"><h3 style="color:#2B63C2;">Every version</h3><p class="small">A humidity sensor inside answers one more question: is it still dry?</p></div>
 </div>
-<svg viewBox="0 0 1664 84" width="1664" height="84" style="display:block;">
+<svg class="fragment" data-fragment-index="2" aria-label="Dashed lines from the buoy fan out to four swappable trays" viewBox="0 0 1664 84" width="1664" height="84" style="display:block;">
 <g stroke="#8C8A82" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
 <line x1="832" y1="4" x2="193" y2="60"/><line x1="832" y1="4" x2="619" y2="60"/><line x1="832" y1="4" x2="1045" y2="60"/><line x1="832" y1="4" x2="1471" y2="60"/>
 </g>
@@ -90,7 +90,7 @@ body.shownotes #notes{display:block}
 <rect x="113" y="62" width="160" height="20" rx="4"/><rect x="539" y="62" width="160" height="20" rx="4"/><rect x="965" y="62" width="160" height="20" rx="4"/><rect x="1391" y="62" width="160" height="20" rx="4"/>
 </g>
 </svg>
-<div style="display:grid; grid-template-columns:repeat(4,1fr); column-gap:40px; margin-top:24px; text-align:center;">
+<div class="fragment" data-fragment-index="2" style="display:grid; grid-template-columns:repeat(4,1fr); column-gap:40px; margin-top:24px; text-align:center;">
 <div class="col" style="gap:14px;"><h3 style="font-size:36px;">Kayakers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is it rough?</p><p style="font-size:28px;">Temperature and motion</p></div>
 <div class="col" style="gap:14px;"><h3 style="font-size:36px;">River surfers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is the wave on?</p><p style="font-size:28px;">Flow, with a nearby gauge</p></div>
 <div class="col" style="gap:14px;"><h3 style="font-size:36px;">Near the banks</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is it rising?</p><p style="font-size:28px;">Water level, from a bridge</p></div>
@@ -277,8 +277,9 @@ function show(n,fromBack){
   document.getElementById('notes').textContent=S[i].dataset.notes||'';
   history.replaceState(null,'','#'+(i+1));
 }
-function next(){const f=S[i].querySelector('.fragment:not(.visible)');if(f)f.classList.add('visible');else if(i<S.length-1)show(i+1)}
-function prev(){const v=[...S[i].querySelectorAll('.fragment.visible')];if(v.length)v.pop().classList.remove('visible');else if(i>0)show(i-1,true)}
+function grp(f){return f.dataset.fragmentIndex??('_'+[...S[i].querySelectorAll('.fragment')].indexOf(f))}
+function next(){const h=[...S[i].querySelectorAll('.fragment:not(.visible)')];if(h.length){const g=grp(h[0]);h.filter(f=>grp(f)===g).forEach(f=>f.classList.add('visible'))}else if(i<S.length-1)show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.fragment.visible')];if(v.length){const g=grp(v[v.length-1]);v.filter(f=>grp(f)===g).forEach(f=>f.classList.remove('visible'))}else if(i>0)show(i-1,true)}
 addEventListener('keydown',e=>{
   if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
   else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
