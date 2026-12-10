@@ -3,21 +3,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Turtle Buoy · LACI Demo Day · Wayne Kim</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
 <style>
+@font-face{font-family:'Instrument Sans';src:url(/fonts/instrument-sans-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Instrument Sans';src:url(/fonts/instrument-sans-latin-500-normal.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Geist Mono';src:url(/fonts/geist-mono-latin-400-normal.woff2) format('woff2');font-weight:400}
 html,body{margin:0;height:100%;background:#1b1b1a;overflow:hidden}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
 #stage>section{position:absolute;inset:0;width:1920px;height:1080px;visibility:hidden;opacity:0;transition:opacity .35s ease}
 #stage>section.on{visibility:visible;opacity:1}
 #stage a{color:inherit}
-.credit{position:absolute;left:128px;bottom:44px;font-size:18px!important;color:#6A6862!important}
-section { padding:128px; box-sizing:border-box; display:flex; flex-direction:column; font-family:'Inter', Arial, sans-serif; color:#141414; background:#D9D6CB; }
+.credit{position:absolute;left:128px;bottom:44px;font-family:'Geist Mono',monospace;letter-spacing:-0.02em;font-size:18px!important;color:#6A6862!important}
+section { padding:128px; box-sizing:border-box; display:flex; flex-direction:column; font-family:'Instrument Sans', Arial, sans-serif; color:#141414; background:#D9D6CB; }
 section.dark { background:#D9D6CB; color:#141414; }
-h1, h2, h3 { font-family:'Inter', Arial, sans-serif; margin:0; color:#141414; }
-h1 { border-top:1px solid #141414; padding-top:28px; font-size:120px; line-height:1.0; letter-spacing:-0.03em; font-weight:300; }
-h2 { border-top:1px solid #141414; padding-top:24px; font-size:64px; line-height:1.1; letter-spacing:-0.02em; font-weight:300; }
-h3 { font-size:30px; line-height:1.25; font-weight:600; }
+h1, h2, h3 { font-family:'Instrument Sans', Arial, sans-serif; margin:0; color:#141414; }
+h1 { border-top:1px solid #141414; padding-top:28px; font-size:120px; line-height:1.0; letter-spacing:-0.04em; font-weight:500; }
+h2 { border-top:1px solid #141414; padding-top:24px; font-size:64px; line-height:1.1; letter-spacing:-0.03em; font-weight:500; }
+h3 { font-size:30px; line-height:1.25; font-weight:500; letter-spacing:-0.01em; }
 p { font-size:28px; line-height:1.45; margin:0; color:#3C3B37; }
 section.dark p { color:#3C3B37; }
 section.dark h1, section.dark h2, section.dark h3 { color:#141414; }
@@ -25,7 +27,7 @@ section.dark h1, section.dark h2, section.dark h3 { color:#141414; }
 section.dark .eyebrow { color:#6A6862; }
 .lede { font-size:32px; line-height:1.4; color:#141414; }
 .small { font-size:24px; line-height:1.45; }
-.n { font-size:24px; font-weight:600; color:#2B63C2; }
+.n { font-family:'Geist Mono', ui-monospace, monospace; font-size:24px; font-weight:400; letter-spacing:-0.02em; color:#2B63C2; }
 section.dark .n { color:#2B63C2; }
 .row { display:flex; flex-direction:row; gap:48px; }
 .col { display:flex; flex-direction:column; gap:20px; }
@@ -35,28 +37,28 @@ section.dark .rule { border-top:1px solid #8C8A82; }
 .card { display:flex; flex-direction:column; gap:14px; border-top:1px solid #8C8A82; padding-top:24px; }
 section.dark .card { border-top:1px solid #8C8A82; }
 .phone { width:440px; background:#EAE8E1; border:1px solid #8C8A82; border-radius:44px; padding:28px 26px 32px; display:flex; flex-direction:column; gap:14px; }
-.who { font-size:24px; font-weight:600; color:#141414; text-align:center; padding-bottom:10px; border-bottom:1px solid #C9C6BB; }
+.who { font-size:24px; font-weight:500; color:#141414; text-align:center; padding-bottom:10px; border-bottom:1px solid #C9C6BB; }
 .me { align-self:flex-end; max-width:330px; background:#2B63C2; color:#F5F6F8; border-radius:24px; padding:14px 20px; font-size:24px; line-height:1.35; }
 .tu { align-self:flex-start; max-width:360px; background:#D9D6CB; color:#141414; border-radius:24px; padding:14px 20px; font-size:24px; line-height:1.35; }
 .panel img { border-radius:8px; }
-.tag { font-size:24px; font-weight:600; }
+.tag { font-size:24px; font-weight:500; }
 .blue { color:#2B63C2; }
 .amber { color:#2B63C2; }
 .red { color:#2B63C2; }
 table { border-collapse:collapse; width:100%; }
-th { font-size:24px; font-weight:600; text-align:left; color:#141414; padding:0 24px 14px 0; border-bottom:1px solid #141414; }
+th { font-size:24px; font-weight:500; text-align:left; color:#141414; padding:0 24px 14px 0; border-bottom:1px solid #141414; }
 td { font-size:24px; line-height:1.4; color:#3C3B37; padding:14px 24px 14px 0; border-bottom:1px solid #B5B2A8; vertical-align:top; }
-td.k { font-weight:600; color:#141414; }
-.note { font-size:24px; color:#6A6862; }
+td.k { font-weight:500; color:#141414; }
+.note { font-family:'Geist Mono', ui-monospace, monospace; font-size:22px; letter-spacing:-0.02em; color:#6A6862; }
 section.dark .note { color:#6A6862; }
-.progress { position:absolute; top:56px; right:128px; width:400px; text-align:right; font-size:24px; color:#6A6862; letter-spacing:0.04em; }
+.progress { position:absolute; top:56px; right:128px; width:400px; text-align:right; font-family:'Geist Mono', ui-monospace, monospace; font-size:22px; color:#6A6862; letter-spacing:-0.02em; }
 .fragment { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
 .fragment.visible { opacity:1; transform:none; }
 .shot { width:100%; height:400px; object-fit:cover; border-radius:8px; }
 
-#count{position:fixed;right:14px;bottom:10px;font:12px Inter,sans-serif;color:#8C8A82;opacity:0;transition:opacity .3s}
+#count{position:fixed;right:14px;bottom:10px;font:12px 'Geist Mono',monospace;color:#8C8A82;opacity:0;transition:opacity .3s}
 body.ui #count{opacity:1}
-#notes{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:rgba(20,20,20,.92);color:#eee;font:20px/1.5 Inter,sans-serif;padding:18px 28px;display:none;z-index:5}
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:rgba(20,20,20,.92);color:#eee;font:20px/1.5 'Instrument Sans',sans-serif;padding:18px 28px;display:none;z-index:5}
 body.shownotes #notes{display:block}
 </style></head>
 <body>
@@ -91,10 +93,10 @@ body.shownotes #notes{display:block}
 </g>
 </svg>
 <div class="fragment" data-fragment-index="2" style="display:grid; grid-template-columns:repeat(4,1fr); column-gap:40px; margin-top:24px; text-align:center;">
-<div class="col" style="gap:14px;"><h3 style="font-size:36px;">Kayakers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is it rough?</p><p style="font-size:28px;">Temperature and motion</p></div>
-<div class="col" style="gap:14px;"><h3 style="font-size:36px;">River surfers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is the wave on?</p><p style="font-size:28px;">Flow, with a nearby gauge</p></div>
-<div class="col" style="gap:14px;"><h3 style="font-size:36px;">Near the banks</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is it rising?</p><p style="font-size:28px;">Water level, from a bridge</p></div>
-<div class="col" style="gap:14px;"><h3 style="font-size:36px;">River groups</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:300; color:#141414;">Is it clean?</p><p style="font-size:28px;">Turbidity and conductivity</p></div>
+<div class="col" style="gap:14px;"><h3 style="font-size:36px;">Kayakers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:400; color:#141414;">Is it rough?</p><p style="font-size:28px;">Temperature and motion</p></div>
+<div class="col" style="gap:14px;"><h3 style="font-size:36px;">River surfers</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:400; color:#141414;">Is the wave on?</p><p style="font-size:28px;">Flow, with a nearby gauge</p></div>
+<div class="col" style="gap:14px;"><h3 style="font-size:36px;">Near the banks</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:400; color:#141414;">Is it rising?</p><p style="font-size:28px;">Water level, from a bridge</p></div>
+<div class="col" style="gap:14px;"><h3 style="font-size:36px;">River groups</h3><p style="font-size:48px; line-height:1.1; white-space:nowrap; font-weight:400; color:#141414;">Is it clean?</p><p style="font-size:28px;">Turbidity and conductivity</p></div>
 </div>
 
 </section>
@@ -182,9 +184,9 @@ body.shownotes #notes{display:block}
 <p class="small">Board and battery use their real weights (15 g, 38 g) via Override Mass. The steel disc does the rest.</p>
 </div>
 <div class="col grow" style="gap:40px; padding-top:8px;">
-<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:300; letter-spacing:-0.02em; color:#141414;">250 g</p><p class="small">total mass, with steel ballast</p></div>
-<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:300; letter-spacing:-0.02em; color:#141414;">−9 mm</p><p class="small">center of gravity below center, so it should right itself</p></div>
-<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:300; letter-spacing:-0.02em; color:#141414;">~2 mm</p><p class="small">waterline below the seam (hand calc)</p></div>
+<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:400; letter-spacing:-0.02em; color:#141414;">250 g</p><p class="small">total mass, with steel ballast</p></div>
+<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:400; letter-spacing:-0.02em; color:#141414;">−9 mm</p><p class="small">center of gravity below center, so it should right itself</p></div>
+<div class="col rule" style="gap:8px;"><p style="font-size:72px; line-height:1.05; font-weight:400; letter-spacing:-0.02em; color:#141414;">~2 mm</p><p class="small">waterline below the seam (hand calc)</p></div>
 </div>
 </div>
 
