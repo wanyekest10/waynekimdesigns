@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Turtle Buoy · LACI Demo Day · Wayne Kim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#1b1b1a;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;visibility:hidden;opacity:0;transition:opacity .35s ease}
+#stage>section.on{visibility:visible;opacity:1}
+#stage a{color:inherit}
+.credit{position:absolute;left:128px;bottom:44px;font-size:18px!important;color:#6A6862!important}
+section { padding:128px; box-sizing:border-box; display:flex; flex-direction:column; font-family:'Inter', Arial, sans-serif; color:#141414; background:#D9D6CB; }
+section.dark { background:#D9D6CB; color:#141414; }
+h1, h2, h3 { font-family:'Inter', Arial, sans-serif; margin:0; color:#141414; }
+h1 { border-top:1px solid #141414; padding-top:28px; font-size:120px; line-height:1.0; letter-spacing:-0.03em; font-weight:300; }
+h2 { border-top:1px solid #141414; padding-top:24px; font-size:64px; line-height:1.1; letter-spacing:-0.02em; font-weight:300; }
+h3 { font-size:30px; line-height:1.25; font-weight:600; }
+p { font-size:28px; line-height:1.45; margin:0; color:#3C3B37; }
+section.dark p { color:#3C3B37; }
+section.dark h1, section.dark h2, section.dark h3 { color:#141414; }
+.eyebrow { font-size:24px; font-weight:400; letter-spacing:0.02em; color:#6A6862; margin:0 0 20px; }
+section.dark .eyebrow { color:#6A6862; }
+.lede { font-size:32px; line-height:1.4; color:#141414; }
+.small { font-size:24px; line-height:1.45; }
+.n { font-size:24px; font-weight:600; color:#2B63C2; }
+section.dark .n { color:#2B63C2; }
+.row { display:flex; flex-direction:row; gap:48px; }
+.col { display:flex; flex-direction:column; gap:20px; }
+.grow { flex:1; }
+.rule { border-top:1px solid #8C8A82; padding-top:20px; }
+section.dark .rule { border-top:1px solid #8C8A82; }
+.card { display:flex; flex-direction:column; gap:14px; border-top:1px solid #8C8A82; padding-top:24px; }
+section.dark .card { border-top:1px solid #8C8A82; }
+.phone { width:440px; background:#EAE8E1; border:1px solid #8C8A82; border-radius:44px; padding:28px 26px 32px; display:flex; flex-direction:column; gap:14px; }
+.who { font-size:24px; font-weight:600; color:#141414; text-align:center; padding-bottom:10px; border-bottom:1px solid #C9C6BB; }
+.me { align-self:flex-end; max-width:330px; background:#2B63C2; color:#F5F6F8; border-radius:24px; padding:14px 20px; font-size:24px; line-height:1.35; }
+.tu { align-self:flex-start; max-width:360px; background:#D9D6CB; color:#141414; border-radius:24px; padding:14px 20px; font-size:24px; line-height:1.35; }
+.panel img { border-radius:8px; }
+.tag { font-size:24px; font-weight:600; }
+.blue { color:#2B63C2; }
+.amber { color:#2B63C2; }
+.red { color:#2B63C2; }
+table { border-collapse:collapse; width:100%; }
+th { font-size:24px; font-weight:600; text-align:left; color:#141414; padding:0 24px 14px 0; border-bottom:1px solid #141414; }
+td { font-size:24px; line-height:1.4; color:#3C3B37; padding:14px 24px 14px 0; border-bottom:1px solid #B5B2A8; vertical-align:top; }
+td.k { font-weight:600; color:#141414; }
+.note { font-size:24px; color:#6A6862; }
+section.dark .note { color:#6A6862; }
+.progress { position:absolute; top:56px; right:128px; width:400px; text-align:right; font-size:24px; color:#6A6862; letter-spacing:0.04em; }
+.fragment { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+.fragment.visible { opacity:1; transform:none; }
+.shot { width:100%; height:400px; object-fit:cover; border-radius:8px; }
+
+#count{position:fixed;right:14px;bottom:10px;font:12px Inter,sans-serif;color:#8C8A82;opacity:0;transition:opacity .3s}
+body.ui #count{opacity:1}
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:rgba(20,20,20,.92);color:#eee;font:20px/1.5 Inter,sans-serif;padding:18px 28px;display:none;z-index:5}
+body.shownotes #notes{display:block}
+</style></head>
+<body>
+<div id="stage">
+<section data-notes="Hi, I&#x27;m Wayne. For my LACI final project I modeled a waterproof, floating buoy in SolidWorks. In five minutes: why, the model, how I checked that it stays dry and floats, and what I&#x27;d build next with the APC. (about 15 s)" id="cover" class="dark" style="padding:0; flex-direction:row;">
+<div class="col" style="width:820px; padding:128px 0 128px 128px; justify-content:space-between; box-sizing:border-box;">
+<div class="col" style="gap:0;">
+<h1>Turtle Buoy</h1>
+<p class="lede" style="margin-top:36px; width:640px;">A waterproof, floating base for river sensors.</p>
+</div>
+<div class="row" style="gap:96px;"><p class="small">LACI PDD Fellowship<br>Demo Day</p><p class="small">Wayne Kim<br>Interaction Designer &amp; Prototyper</p></div>
+</div>
+<video poster="/laci-demo-day/a0c1d390.webp" src="/laci-demo-day/hero-loop.mp4" muted loop playsinline preload="auto" aria-label="The turtle buoy floating in water, then opening from the side to show the parts inside" style="width:1100px; height:1080px; object-fit:cover; background:#EDEDED;"></video>
+
+</section>
+
+<section data-notes="Three things led me here. (Click) Water toys: my pool toy ideas kept hitting the same wall, keeping what&#x27;s inside dry. (Click) Ocean buoys: before I surf, I check buoy data, and it changes what I do. Rivers have nothing like it. (Click) And timing: on December 1, an El Niño storm swelled the LA River, and there were rescues in Elysian Valley, the stretch I&#x27;ll talk about. (about 40 s)" id="inspire">
+<p class="progress">● ○ ○&nbsp;&nbsp;Why</p>
+<h2>Water, data, and a storm pointed to the same gap</h2>
+<div class="row" style="margin-top:48px; gap:40px; align-items:flex-start;">
+<div class="col grow fragment" style="gap:16px;"><img class="shot" src="/laci-demo-day/6b1e8f1d.webp" alt="A red treasure-chest pool toy floating underwater with keys and trinkets sinking below it"><p class="n">1</p><h3>Water toys</h3><p class="small">My pool toy ideas kept hitting the same wall: keeping what's inside dry.</p></div>
+<div class="col grow fragment" style="gap:16px;"><img class="shot" src="/laci-demo-day/c24b463c.webp" alt="A yellow CDIP wave buoy floating in the ocean"><p class="n">2</p><h3>Ocean buoys</h3><p class="small">Buoy data tells me when to surf. Rivers have nothing like it.</p></div>
+<div class="col grow fragment" style="gap:16px;"><img class="shot" src="/laci-demo-day/66abfa2d.webp" alt="Aerial view of the LA River swollen with fast brown floodwater, trees half submerged"><p class="n">3</p><h3>The LA River</h3><p class="small">December 1: an El Niño storm swelled the river, with rescues in Elysian Valley.</p></div>
+</div>
+
+<p class="credit">Photos: <a href="https://goliathgames.us/?p=7291">Wahu Mystery Key Treasure Challenge</a>, Goliath Games &nbsp;/&nbsp; wave buoy, <a href="https://cdip.ucsd.edu/">CDIP, Scripps</a></p>
+</section>
+
+<section data-notes="So my question was: what would it take to put sensors in the LA River? Texting the river is one possible use, shown here. But first, something has to survive in the water: sealed, floating upright, and easy to open. v1 is that housing. Sensors and texting come later. (about 25 s)" id="question">
+<p class="progress">● ○ ○&nbsp;&nbsp;Why</p>
+<h2>What would it take to put sensors in the LA River?</h2>
+<div class="row" style="margin-top:56px; gap:96px; align-items:flex-start;">
+<div class="phone">
+<p class="who">Elysian Valley turtle</p>
+<p class="me">how’s the river this morning?</p>
+<p class="tu">62°F and calm at Rattlesnake Park right now. Herons near the Taylor Yard bridge. Check the zone status before you launch.</p>
+</div>
+<div class="col grow" style="gap:32px; padding-top:24px;">
+<p class="lede">To answer, something has to live in the water: sealed, floating upright, and easy to open for a new battery.</p>
+<p class="lede"><b>v1 is that housing.</b> Sensors and texting come later.</p>
+<p class="note">One possible use: texting the river. Replies are illustrative.</p>
+</div>
+</div>
+
+</section>
+
+<section data-notes="I&#x27;d start at Elysian Valley: about 2.5 miles of river, open to kayakers in summer, and everyone launches from Rattlesnake Park on Fletcher Drive. A good first place to test. (about 20 s)" id="where">
+<p class="progress">● ○ ○&nbsp;&nbsp;Why</p>
+<h2>Turtle #1 lives at the Elysian Valley put-in</h2>
+<div class="row" style="margin-top:48px; gap:72px; align-items:flex-start;">
+<svg aria-label="Schematic map of the LA River Elysian Valley recreation zone: put-in at Rattlesnake Park on Fletcher Drive, the Taylor Yard bridge midway, and the take-out near the 5 freeway, about 2.5 miles. Turtle buoy marked at the put-in." viewBox="0 0 900 660" width="900" height="660" style="background:#EAE8E1; border-radius:8px;">
+<path d="M 60 470 C 200 470, 260 560, 420 600" fill="none" stroke="#B5B2A8" stroke-width="10"/>
+<text x="70" y="450" font-family="Inter" font-size="22" fill="#6A6862">Riverside Dr</text>
+<path d="M 640 20 C 600 160, 470 220, 400 330 S 230 520, 150 640" fill="none" stroke="#C9C6BB" stroke-width="14" stroke-dasharray="2 0"/>
+<text x="545" y="60" font-family="Inter" font-size="24" font-weight="600" fill="#6A6862">I-5</text>
+<path d="M 150 60 C 260 130, 330 200, 420 280 S 620 430, 760 600" fill="none" stroke="#5B8FD9" stroke-width="22" stroke-linecap="round"/>
+<text x="470" y="250" font-family="Inter" font-size="26" font-weight="600" fill="#2B63C2" transform="rotate(38 470 250)">Los Angeles River</text>
+<line x1="470" y1="290" x2="560" y2="360" stroke="#141414" stroke-width="6"/>
+<text x="580" y="350" font-family="Inter" font-size="22" fill="#141414">Taylor Yard bridge</text>
+<circle cx="176" cy="80" r="26" fill="#2B63C2" stroke="#FFFFFF" stroke-width="5"/>
+<text x="176" y="89" text-anchor="middle" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">1</text>
+<text x="220" y="70" font-family="Inter" font-size="26" font-weight="600" fill="#141414">Put-in + turtle</text>
+<text x="220" y="100" font-family="Inter" font-size="22" fill="#3C3B37">Rattlesnake Park, Fletcher Dr</text>
+<circle cx="740" cy="578" r="14" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<text x="560" y="625" font-family="Inter" font-size="22" fill="#141414">Take-out near the 5</text>
+<text x="40" y="630" font-family="Inter" font-size="20" fill="#6A6862">Schematic, not to scale</text>
+</svg>
+<div class="col grow" style="gap:28px;">
+<div class="col rule" style="gap:6px;"><h3>2.5 miles of soft-bottom river</h3><p class="small">The Glendale Narrows, in Frogtown near downtown.</p></div>
+<div class="col rule" style="gap:6px;"><h3>Class 1 to 2 water</h3><p class="small">The faster of LA’s two paddling zones, so people check before they launch.</p></div>
+<div class="col rule" style="gap:6px;"><h3>Open in summer</h3><p class="small">The recreation zone opens around Memorial Day each year.</p></div>
+<div class="col rule" style="gap:6px;"><h3>Everyone starts here</h3><p class="small">One turtle at the put-in meets every paddler before they go.</p></div>
+</div>
+</div>
+
+</section>
+
+<section data-notes="Hold up the cup. This sits upside down full of smoothie and doesn&#x27;t leak. Threads pull the two pieces together, an O-ring seals, and a ledge stops it. The buoy uses all three. (about 20 s)" id="kitchen" style="padding:0; flex-direction:row;">
+<p class="progress">● ○ ○&nbsp;&nbsp;Why</p>
+<img src="/laci-demo-day/ae6694df.webp" alt="My NutriBullet cup held up in front of the SolidWorks cutaway of the buoy: both have external threads and a stop ledge" style="width:1100px; height:1080px; object-fit:cover;">
+<div class="col" style="width:820px; padding:128px 128px 128px 96px; box-sizing:border-box; justify-content:center; gap:28px;">
+<h2>It started with my blender cup</h2>
+<p class="small"><span class="n">1</span>  Threads on the rim pull the lid down.</p>
+<p class="small"><span class="n">2</span>  A gasket in the lid does the sealing.</p>
+<p class="small"><span class="n">3</span>  A ledge stops the lid, so it never over-squeezes.</p>
+<p class="lede" style="margin-top:12px;">The buoy uses all three.</p>
+</div>
+
+</section>
+
+<section data-notes="Seven parts, modeled and then assembled. Top to bottom: the dome with the turtle shell, the O-ring at the seam, the tray with the board, the battery taped under the tray, and the steel disc. To service it, unscrew the dome and lift the tray out. (about 35 s)" id="model">
+<p class="progress">○ ● ○&nbsp;&nbsp;How</p>
+<h2>v1: a sealed sphere with the electronics on a tray</h2>
+<div class="row" style="margin-top:40px; gap:56px; align-items:flex-start;">
+<video poster="/laci-demo-day/f696232c.webp" src="/laci-demo-day/explode-loop.mp4" muted loop playsinline preload="auto" aria-label="The buoy pulls apart into its seven labeled parts, then closes again" style="width:900px; height:660px; object-fit:contain; background:#F4F4F2; border-radius:8px;"></video>
+<div class="col grow" style="gap:18px;">
+<p class="small"><span class="n">1</span>  Ø100 mm sphere, 3 mm walls, two halves that meet at a flange. Split lines give the dome its turtle scutes.</p>
+<p class="small"><span class="n">2</span>  The dome threads on (inspired by my NutriBullet cup) and squeezes a stock 99.5 × 3 mm O-ring.</p>
+<p class="small"><span class="n">3</span>  The flanges meet flat: a hard stop, so every close squeezes the same.</p>
+<p class="small"><span class="n">4</span>  A drop-in tray holds the Arduino MKR WiFi 1010, with the battery taped underneath, so it all lifts out as one piece.</p>
+<p class="small"><span class="n">5</span>  A Ø36 × 4 steel disc sits at the bottom as ballast.</p>
+</div>
+</div>
+
+</section>
+
+<section data-notes="Face-seal guidance says squeeze the O-ring about 25 percent. I wrote that as global variables, so the groove sizes itself from the O-ring: 2.25 deep, 4.2 wide. Then interference detection: the only overlap in the assembly is the O-ring against the dome, 447 cubic millimeters, which matches my hand calculation. That checks the geometry. It doesn&#x27;t prove it&#x27;s watertight. That still needs a leak test. (about 55 s)" id="dry">
+<p class="progress">○ ● ○&nbsp;&nbsp;How</p>
+<h2>Equations size the seal. Interference detection checks the fit.</h2>
+<p class="note" style="margin-top:16px;">CSWA skills: global variables, linked dimensions, interference detection</p>
+<div class="row" style="margin-top:44px; gap:40px; align-items:flex-start;">
+<div class="col" style="width:520px; gap:16px;">
+<img src="/laci-demo-day/748da18e.webp" alt="SolidWorks Global Variables: oring_cs 3, squeeze 0.25, groove_d 2.25, groove_w 4.20" style="width:520px; height:420px; object-fit:contain; background:#F2F0EA; border-radius:8px;">
+<p class="small"><span class="n">1</span>  Global variables: O-ring size and 25% squeeze set the groove, 2.25 deep × 4.2 wide.</p>
+</div>
+<div class="col" style="width:500px; gap:16px;">
+<img src="/laci-demo-day/0dc6ee41.webp" alt="Groove sketch with dimensions linked to groove_w 4.20 and groove_d 2.25" style="width:500px; height:420px; object-fit:contain; background:#F2F0EA; border-radius:8px;">
+<p class="small"><span class="n">2</span>  The sketch snapped from 2.79 to 2.25 when I linked the equation. A new O-ring updates the seal.</p>
+</div>
+<div class="col grow" style="gap:16px;">
+<img src="/laci-demo-day/2c6a025a.webp" alt="Interference Detection: one result, dome shell vs O-ring, 447.17 cubic millimeters, shown as a red ring" style="width:564px; height:420px; object-fit:contain; background:#F2F0EA; border-radius:8px;">
+<p class="small"><span class="n">3</span>  One overlap only: O-ring vs dome, 447 mm³. My hand calculation said about 447.</p>
+</div>
+</div>
+
+</section>
+
+<section data-notes="The first mass check said 188 grams, because every part defaulted to the density of water. With real materials, the real board and battery weights, and a steel disc, it&#x27;s 250 grams with the center of mass 9 mm low. By my hand calculation it should float with the seam just above the water and right itself. That&#x27;s a prediction. I haven&#x27;t floated it yet. (about 40 s)" id="float">
+<p class="progress">○ ● ○&nbsp;&nbsp;How</p>
+<h2>Real parts, real weights, then the steel</h2>
+<p class="note" style="margin-top:16px;">CSWA skills: materials, mass properties, override mass</p>
+<div class="row" style="margin-top:44px; gap:72px; align-items:flex-start;">
+<div class="col" style="width:880px; gap:16px;">
+<img src="/laci-demo-day/2d6db19e.webp" alt="Mass Properties of the final turtle buoy: 250.25 grams, center of mass Y = -9.17 mm" style="width:880px; height:560px; object-fit:contain; background:#F2F0EA; border-radius:8px;">
+<p class="small">Board and battery use their real weights (15 g, 38 g) via Override Mass. The steel disc does the rest.</p>
+</div>
+<div class="col grow" style="gap:40px; padding-top:8px;">
+<div class="col rule" style="gap:4px;"><h1>250 g</h1><p class="small">total mass, with steel ballast</p></div>
+<div class="col rule" style="gap:4px;"><h1>−9 mm</h1><p class="small">center of gravity below center, so it should right itself</p></div>
+<div class="col rule" style="gap:4px;"><h1>~2 mm</h1><p class="small">waterline below the seam (hand calc)</p></div>
+</div>
+</div>
+
+</section>
+
+<section data-notes="The build, all CSWA skills: revolves, closed profiles, cosmetic threads, split lines for the shell, and a section-view drawing. Every part shares one origin and axis, so mating was just lining up planes. (about 30 s)" id="built">
+<p class="progress">○ ● ○&nbsp;&nbsp;How</p>
+<h2>One origin, one axis, every part revolved</h2>
+<p class="note" style="margin-top:16px;">CSWA skills: revolve, shell, thin features, cosmetic threads, drawings</p>
+<div class="row" style="margin-top:48px; gap:34px; align-items:flex-start;">
+<div class="col" style="width:305px; gap:14px;"><img src="/laci-demo-day/c9ffc65c.webp" alt="Bottom shell wireframe with the flange and collar sketch" style="width:305px; height:300px; object-fit:contain; background:#F2F0EA; border-radius:8px;"><p class="small"><b>Revolve + shell.</b> Bottom shell, flange and collar as one L.</p></div>
+<div class="col" style="width:305px; gap:14px;"><img src="/laci-demo-day/6ef884fb.webp" alt="Dome sketch: thin revolve arc and the L-shaped flange dimensioned 44.3, 58 and 5" style="width:305px; height:300px; object-fit:contain; background:#F2F0EA; border-radius:8px;"><p class="small"><b>Thin revolve.</b> Dome in one feature, fully defined sketch.</p></div>
+<div class="col" style="width:305px; gap:14px;"><img src="/laci-demo-day/bcef0a85.webp" alt="Tray profile revolved: one closed 8-line sketch" style="width:305px; height:300px; object-fit:contain; background:#F2F0EA; border-radius:8px;"><p class="small"><b>Closed profile.</b> Tray clears the collar by 1 mm.</p></div>
+<div class="col" style="width:305px; gap:14px;"><img src="/laci-demo-day/26be668c.webp" alt="Shaded cosmetic threads inside the dome ring" style="width:305px; height:300px; object-fit:contain; background:#F2F0EA; border-radius:8px;"><p class="small"><b>Cosmetic threads.</b> Real profile is an APC question.</p></div>
+<div class="col" style="width:305px; gap:14px;"><img src="/laci-demo-day/0544fb99.webp" alt="Drawing sheet with front view, Section A-A and a 4:1 detail of the O-ring groove" style="width:305px; height:300px; object-fit:contain; background:#F2F0EA; border-radius:8px;"><p class="small"><b>Drawing.</b> Section A-A and a 4:1 detail of the seal.</p></div>
+</div>
+<p class="note" style="margin-top:40px;">Each part is sketched on the Front Plane around the origin, so all seven drop into the assembly already lined up.</p>
+
+</section>
+
+<section data-notes="Buoys like this already exist for scientists and shipping, and river gauges serve agencies. My angle is the person at the water&#x27;s edge. So the first step is one turtle as a research probe: do people check it and trust it? If they do, the next step is a few buoys run with a river partner who maintains them. (about 25 s)" id="vision">
+<p class="progress">○ ○ ●&nbsp;&nbsp;Next</p>
+<h2>One turtle first, then a small network</h2>
+<div class="row" style="margin-top:56px; gap:40px; align-items:stretch;">
+<div class="card grow"><p class="n">1</p><h3>A research probe</h3><p class="small">One turtle at the Elysian Valley put-in. Do people check it, trust it, and change their plans?</p><p class="small" style="margin-top:16px;"><b>Small and safe:</b> a study, not a safety service.</p></div>
+<div class="card grow"><p class="n">2</p><h3>A stewarded network</h3><p class="small">A river group or outfitter adopts a few buoys. I design the housing and how it talks to people; they own placement and upkeep.</p><p class="small" style="margin-top:16px;"><b>Local trust:</b> someone maintains it and is accountable.</p></div>
+</div>
+<p class="lede" style="margin-top:56px;">Ocean buoys serve scientists. River data serves agencies. This is for the person at the water's edge.</p>
+
+</section>
+
+<section data-notes="Next, with the APC, I&#x27;d start small: print the shells, dunk-test the seal, and float-test against the 250 gram prediction. That answers four open questions: does it stay dry, is ABS right, can we print real threads, and does it float where the model says. So my ask: I&#x27;m looking for help with one afternoon. Print, dunk, float. (about 25 s)" id="next" class="dark">
+<p class="progress">○ ○ ●&nbsp;&nbsp;Next</p>
+<h2>Where the APC can help</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; column-gap:80px; row-gap:44px; margin-top:52px;">
+<div class="card"><p class="n">1</p><h3>Leak test</h3><p style="font-size:30px; line-height:1.35;">Prove it stays dry before electronics go in: a paper towel inside and a dunk tank.</p></div>
+<div class="card"><p class="n">2</p><h3>Material and print sealing</h3><p style="font-size:30px; line-height:1.35;">Is ABS right for sun and river water, and how do we make a print watertight?</p></div>
+<div class="card"><p class="n">3</p><h3>Real threads</h3><p style="font-size:30px; line-height:1.35;">The model has cosmetic threads. Prototype a printable profile that squeezes the O-ring.</p></div>
+<div class="card"><p class="n">4</p><h3>Float test</h3><p style="font-size:30px; line-height:1.35;">Does it float upright where the model predicts: 250 g, center of mass 9 mm low?</p></div>
+</div>
+<p class="lede" style="font-size:40px; line-height:1.25; margin-top:48px;">I'm looking for help with one afternoon: print, dunk, float.</p>
+
+</section>
+
+<section data-notes="Thank you. If you&#x27;d like to collaborate on v1, I&#x27;d love to build it together. The QR code goes to the full case study, with the drawings and the model. Happy to take questions. (about 10 s)" id="thanks" class="dark">
+<p class="progress">○ ○ ●&nbsp;&nbsp;Next</p>
+<div class="row" style="flex:1; gap:96px; align-items:center; margin-top:40px;">
+<div class="col grow" style="gap:28px;">
+<h1 style="font-size:120px; line-height:1.05;">Thank you</h1>
+<p class="lede" style="font-size:48px; line-height:1.25;">I'd love to collaborate and build v1 together.</p>
+<p style="font-size:30px; color:#5F5E5A;">Wayne Kim &nbsp;/&nbsp; waynekimdesigns.com</p>
+</div>
+<div class="col" style="gap:16px; align-items:center;"><img src="/laci-demo-day/7c17a467.png" alt="QR code linking to waynekimdesigns.com/work/turtle-buoy" style="width:340px; height:340px; object-fit:contain;"><p style="font-size:28px;">Case study</p></div>
+</div>
+
+</section>
+
+</div>
+<div id="count"></div><div id="notes"></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],stage=document.getElementById('stage');
+let i=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(${-960*k}px,${-540*k}px) scale(${k})`}
+function show(n,fromBack){
+  i=Math.max(0,Math.min(S.length-1,n));
+  S.forEach((s,j)=>{s.classList.toggle('on',j===i);s.querySelectorAll('video').forEach(v=>{if(j===i){v.currentTime=0;v.play().catch(()=>{})}else v.pause()})});
+  S[i].querySelectorAll('.fragment').forEach(f=>f.classList.toggle('visible',!!fromBack));
+  document.getElementById('count').textContent=(i+1)+' / '+S.length;
+  document.getElementById('notes').textContent=S[i].dataset.notes||'';
+  history.replaceState(null,'','#'+(i+1));
+}
+function next(){const f=S[i].querySelector('.fragment:not(.visible)');if(f)f.classList.add('visible');else if(i<S.length-1)show(i+1)}
+function prev(){const v=[...S[i].querySelectorAll('.fragment.visible')];if(v.length)v.pop().classList.remove('visible');else if(i>0)show(i-1,true)}
+addEventListener('keydown',e=>{
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
+  else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1,true);
+  else if(e.key==='n'||e.key==='N')document.body.classList.toggle('shownotes');
+  else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+});
+addEventListener('click',e=>{if(e.target.closest('a'))return;(e.clientX>innerWidth/3?next:prev)()});
+let t;addEventListener('mousemove',()=>{document.body.classList.add('ui');clearTimeout(t);t=setTimeout(()=>document.body.classList.remove('ui'),1500)});
+addEventListener('resize',fit);fit();
+show((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
