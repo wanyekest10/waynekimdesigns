@@ -1,0 +1,41 @@
+---
+// Archive for the JPL page (/for/jpl/): the six selected first, then every other project. Unlisted.
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import Rows from '../../../components/Rows.astro';
+import { experiments } from '../../../data/experiments';
+const all = await getCollection('work');
+const workRow = (id: string) => {
+  const w: any = all.find((x) => x.id === id)!;
+  return { name: w.data.cardTitle ?? w.data.title, sub: w.data.label, line: w.data.summary, year: String(w.data.year), href: `/${w.data.listIn === 'experiments' ? 'play' : 'work'}/${w.id}/`, image: w.data.card ?? w.data.hero, preview: w.data.cardVideo };
+};
+const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
+const pick = ['raiseme-portal', 'glorify-groups', 'lume', 'living-fm', 'ai-translation', 'facilitation'];
+const GROUPS = [
+  { title: 'Selected for JPL', rows: pick.map(workRow) },
+  { title: 'More research', rows: [workRow('designit-futures')] },
+  { title: 'More prototypes', rows: [
+    workRow('room-tone'), workRow('toilet-paper-elevator'), workRow('turtle-buoy'), workRow('linee'), playRow('A Serious Fan'), playRow('Cloffice Desk'),
+  ] },
+  { title: 'Installations and play', rows: [
+    playRow('Mosaic of Memories'), workRow('bureau-of-sanctioned-sketching'), playRow('Mirrored Canvas'), playRow('Disco Never Died'), playRow('Dear Theo, Ever Yours'), playRow('Larvae Lagoon'), playRow('Tamer Kebap Eating Club'),
+  ] },
+];
+const tailor = { home: '/for/jpl/', links: [{ href: '/for/jpl/#work', label: 'Work' }, { href: '/for/jpl/archive/', label: 'Archive' }, { href: '/resume-jpl.pdf', label: 'Resume' }], back: { href: '/for/jpl/', label: '← Selected projects' }, closing: { prompt: 'Designing the tools that fly missions? Let’s talk.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-jpl.pdf', picks: pick.map((id) => `/work/${id}/`) };
+---
+<Base title="Archive, Wayne Kim" tailor={tailor} noindex>
+  <p class="back"><a href="/for/jpl/">← Selected projects</a></p>
+  <h1>Archive</h1>
+  <p class="lead">Research on complex tools first, then the things I’ve built.</p>
+  {GROUPS.map((g) => (
+  <section class="block">
+    <h2 class="section-title">{g.title}</h2>
+    <Rows rows={g.rows} />
+  </section>
+  ))}
+</Base>
+<style>
+  .back { margin-bottom: 24px; }
+  .lead { margin-bottom: 48px; max-width: 34em; }
+  .block + .block { margin-top: 64px; }
+</style>
