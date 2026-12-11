@@ -1,7 +1,7 @@
 ---
 title: Turtle Buoy
 slug: turtle-buoy
-headline: "A turtle-shaped buoy that keeps electronics dry and floats upright, built as the base for river sensors."
+headline: "A turtle-shaped buoy: a waterproof, floating home for sensors in the LA River."
 context: "LACI Product Design Fellowship, Demo Day model, 2026"
 year: "2026"
 order: 1.5
@@ -35,7 +35,7 @@ facts:
 
 ## Why I made it
 
-I've been curious about how to keep electronics dry in water, and how public data can help people make decisions. The <a href="https://laci.org/" target="_blank" rel="noopener">LACI</a> Product Design Fellowship ends with an individual SolidWorks project, so I used mine to explore both. This winter's El Niño could be one of the strongest on record, and most LA River data is built for agencies, not the people along it.
+I've been curious about how to keep electronics dry in water, and how public data can help people make decisions. The <a href="https://laci.org/" target="_blank" rel="noopener">LACI</a> Product Design Fellowship ends with an individual SolidWorks project, so I used mine to explore both. El Niño is here this winter, one of the strongest on record, and most LA River data is built for agencies, not the people along it.
 
 I already rely on sensors like this. Before I surf, I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a>. The river has nothing like that. This buoy is the first step: a sealed, upright housing for electronics and sensors that collect river data to help people make decisions.
 
@@ -61,10 +61,10 @@ There are seven parts, each modeled on its own in SolidWorks and then put togeth
 
 The idea came from my blender cup. I can leave it upside down full of smoothie and it doesn't leak. The two pieces thread together and squeeze an O-ring that sits in one of them, and a ledge keeps it from going too far.
 
-<figure class="pair">
-  <img src="/work/turtle-buoy-assets/cup-full.webp" alt="My NutriBullet cup full of smoothie ingredients, standing upside down on its threaded blade base without leaking"/>
+<figure class="pair natural">
+  <img src="/work/turtle-buoy-assets/cup-parts.webp" alt="The blender cup taken apart: the cup with threads on its rim and a ledge below them, the O-ring, and the lid"/>
   <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
-  <figcaption>The blender cup, and the cup in front of the model.</figcaption>
+  <figcaption>The cup taken apart: threads on the rim, the O-ring, and the lid. Then the cup in front of the model.</figcaption>
 </figure>
 
 <figure class="wide">
@@ -130,13 +130,14 @@ Every version also carries a humidity sensor inside the shell, to answer one mor
 
 ## Where the APC can help
 
-LACI's Advanced Prototyping Center (APC) is where I'd take this next. I'd want their advice on housing electronics in water, like condensation and sealing cable entries, and to start small: print the shells, dunk them, and float them.
+LACI's Advanced Prototyping Center (APC) is where I'd take this next. I'd want their advice on housing electronics in water, like condensation and sealing cable entries, and to start small: print the shells, float them, and dunk them.
 
 <div class="cols3" style="grid-template-columns:1fr 1fr">
-  <div><h4>1. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
+  <div><h4>1. Real threads</h4><p>The model only has cosmetic threads. Prototype a printable profile, pitch, and clearance that squeezes the O-ring.</p></div>
   <div><h4>2. Material and print sealing</h4><p>Is ABS right for sun and river water, and how do we make a printed shell watertight?</p></div>
-  <div><h4>3. Real threads</h4><p>The model only has cosmetic threads. Prototype a printable profile, pitch, and clearance that squeezes the O-ring.</p></div>
-  <div><h4>4. Float test</h4><p>Put the steel ballast in real water and check it floats upright where the model predicts: 250 g, center of mass 9 mm low.</p></div>
+  <div><h4>3. Float test</h4><p>Put the steel ballast in real water and check it floats upright where the model predicts: 250 g, center of mass 9 mm low.</p></div>
+  <div><h4>4. Leak testing</h4><p>Prove it stays dry before any electronics go in, starting with a paper towel inside and a dunk tank.</p></div>
+  <div><h4>5. Signal through the shell</h4><p>Can the data get out through plastic and water, and reach the shore?</p></div>
 </div>
 
 After that I'd add the first sensor and get the first reading from the river.
