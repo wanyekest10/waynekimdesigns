@@ -18,7 +18,7 @@ jumps:
   - { label: "Skip to where it could go", to: "why-river" }
   - { label: "Skip to the drawings", to: "the-drawings" }
 short:
-  - { lead: "The question.", text: "What if the LA River had its own buoys, like the ocean does?" }
+  - { lead: "The question.", text: "Ocean buoys tell surfers and boaters what the water is doing. What if the LA River had them too?" }
   - { lead: "What I built.", text: "A sealed, floating housing for an Arduino and battery, modeled in SolidWorks and checked with interference detection and mass properties." }
 skills: [CAD, Seal and ballast, Interaction design]
 contributions:
