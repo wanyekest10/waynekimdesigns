@@ -39,6 +39,18 @@ I've been curious about how to keep electronics dry in water, and how public dat
 
 I already rely on sensors like this. Before I surf, I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a>. The river has nothing like that. This buoy is the first step: a sealed, upright housing for electronics and sensors that collect river data to help people make decisions.
 
+<figure class="wide">
+  <div class="storyboard">
+    <img src="/work/turtle-buoy-assets/tx-person.webp" alt="Concept illustration: a person at home by the window, checking their phone before heading out"/>
+    <div class="chat" role="img" aria-label="Text thread: the person asks how the river is this morning, and the turtle replies that flow is low and steady, the rec zone at Elysian Valley is open today, and it is good to launch a kayak.">
+      <p class="q">How's the river this morning?</p>
+      <div class="a"><img src="/work/turtle-buoy-assets/tx-avatar.webp" alt=""/><p>Flow is low and steady, and the rec zone at Elysian Valley is open today. Good to launch your kayak.</p></div>
+    </div>
+    <img src="/work/turtle-buoy-assets/tx-river.webp" alt="Concept illustration: the turtle buoy floating in the LA River, sending a signal"/>
+  </div>
+  <figcaption>Imagined scenario: anyone can ask the river how it's doing and make their own call.</figcaption>
+</figure>
+
 <div id="the-model" style="scroll-margin-top:88px"></div>
 
 ## The model
