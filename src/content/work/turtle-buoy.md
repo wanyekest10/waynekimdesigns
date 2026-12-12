@@ -39,6 +39,20 @@ I've been curious about how to keep electronics dry in water, and how public dat
 
 I already rely on sensors like this. Before I surf, I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a>. The river has nothing like that. This buoy is the first step: a sealed, upright housing for electronics and sensors that collect river data to help people make decisions.
 
+<details class="fold-section">
+<summary>Concept inspiration</summary>
+
+<figure class="wide">
+  <div class="inspo">
+    <div><img src="/work/turtle-buoy-assets/inspo-pool-toy.webp" alt="A red treasure-chest pool toy floating underwater with keys and trinkets sinking below it"/><h4>Waterproof housing and materials</h4><p>I first thought about designing a pool toy, which raised the question of keeping things dry in water.</p></div>
+    <div><img src="/work/turtle-buoy-assets/inspo-surf-data.webp" alt="A yellow CDIP wave buoy in the ocean beside a Surfline surf report"/><h4>How people engage with data</h4><p>I check Surfline and offshore buoy data to decide whether, and where, I surf.</p></div>
+    <div><img src="/work/turtle-buoy-assets/inspo-la-river.webp" alt="The LA River on a calm day, and the same river flooded with fast brown water"/><h4>The LA River and El Niño</h4><p>Storms already flood it, and El Niño is here. What would people along it want to know?</p></div>
+  </div>
+  <figcaption>Photos: <a href="https://goliathgames.us/?p=7291" target="_blank" rel="noopener">Wahu Mystery Key Treasure Challenge, Goliath Games</a> / wave buoy, <a href="https://cdip.ucsd.edu/" target="_blank" rel="noopener">CDIP, Scripps</a> / surf report, <a href="https://www.surfline.com/" target="_blank" rel="noopener">Surfline</a> / LA River calm and flooding, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding" target="_blank" rel="noopener">The Guardian</a>.</figcaption>
+</figure>
+
+</details>
+
 <figure class="wide">
   <div class="storyboard">
     <img src="/work/turtle-buoy-assets/tx-person.webp" alt="Concept illustration: a person at home by the window, checking their phone before heading out"/>
