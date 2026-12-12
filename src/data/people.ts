@@ -34,6 +34,8 @@ const names = Object.keys(people).sort((a, b) => b.length - a.length);
 // Escape the text, then turn known names into links that open in a new tab.
 export function linkPeople(text: string): string {
   let out = esc(text);
+  // [label](url) becomes a link, so a fact can point somewhere (e.g. a slides page).
+  out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_m, l, u) => `<a href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${l}</a>`);
   for (const n of names) {
     const e = esc(n);
     if (!out.includes(e)) continue;

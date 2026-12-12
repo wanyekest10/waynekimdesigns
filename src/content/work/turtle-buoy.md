@@ -26,7 +26,7 @@ contributions:
   - { skill: "Seal and ballast", text: "Sized an O-ring seal from squeeze guidelines and set steel ballast so it floats upright" }
   - { skill: "Interaction design", text: "Sketched ways the river could talk back: a text reply for kayakers or open data for river groups" }
 facts:
-  - { label: "Project", value: "LACI Product Design Fellowship · Demo Day" }
+  - { label: "Project", value: "LACI Product Design Fellowship · Selected for Demo Day, Dec 11, 2026 · [View the slides →](/work/turtle-buoy/laci-demo-day/)" }
   - { label: "Role", value: "Designer, solo" }
   - { label: "Duration", value: "1 weekend, Dec 2026" }
   - { label: "SolidWorks", value: "Revolve · Global Variables · Revolved Cut · Split Line · Cosmetic Thread · Assembly · Interference Detection · Mass Properties · Override Mass · Section View · Drawings" }
@@ -161,5 +161,3 @@ After that I'd add the first sensor and get the first reading from the river.
 - **Using the origin on purpose.** All seven parts share one origin and axis, so mating them was just lining up planes.
 - **Split lines take patience.** Getting the turtle shell lines onto the outside of the dome took several tries and taught me how projection direction works.
 - **Checking the inputs.** Mass properties said 188 g until I set real materials and weights. Then it showed me the center of mass and how much steel I needed.
-
-I was selected to present this project at the LACI Product Design Fellowship Demo Day on December 11, 2026. <a href="/work/turtle-buoy/laci-demo-day/">View the slides →</a>
