@@ -39,28 +39,19 @@ I've been curious about how to keep electronics dry in water, and how public dat
 
 I already rely on sensors like this. Before I surf, I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a>. The river has nothing like that. This buoy is the first step: a sealed, upright housing for electronics and sensors that collect river data to help people make decisions.
 
-<details class="fold-section">
-<summary>Concept inspiration</summary>
-
 <figure class="wide">
   <div class="inspo">
-    <div><img src="/work/turtle-buoy-assets/inspo-pool-toy.webp" alt="A red treasure-chest pool toy floating underwater with keys and trinkets sinking below it"/><h4>Waterproof housing and materials</h4><p>I first thought about designing a pool toy, which raised the question of keeping things dry in water.</p></div>
-    <div><img src="/work/turtle-buoy-assets/inspo-surf-data.webp" alt="A yellow CDIP wave buoy in the ocean beside a Surfline surf report"/><h4>How people engage with data</h4><p>I check Surfline and offshore buoy data to decide whether, and where, I surf.</p></div>
-    <div><img src="/work/turtle-buoy-assets/inspo-la-river.webp" alt="The LA River on a calm day, and the same river flooded with fast brown water"/><h4>The LA River and El Niño</h4><p>Storms already flood it, and El Niño is here. What would people along it want to know?</p></div>
+    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-pool-toy.webp" alt="A red treasure-chest pool toy floating underwater with keys and trinkets sinking below it"/><p class="bubble">How do I keep what's inside dry?</p><p class="label">Waterproof housing</p></div>
+    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-surf-data.webp" alt="A yellow CDIP wave buoy in the ocean beside a Surfline surf report"/><p class="bubble">Is it worth paddling out today?</p><p class="label">Data people act on</p></div>
+    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-la-river.webp" alt="The LA River on a calm day, and the same river flooded with fast brown water"/><p class="bubble">Is it rising?</p><p class="label">LA River + El Niño</p></div>
   </div>
-  <figcaption>Photos: <a href="https://goliathgames.us/?p=7291" target="_blank" rel="noopener">Wahu Mystery Key Treasure Challenge, Goliath Games</a> / wave buoy, <a href="https://cdip.ucsd.edu/" target="_blank" rel="noopener">CDIP, Scripps</a> / surf report, <a href="https://www.surfline.com/" target="_blank" rel="noopener">Surfline</a> / LA River calm and flooding, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding" target="_blank" rel="noopener">The Guardian</a>.</figcaption>
+  <figcaption>Concept inspiration. Photos: <a href="https://goliathgames.us/?p=7291" target="_blank" rel="noopener">Wahu Mystery Key Treasure Challenge, Goliath Games</a> / wave buoy, <a href="https://cdip.ucsd.edu/" target="_blank" rel="noopener">CDIP, Scripps</a> / surf report, <a href="https://www.surfline.com/" target="_blank" rel="noopener">Surfline</a> / LA River calm and flooding, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding" target="_blank" rel="noopener">The Guardian</a>.</figcaption>
 </figure>
-
-</details>
 
 <figure class="wide">
   <div class="storyboard">
-    <img src="/work/turtle-buoy-assets/tx-person.webp" alt="Concept illustration: a person at home by the window, checking their phone before heading out"/>
-    <div class="chat" role="img" aria-label="Text thread: the person asks how the river is this morning, and the turtle replies that flow is low and steady, the rec zone at Elysian Valley is open today, and it is good to launch a kayak.">
-      <p class="q">How's the river this morning?</p>
-      <div class="a"><img src="/work/turtle-buoy-assets/tx-avatar.webp" alt=""/><p>Flow is low and steady, and the rec zone at Elysian Valley is open today. Good to launch your kayak.</p></div>
-    </div>
-    <img src="/work/turtle-buoy-assets/tx-river.webp" alt="Concept illustration: the turtle buoy floating in the LA River, sending a signal"/>
+    <div class="scene"><img src="/work/turtle-buoy-assets/tx-person.webp" alt="Concept illustration: a person at home by the window, texting the river before heading out"/><p class="q">How's the river this morning?</p></div>
+    <div class="scene"><img src="/work/turtle-buoy-assets/tx-river.webp" alt="Concept illustration: the turtle buoy in the LA River replies by text"/><p class="a"><span class="long">Flow is low and steady, and the rec zone at Elysian Valley is open today. Good to launch your kayak.</span><span class="short">Low and steady. Rec zone's open. Good to launch your kayak.</span></p></div>
   </div>
   <figcaption>Imagined scenario: anyone can ask the river how it's doing and make their own call.</figcaption>
 </figure>
