@@ -161,3 +161,5 @@ After that I'd add the first sensor and get the first reading from the river.
 - **Using the origin on purpose.** All seven parts share one origin and axis, so mating them was just lining up planes.
 - **Split lines take patience.** Getting the turtle shell lines onto the outside of the dome took several tries and taught me how projection direction works.
 - **Checking the inputs.** Mass properties said 188 g until I set real materials and weights. Then it showed me the center of mass and how much steel I needed.
+
+I was selected to present this project at the LACI Product Design Fellowship Demo Day on December 11, 2026. <a href="/work/turtle-buoy/laci-demo-day/">View the slides →</a>
