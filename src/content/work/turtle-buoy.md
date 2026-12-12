@@ -40,15 +40,6 @@ I've been curious about how to keep electronics dry in water, and how public dat
 I already rely on sensors like this. Before I surf, I check <a href="https://medium.com/surfline-labs/surf-forecast-accuracy-b563605f104c" target="_blank" rel="noopener">Surfline</a> and <a href="https://www.ndbc.noaa.gov/" target="_blank" rel="noopener">offshore buoy data</a>. The river has nothing like that. This buoy is the first step: a sealed, upright housing for electronics and sensors that collect river data to help people make decisions.
 
 <figure class="wide">
-  <div class="inspo">
-    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-pool-toy.webp" alt="A red treasure-chest pool toy floating underwater with keys and trinkets sinking below it"/><p class="bubble">How do I keep what's inside dry?</p><p class="label">Waterproof housing</p></div>
-    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-surf-data.webp" alt="A yellow CDIP wave buoy in the ocean beside a Surfline surf report"/><p class="bubble">Is it worth paddling out today?</p><p class="label">Data people act on</p></div>
-    <div class="scene"><img src="/work/turtle-buoy-assets/inspo-la-river.webp" alt="The LA River on a calm day, and the same river flooded with fast brown water"/><p class="bubble">Is it rising?</p><p class="label">LA River + El Niño</p></div>
-  </div>
-  <figcaption>Concept inspiration. Photos: <a href="https://goliathgames.us/?p=7291" target="_blank" rel="noopener">Wahu Mystery Key Treasure Challenge, Goliath Games</a> / wave buoy, <a href="https://cdip.ucsd.edu/" target="_blank" rel="noopener">CDIP, Scripps</a> / surf report, <a href="https://www.surfline.com/" target="_blank" rel="noopener">Surfline</a> / LA River calm and flooding, <a href="https://www.theguardian.com/us-news/2024/feb/06/los-angeles-river-pictures-rain-storms-flooding" target="_blank" rel="noopener">The Guardian</a>.</figcaption>
-</figure>
-
-<figure class="wide">
   <div class="storyboard">
     <div class="scene"><img src="/work/turtle-buoy-assets/tx-person.webp" alt="Concept illustration: a person at home by the window, texting the river before heading out"/><p class="q">How's the river this morning?</p></div>
     <div class="scene"><img src="/work/turtle-buoy-assets/tx-river.webp" alt="Concept illustration: the turtle buoy in the LA River replies by text"/><p class="a"><span class="long">Flow is low and steady, and the rec zone at Elysian Valley is open today. Good to launch your kayak.</span><span class="short">Low and steady. Rec zone's open. Good to launch your kayak.</span></p></div>
@@ -78,10 +69,10 @@ There are seven parts, each modeled on its own in SolidWorks and then put togeth
 
 The idea came from my blender cup. I can leave it upside down full of smoothie and it doesn't leak. The two pieces thread together and squeeze an O-ring that sits in one of them, and a ledge keeps it from going too far.
 
-<figure class="pair natural">
-  <img src="/work/turtle-buoy-assets/cup-parts.webp" alt="The blender cup taken apart: the cup with threads on its rim and a ledge below them, the O-ring, and the lid"/>
+<figure class="pair natural side">
+  <div class="badged"><img src="/work/turtle-buoy-assets/cup-parts.webp" alt="The blender cup taken apart: 1, threads on the rim; 2, the O-ring; 3, the ledge below the threads; and the lid"/><span class="num-badge" style="left:66%;top:8%">1</span><span class="num-badge" style="left:21%;top:14%">3</span><span class="num-badge" style="left:8%;top:71%">2</span></div>
   <img src="/work/turtle-buoy-assets/cup.webp" alt="The empty blender cup's threaded rim held up in front of the SolidWorks cutaway of the buoy"/>
-  <figcaption>The cup taken apart: threads on the rim, the O-ring, and the lid. Then the cup in front of the model.</figcaption>
+  <figcaption><span class="num">1</span> Threads on the rim pull the lid down. <span class="num">2</span> An O-ring in the lid does the sealing. <span class="num">3</span> A ledge stops the lid from over-squeezing. Then the cup in front of the model.</figcaption>
 </figure>
 
 <figure class="wide">
