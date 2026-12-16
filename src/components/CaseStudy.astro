@@ -126,7 +126,8 @@ if (d.tryIt) toc.unshift({ depth: 2, slug: 'try-it', text: 'Try it', num: '01', 
   });
   new IntersectionObserver(([en]) => send({ rtHold: !en.isIntersecting }), { threshold: 0.15 }).observe(fig);
 })();
-// room_tone preview: tapping a stage row plays that moment's clip.
+// room_tone preview: the clips play through the stages on their own (the pause ending), and the matching row lights up.
+// A clip that covers two stages splits its time between them. Tapping a row jumps there and the cycle carries on.
 (() => {
   const fig = document.querySelector<HTMLElement>('figure.rt-vsync');
   if (!fig) return;
@@ -134,15 +135,38 @@ if (d.tryIt) toc.unshift({ depth: 2, slug: 'try-it', text: 'Try it', num: '01', 
   const nav = document.querySelector<HTMLElement>('.nav');
   const setNav = () => { if (nav) document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px'); };
   setNav(); addEventListener('resize', setNav);
+  // Each step: one clip and the rows it covers, in order. Row 5 (keep working) is only reached by tapping.
+  const steps = [
+    { clip: 'step-1-launch', rows: [0] },
+    { clip: 'step-2-activation', rows: [1, 2] },
+    { clip: 'step-3-ask', rows: [3] },
+    { clip: 'step-4-exit', rows: [4, 6] },
+    { clip: 'step-4-exit', rows: [5], tapOnly: true },
+  ];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let s = 0, inView = false;
+  v.loop = reduce;
+  const mark = (row: number) => rows.forEach((x) => x.classList.toggle('now', +x.dataset.row! === row));
+  const load = (k: number, at = 0) => {
+    s = k; const src = `/work/room-tone-assets/${steps[k].clip}.mp4`;
+    if (!v.src.endsWith(src)) { v.poster = `/work/room-tone-assets/${steps[k].clip}-poster.jpg`; v.src = src; }
+    const seek = () => { v.currentTime = at * (v.duration || 0); if (inView || reduce) v.play().catch(() => {}); };
+    v.readyState >= 1 ? seek() : v.addEventListener('loadedmetadata', seek, { once: true });
+  };
+  v.addEventListener('timeupdate', () => {
+    const r = steps[s].rows; if (!v.duration) return;
+    mark(r[Math.min(r.length - 1, Math.floor((v.currentTime / v.duration) * r.length))]);
+  });
+  v.addEventListener('ended', () => { let k = (s + 1) % steps.length; while (steps[k].tapOnly) k = (k + 1) % steps.length; load(k); });
   rows.forEach((r) => {
     const go = () => {
-      rows.forEach((x) => x.classList.toggle('now', x === r));
-      const clip = r.dataset.clip!, src = `/work/room-tone-assets/${clip}.mp4`;
-      if (!v.src.endsWith(src)) { v.poster = `/work/room-tone-assets/${clip}-poster.jpg`; v.src = src; v.play().catch(() => {}); }
+      const row = +r.dataset.row!, k = steps.findIndex((x) => x.rows.includes(row));
+      const r2 = steps[k].rows; mark(row); load(k, r2.indexOf(row) / r2.length);
     };
     r.addEventListener('click', go);
     r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
+  new IntersectionObserver(([en]) => { inView = en.isIntersecting; inView ? v.play().catch(() => {}) : v.pause(); }, { threshold: 0.15 }).observe(fig);
 })();
 // Lightbox: tap any case study image (or a link to an image) for a closer look in place.
 (() => {

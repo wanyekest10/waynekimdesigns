@@ -938,7 +938,20 @@ article figure.rt-split > video { margin: 0; aspect-ratio: 3/2; object-fit: cove
 /* room_tone preview: stage list on one side, the clip for the chosen stage on the other */
 article figure.rt-vsync { max-width: var(--wide); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0 32px; align-items: start; }
 .rt-vsync .rt-vid { position: sticky; top: calc(var(--nav-h, 54px) + 16px); }
-.rt-vsync .rt-vid video { margin: 0; aspect-ratio: 3/2; object-fit: cover; max-width: none; transition: opacity .25s; }
+.rt-vsync .rt-vid video { margin: 0; aspect-ratio: 3/2; object-fit: cover; object-position: left center; max-width: none; transition: opacity .25s; }
+/* room_tone preview: the parts diagram. Black lines, one blue mark (the state machine). Tall version on phones. */
+article figure.rt-sys { max-width: var(--wide); margin: 32px 0; }
+.rt-sys svg { display: block; width: 100%; height: auto; overflow: visible; }
+.rt-sys .tallv { display: none; max-width: 420px; }
+.rt-sys .thick { fill: none; stroke: var(--ink); stroke-width: 1.75; stroke-linejoin: round; }
+.rt-sys .thin { fill: none; stroke: var(--ink); stroke-width: 1; stroke-linecap: round; }
+.rt-sys .tip, .rt-sys .dot { fill: var(--ink); }
+.rt-sys text { fill: var(--ink); }
+.rt-sys .t { font: 500 15px var(--sans); }
+.rt-sys .m { font: 400 12px var(--mono); letter-spacing: -0.02em; }
+.rt-sys .g { fill: var(--gray); }
+.rt-sys .a { fill: var(--accent); }
+@media (max-width: 720px) { .rt-sys .widev { display: none; } .rt-sys .tallv { display: block; } }
 .rt-vsync .rt-stages .head, .rt-vsync .rt-stages .r { grid-template-columns: minmax(0, 1fr) repeat(3, 36px); gap: 2px 8px; }
 .rt-vsync .rt-stages .r .term { grid-column: 1 / -1; grid-row: 2; }
 @media (max-width: 720px) {
