@@ -929,6 +929,23 @@ article figure.rt-sync figcaption { margin-top: 14px; }
   .rt-stages .name { font-size: 14.5px; }
 }
 
+/* room_tone preview: the CIID clip and the flat-day graph side by side, one caption */
+article figure.rt-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 32px; align-items: center; margin: 32px 0; }
+article figure.rt-split > video { margin: 0; aspect-ratio: 3/2; object-fit: cover; max-width: none; }
+.rt-split .days { display: grid; grid-template-columns: 110px 1fr; gap: 0 16px; }
+.rt-split figcaption { grid-column: 1 / -1; }
+@media (max-width: 720px) { article figure.rt-split { grid-template-columns: 1fr; } }
+/* room_tone preview: stage list on one side, the clip for the chosen stage on the other */
+article figure.rt-vsync { max-width: var(--wide); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0 32px; align-items: start; }
+.rt-vsync .rt-vid { position: sticky; top: calc(var(--nav-h, 54px) + 16px); }
+.rt-vsync .rt-vid video { margin: 0; aspect-ratio: 3/2; object-fit: cover; max-width: none; transition: opacity .25s; }
+.rt-vsync .rt-stages .head, .rt-vsync .rt-stages .r { grid-template-columns: minmax(0, 1fr) repeat(3, 36px); gap: 2px 8px; }
+.rt-vsync .rt-stages .r .term { grid-column: 1 / -1; grid-row: 2; }
+@media (max-width: 720px) {
+  article figure.rt-vsync { grid-template-columns: 1fr; }
+  .rt-vsync .rt-vid { top: var(--nav-h, 54px); z-index: 3; background: var(--paper); padding-bottom: 12px; }
+}
+
 /* Two images stacked full width, e.g. a model and its drawing */
 article figure.stack img { display: block; width: 100%; height: auto; border-radius: 6px; }
 article figure.stack img + img { margin-top: 16px; }

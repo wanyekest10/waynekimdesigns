@@ -126,6 +126,24 @@ if (d.tryIt) toc.unshift({ depth: 2, slug: 'try-it', text: 'Try it', num: '01', 
   });
   new IntersectionObserver(([en]) => send({ rtHold: !en.isIntersecting }), { threshold: 0.15 }).observe(fig);
 })();
+// room_tone preview: tapping a stage row plays that moment's clip.
+(() => {
+  const fig = document.querySelector<HTMLElement>('figure.rt-vsync');
+  if (!fig) return;
+  const v = fig.querySelector('video')!, rows = [...fig.querySelectorAll<HTMLElement>('.r')];
+  const nav = document.querySelector<HTMLElement>('.nav');
+  const setNav = () => { if (nav) document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px'); };
+  setNav(); addEventListener('resize', setNav);
+  rows.forEach((r) => {
+    const go = () => {
+      rows.forEach((x) => x.classList.toggle('now', x === r));
+      const clip = r.dataset.clip!, src = `/work/room-tone-assets/${clip}.mp4`;
+      if (!v.src.endsWith(src)) { v.poster = `/work/room-tone-assets/${clip}-poster.jpg`; v.src = src; v.play().catch(() => {}); }
+    };
+    r.addEventListener('click', go);
+    r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+})();
 // Lightbox: tap any case study image (or a link to an image) for a closer look in place.
 (() => {
   const isImg = (u: string) => /\.(webp|png|jpe?g|svg|gif)(\?|$)/i.test(u);
