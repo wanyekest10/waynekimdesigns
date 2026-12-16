@@ -63,22 +63,6 @@ Pomodoro timers, phone alarms, and my Time Timer all cut in mid-thought, so I si
 
 <p class="hmw">What if the room could ask "coffee?" the way a friend would, with no guilt either way?</p>
 
-## The first version rewarded me, and it backfired
-
-My first version was a reward: finish the day's checklist, and the disco ball turns on. On days the list didn't get done, the dark ball felt like a verdict.
-
-> I expected to want a reward. What I wanted was permission to stop.
-
-So I took out the tasks, the score, and the judgment.
-
-<div class="compare">
-  <div class="crow head"><span></span><span class="k">CHECKLIST VERSION</span><span></span><span class="k">ROOM_TONE</span></div>
-  <div class="crow"><span class="k">Trigger</span><span class="was">Finishing my tasks</span><span class="to">→</span><span class="is">90 minutes of steady work<small>Time at the desk.</small></span></div>
-  <div class="crow"><span class="k">Signal</span><span class="was">A reward</span><span class="to">→</span><span class="is">An offer<small>Light first, then motion, then a question.</small></span></div>
-  <div class="crow"><span class="k">A bad day</span><span class="was">An unfinished list</span><span class="to">→</span><span class="is">Nothing to fail<small>There's no score to miss.</small></span></div>
-  <div class="crow focal"><span class="k">My response</span><span class="was">Check the box</span><span class="to">→</span><span class="is">Pause, or don't<small>Keep typing and the room lets it go.</small></span></div>
-</div>
-
 ## How it runs
 
 It plays through the stages on its own. Tap any stage to jump there.
@@ -125,6 +109,22 @@ Everything runs from one Python script on my laptop.
 Most of the tuning happened in the state machine: how long before the ball, how many seconds of stillness count as a pause, and how slowly each layer fades.
 
 I picked a disco ball because it has three layers built in: light hits it, it turns, and music goes with it. Those became the stages.
+
+## The first version rewarded me, and it backfired
+
+My first version was a reward: finish the day's checklist, and the disco ball turns on. On days the list didn't get done, the dark ball felt like a verdict.
+
+> I expected to want a reward. What I wanted was permission to stop.
+
+So I took out the tasks, the score, and the judgment.
+
+<div class="compare">
+  <div class="crow head"><span></span><span class="k">CHECKLIST VERSION</span><span></span><span class="k">ROOM_TONE</span></div>
+  <div class="crow"><span class="k">Trigger</span><span class="was">Finishing my tasks</span><span class="to">→</span><span class="is">90 minutes of steady work<small>Time at the desk.</small></span></div>
+  <div class="crow"><span class="k">Signal</span><span class="was">A reward</span><span class="to">→</span><span class="is">An offer<small>Light first, then motion, then a question.</small></span></div>
+  <div class="crow"><span class="k">A bad day</span><span class="was">An unfinished list</span><span class="to">→</span><span class="is">Nothing to fail<small>There's no score to miss.</small></span></div>
+  <div class="crow focal"><span class="k">My response</span><span class="was">Check the box</span><span class="to">→</span><span class="is">Pause, or don't<small>Keep typing and the room lets it go.</small></span></div>
+</div>
 
 ### What I learned and what's next
 
