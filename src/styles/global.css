@@ -959,6 +959,13 @@ article figure.rt-sys { max-width: var(--wide); margin: 32px 0; }
   .rt-vsync .rt-vid { top: var(--nav-h, 54px); z-index: 3; background: var(--paper); padding-bottom: 12px; }
 }
 
+/* room_tone preview: the four rules as short rows */
+.rt-rules { max-width: var(--measure); margin: 8px 0 32px; border-top: 1px solid var(--ink); }
+.rt-rules > div { display: grid; grid-template-columns: 13.5em 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E6E6E3; }
+.rt-rules b { font-weight: 500; color: var(--ink); }
+.rt-rules span { color: #6E6E6B; }
+@media (max-width: 720px) { .rt-rules > div { grid-template-columns: 1fr; gap: 2px; } }
+.rt-sys .beam { fill: var(--ink); opacity: .07; stroke: none; }
 /* Two images stacked full width, e.g. a model and its drawing */
 article figure.stack img { display: block; width: 100%; height: auto; border-radius: 6px; }
 article figure.stack img + img { margin-top: 16px; }
