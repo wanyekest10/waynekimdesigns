@@ -1,7 +1,7 @@
 ---
 title: Shower Handle Holder
 headline: "Can a clamp-on holder give my handheld shower a better angle, aimed at me instead of the curtain?"
-facts: ["Object", "December 2026", "My first Onshape project"]
+facts: ["Object", "2 days, December 2026", "My first Onshape project"]
 hero: "/experiments/shower-holder-assets/render.webp"
 heroAlt: "Render of the purple 3D-printed holder clamped on a shower curtain rod: a split clamp with two screw holes on top and a cup with a slot for the hose"
 ---
@@ -42,4 +42,4 @@ A few wraps of electrical tape on the rod fixed it. It's held upright since.
 
 ## Parting thought
 
-The fit was right on the first print. What I hadn't designed for was grip. Next time I'd hang the cup directly under the rod, so the weight has nothing to twist.
+A two-day project to get the form factor right before the holidays. Next I want to explore a water-resistant version, and the same questions carry into [Turtle Buoy](/work/turtle-buoy/) early next year.
