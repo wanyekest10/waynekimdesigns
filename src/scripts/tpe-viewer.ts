@@ -45,9 +45,24 @@ const BUOY_VIEWS: Record<string, { target: [number, number, number]; dir: [numbe
   whole: { target: [0, 0, 0], dir: [0.75, 0.5, 1], dist: 420 },
   stack: { target: [0, 120, 0], dir: [0.75, 0.3, 1], dist: 720 },
 };
+// Shower Handle Holder: Y is up, the rod center at the origin, the rod running front to back.
+const SHOWER_PARTS: Record<string, { label: string; explode: [number, number, number] }> = {
+  top: { label: 'Top half: clamp, arm, and cup with the hose slot', explode: [0, 22, 0] },
+  bottom: { label: 'Bottom half, with the nut pockets', explode: [0, -22, 0] },
+  screw1: { label: 'M3 x 25 screw', explode: [0, 70, 0] },
+  screw2: { label: 'M3 x 25 screw', explode: [0, 70, 0] },
+  nut1: { label: 'M3 nut, captive in its pocket', explode: [0, -50, 0] },
+  nut2: { label: 'M3 nut, captive in its pocket', explode: [0, -50, 0] },
+  rod: { label: 'Shower curtain rod, 25.75 mm', explode: [0, 0, 0] },
+};
+const SHOWER_VIEWS: Record<string, { target: [number, number, number]; dir: [number, number, number]; dist: number }> = {
+  whole: { target: [-15, 4, 0], dir: [0.8, 0.55, 1], dist: 250 },
+  cup: { target: [-32, 10, 0], dir: [-0.3, 1, 0.6], dist: 260 },
+};
 const CONFIGS: Record<string, { parts: typeof BUOY_PARTS; views: typeof BUOY_VIEWS }> = {
   tpe: { parts: PARTS, views: VIEWS },
   buoy: { parts: BUOY_PARTS, views: BUOY_VIEWS },
+  shower: { parts: SHOWER_PARTS, views: SHOWER_VIEWS },
 };
 
 export function mount(root: HTMLElement) {

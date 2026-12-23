@@ -2,8 +2,8 @@
 title: Shower Handle Holder
 headline: "Can a clamp-on holder give my handheld shower a better angle, aimed at me instead of the curtain?"
 facts: ["Object", "2 days, December 2026", "My first Onshape project"]
-hero: "/experiments/shower-holder-assets/render.webp"
-heroAlt: "Render of the purple 3D-printed holder clamped on a shower curtain rod: a split clamp with two screw holes on top and a cup with a slot for the hose"
+hero: "/experiments/shower-holder-assets/hero.webp"
+heroAlt: "The purple 3D-printed holder clamped on the shower curtain rod: a split clamp with two screw holes on top and a cup with a slot for the hose"
 ---
 
 A small fix for a small shower, and a way to get comfortable in Onshape after SolidWorks and Fusion.
@@ -26,11 +26,16 @@ I measured everything first: rod 25.75 mm, the handle's collar 23 mm wide and 30
 
 The holder is a split clamp with a 1 mm gap, so two M3 screws can squeeze it onto the rod. Nuts sit captive underneath, so it only needs an Allen key. The cup has a slot on one side, so the hose slides in without unscrewing anything.
 
-<figure class="pair portrait">
-  <img style="object-fit: contain; background: var(--panel)" src="/experiments/shower-holder-assets/exploded.webp" alt="Exploded render: the top half with the cup, the bottom half of the clamp, two M3 screws above and two nuts below"/>
-  <img style="object-fit: contain; background: var(--panel)" src="/experiments/shower-holder-assets/measure.webp" alt="Photo of the handle's collar and hose, marked up with the handle at about 27 mm, the collar at 23 mm and 30 mm long, and the hose at 13 mm"/>
-  <figcaption>Two halves, two screws, two nuts. The measurements it was built around.</figcaption>
+<figure class="v3d-fig wide">
+  <div class="v3d" data-model="shower" data-src="/experiments/shower-holder-assets/holder.glb"><canvas aria-label="3D model of the shower handle holder on the rod. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
+  <div class="v3d-ui">
+    <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Whole</button><button type="button" data-view="cup">Cup</button></div>
+    <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
+  </div>
+  <figcaption>Drag to turn it, pull it apart, and tap a part to name it. Two halves, two screws, two nuts.</figcaption>
 </figure>
+
+<figure><img src="/experiments/shower-holder-assets/measure.webp" alt="Photo of the handle's collar and hose, marked up with the handle at about 27 mm, the collar at 23 mm and 30 mm long, and the hose at 13 mm"/><figcaption>The measurements it was built around.</figcaption></figure>
 
 ## It spun
 

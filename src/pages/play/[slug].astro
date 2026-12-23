@@ -29,6 +29,13 @@ const d = p?.data;
   <MoreProjects current={`/play/${p.id}/`} />
 </Base>
 )}
+<script>
+  const v3d = document.querySelector<HTMLElement>('.play-body .v3d');
+  if (v3d) {
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); import('../../scripts/tpe-viewer.ts').then((m) => m.mount(v3d)); } }, { rootMargin: '400px' });
+    io.observe(v3d);
+  }
+</script>
 <style>
   .play-top { margin-top: 64px; max-width: var(--measure); }
   .play-top .toc-back { margin-bottom: 24px; }
