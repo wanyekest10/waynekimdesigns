@@ -189,16 +189,12 @@ float mmForNextPulse() {
 
 </div>
 
-<div class="code-fold photo-fold" data-note="How the counting started on the bench." data-btn="Show more bench photos">
-
 <figure class="grid3 two">
   <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
+  <div><video src="/work/tpe-assets/sensor-test.mp4" poster="/work/tpe-assets/sensor-test-poster.jpg" autoplay muted loop playsinline aria-label="A green LED blinking each time a magnet in the sleeve passes the sensor"></video><p>First test: an LED blinks each time a magnet passes the sensor.</p></div>
   <div><img src="/work/tpe-assets/measure-tube.webp" alt="Calipers measuring the inside of a cardboard tube at 39 mm"/><p>Measuring the inside of the tube the sleeve fits into.</p></div>
   <div><img src="/work/tpe-assets/full-vs-empty.webp" alt="A full roll on the holder above an empty tube with an early cardboard insert holding a magnet"/><p>A full roll and an empty tube: the two sizes the code works between.</p></div>
-  <div><video src="/work/tpe-assets/sensor-test.mp4" poster="/work/tpe-assets/sensor-test-poster.jpg" autoplay muted loop playsinline aria-label="A green LED blinking each time a magnet in the sleeve passes the sensor"></video><p>First test: an LED blinks each time a magnet passes the sensor.</p></div>
 </figure>
-
-</div>
 
 ## Modeling and printing the pod
 
