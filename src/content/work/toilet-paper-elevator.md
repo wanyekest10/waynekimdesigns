@@ -14,7 +14,7 @@ tocLabels:
   "A screen that only changes between visits": "The screens"
   "What changed after testing the screens with people": "Testing the screens"
   "Magnets in the roll count every square": "How it counts"
-  "Fitting it into a bathroom": "Fitting it in"
+  "Modeling and printing the pod": "Modeling the pod"
   "Visitors got curious and started talking": "What happened"
 cardVideo: "/work/tpe-assets/card-loop.mp4"
 hero: "/work/tpe-assets/hero-wall.webp"
@@ -32,7 +32,7 @@ short:
 skills: [Physical computing, Fabrication, Interaction design]
 contributions:
   - { skill: "Physical computing", text: "Wired the Hall effect sensor, e-paper screen, and LiPo to an Arduino and wrote the counting code" }
-  - { skill: "Fabrication", text: "Modeled the pod, sleeve, and raceway in Fusion 360 and printed them on a Prusa" }
+  - { skill: "Fabrication", text: "Modeled the pod, sleeve, and raceway in Fusion 360, test-printed the tolerances, and worked the wire housing through five versions on a Prusa" }
   - { skill: "Interaction design", text: "Designed the screens and the states between them, then tested them with people" }
 facts:
   - { label: "Project", value: "Personal project" }
@@ -90,12 +90,12 @@ A first version measured miles from City Hall to the Santa Monica Pier, but a ho
 
 The screen is a small state machine. It starts on G, climbs while nobody's looking, and shows an arrival screen for one visit when the count passes a landmark.
 
-<div class="flow" role="list" aria-label="Screen states">
-  <div class="step"><span class="n">01</span><b>Start</b><small>G, ground floor. First stop, the Hollywood Sign.</small></div>
+<div class="flow shots" role="list" aria-label="Screen states">
+  <div class="step"><img src="/work/tpe-assets/screens/climb-00.webp" alt="Start screen: G, ground floor, 0 squares, first stop Hollywood Sign" loading="lazy" /><span class="n">01</span><b>Start</b><small>G, ground floor. First stop, the Hollywood Sign.</small></div>
   <span class="to" aria-hidden="true">→</span>
-  <div class="step"><span class="n">02</span><b>Climbing</b><small>Feet up, with the stops behind and ahead.</small></div>
+  <div class="step"><img src="/work/tpe-assets/screens/climb-01.webp" alt="Climbing screen: feet up, squares since the start date, previous stop and next stop" loading="lazy" /><span class="n">02</span><b>Climbing</b><small>Feet up, with the stops behind and ahead.</small></div>
   <span class="to" aria-hidden="true">→</span>
-  <div class="step focal"><span class="n">03</span><b>Arriving</b><small>Passed a landmark. Shown for one visit.</small></div>
+  <div class="step focal"><img src="/work/tpe-assets/screens/arrival-00.webp" alt="Arrival screen: Now arriving, Hollywood Sign, Los Angeles, 45 ft tall" loading="lazy" /><span class="n">03</span><b>Arriving</b><small>Passed a landmark. Shown for one visit.</small></div>
 </div>
 <p class="flow-note">↻ After an arrival, it goes back to climbing toward the next stop.</p>
 
@@ -153,6 +153,15 @@ float mmForNextPulse() {
   <div><video src="/work/tpe-assets/sensor-test.mp4" poster="/work/tpe-assets/sensor-test-poster.jpg" autoplay muted loop playsinline aria-label="A green LED blinking each time a magnet in the sleeve passes the sensor"></video><p>First test: an LED blinks each time a magnet passes the sensor.</p></div>
 </figure>
 
+## Modeling and printing the pod
+
+I designed the pod in Fusion and printed everything in gray. The LiPo sits trapped in a closed shell, and the display's own screws and brass standoffs hold it together.
+
+<figure class="wide">
+  <img src="/work/tpe-assets/exploded-b.webp" alt="The printed parts laid out beside the electronics: the gray shell, the magnet sleeve, a printed washer, the e-paper screen on its carrier, and the wiring"/>
+  <figcaption>The printed parts, laid out with the screen, Arduino, and wiring.</figcaption>
+</figure>
+
 <figure class="v3d-fig wide">
   <div class="v3d" data-src="/work/tpe-assets/tpe.glb"><canvas aria-label="3D model of Toilet Paper Elevator. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
   <div class="v3d-ui">
@@ -162,13 +171,13 @@ float mmForNextPulse() {
   <figcaption>Drag to turn the model, pull it apart, and tap any part to name it.</figcaption>
 </figure>
 
-## Fitting it into a bathroom
-
-I designed the pod in Fusion and printed everything in gray. The LiPo sits trapped in a closed shell, and the display's own screws and brass standoffs hold it together.
+Each part went from a model to a quick test print before the real one.
 
 <figure class="grid3 two">
-  <div><img src="/work/tpe-assets/standoff-test-photo.webp" alt="The printed test pieces: the brass standoff pressed into the sixth hex pocket, and a screw through the strip"/><p>A 15-minute test print of six pocket sizes. The standoff fit the 4.9 mm one.</p></div>
-  <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>The pod, opened.</p></div>
+  <div><img src="/work/tpe-assets/standoff-test.webp" alt="A test strip in Fusion 360 with six hex pockets of slightly different sizes"/><p>In Fusion: six hex pocket sizes on one test strip.</p></div>
+  <div><img src="/work/tpe-assets/standoff-test-photo.webp" alt="The printed test pieces: the brass standoff pressed into the sixth hex pocket, and a screw through the strip"/><p>Printed in 15 minutes. The standoff fit the 4.9 mm pocket.</p></div>
+  <div><img src="/work/tpe-assets/fusion-shell.webp" alt="The pod shell in Fusion 360, shown see-through with the screen opening, screw bosses, and cable openings"/><p>In Fusion: the shell, with the screen opening and screw bosses.</p></div>
+  <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>Printed: the pod, opened.</p></div>
 </figure>
 
 Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. Paper and string on the wall worked out the raceway that carries the sensor to the magnets.
@@ -191,7 +200,6 @@ I modeled everything in Fusion 360, and this pod taught me most of what I know a
 <details class="more-photos">
 <summary>More build photos</summary>
 <figure class="grid3">
-  <div><img src="/work/tpe-assets/fusion-shell.webp" alt="The pod shell in Fusion 360, shown see-through with the screen opening, screw bosses, and cable openings"/><p>The pod shell in Fusion.</p></div>
   <div><img src="/work/tpe-assets/fusion-standoff.webp" alt="Close-up of a printed boss with a hex pocket that traps a nut"/><p>A hex pocket traps each nut.</p></div>
   <div><img src="/work/tpe-assets/pod-side-view.webp" alt="The pod from the side, held in a hand: the back plate, the LiPo battery, the printed carrier, and the Arduino stacked between the shell layers"/><p>Battery, carrier, and Arduino, stacked.</p></div>
   <div><img src="/work/tpe-assets/bts-counter.webp" alt="Everything on the counter, wired up: the pod reading 15 ft up, the gray raceway with the sensor wires running down it, and the magnet sleeve in hand"/><p>Everything wired on the counter before it went on the wall.</p></div>

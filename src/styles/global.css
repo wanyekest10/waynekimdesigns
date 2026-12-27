@@ -1022,3 +1022,7 @@ article details.more-photos > summary::-webkit-details-marker { display: none; }
 article details.more-photos > summary::after { content: '+'; color: var(--gray); }
 article details.more-photos[open] > summary::after { content: '−'; }
 article details.more-photos > figure { margin: 4px 0 24px; }
+
+/* State flow with the real screens on top of each step. */
+article .flow.shots { max-width: var(--wide); }
+article .flow.shots .step img { width: 100%; max-width: none; aspect-ratio: 3/2; object-fit: cover; margin: 0 0 12px; border-radius: 4px; border: 1px solid var(--rule); }
