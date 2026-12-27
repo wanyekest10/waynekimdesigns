@@ -101,6 +101,25 @@ The screen is a small state machine. It starts on G, climbs while nobody's looki
 
 The slow e-paper refresh is on purpose. The number never flashes or animates while you're in the room, and it's just different the next time you look.
 
+<figure class="anno" aria-label="The climbing screen with five numbered callouts">
+  <div class="anno-img">
+    <img src="/work/tpe-assets/screens/climb-01.webp" alt="The climbing screen: 25 ft up, 76 squares since Oct 11, previous stop Ground floor, next stop Hollywood Sign, Los Angeles, USA, 45 ft tall" loading="lazy" />
+    <span class="pin" style="left:33%;top:24%">1</span>
+    <span class="pin" style="left:29%;top:44%">2</span>
+    <span class="pin" style="left:50%;top:63%">3</span>
+    <span class="pin" style="left:37%;top:71%">4</span>
+    <span class="pin" style="left:75%;top:85%">5</span>
+  </div>
+  <ol class="anno-list">
+    <li>The big number is set in Inter Bold, so the climb reads at a glance from the seat.</li>
+    <li>Squares and the start date sit under it, so the number has a scale and a starting point.</li>
+    <li>The stop you just passed sits next to the one ahead, so you always see where you are between two places.</li>
+    <li>Place names are set in IBM Plex Serif, so landmarks read as destinations and numbers read as data.</li>
+    <li>Landmarks are "ft tall" and your climb is "ft up," so the two numbers never get confused.</li>
+  </ol>
+  <figcaption>The climbing screen, annotated. Arrival screens show one landmark at a time, never two names at once.</figcaption>
+</figure>
+
 <div class="code-fold" data-note="The arrival check: how the screen decides to show a landmark, and only once.">
 
 ```cpp

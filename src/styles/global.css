@@ -1026,3 +1026,14 @@ article details.more-photos > figure { margin: 4px 0 24px; }
 /* State flow with the real screens on top of each step. */
 article .flow.shots { max-width: var(--wide); }
 article .flow.shots .step img { width: 100%; max-width: none; aspect-ratio: 3/2; object-fit: cover; margin: 0 0 12px; border-radius: 4px; border: 1px solid var(--rule); }
+
+/* Annotated screen: numbered pins on the image, matching notes beside it. */
+article figure.anno { max-width: var(--wide); display: grid; grid-template-columns: 3fr 2fr; gap: 16px 28px; align-items: center; margin: 32px 0; }
+article .anno-img { position: relative; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+article .anno-img img { display: block; width: 100%; max-width: none; margin: 0; border-radius: 0; }
+article .anno .pin { position: absolute; transform: translate(-50%, -50%); width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font: 500 12px/22px var(--sans); text-align: center; box-shadow: 0 0 0 3px rgba(255,255,255,.85); }
+article .anno-list { margin: 0; padding: 0; list-style: none; counter-reset: an; font: var(--small); font-size: 14px; color: var(--gray); }
+article .anno-list li { counter-increment: an; position: relative; padding-left: 32px; margin: 0 0 12px; }
+article .anno-list li::before { content: counter(an); position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; font: 500 11px/20px var(--sans); text-align: center; }
+article figure.anno figcaption { grid-column: 1 / -1; }
+@media (max-width: 720px) { article figure.anno { grid-template-columns: 1fr; } article .anno .pin { width: 18px; height: 18px; font-size: 10px; line-height: 18px; } }
