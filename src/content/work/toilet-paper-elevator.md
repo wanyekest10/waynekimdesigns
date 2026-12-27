@@ -20,9 +20,9 @@ tocLabels:
 cardVideo: "/work/tpe-assets/card-loop.mp4"
 hero: "/work/tpe-assets/hero-wall.webp"
 card: "/work/tpe-assets/card-still.webp"
-heroVideo: "/work/tpe-assets/how-it-works.mp4"
-heroPoster: "/work/tpe-assets/how-it-works-poster.jpg"
-heroAlt: "A new roll goes on, the e-ink screen climbs from 4 ft to 44 ft, then arrives at the Hollywood Sign and moves on past the Statue of Liberty and the Eiffel Tower"
+heroVideo: "/work/tpe-assets/demo-3x2.mp4"
+heroPoster: "/work/tpe-assets/demo-3x2-poster.jpg"
+heroAlt: "The pod on a bathroom wall above the holder. A hand pulls toilet paper from the roll, and the e-ink screen changes from G, the ground floor, to 4 ft up"
 jumps:
   - { label: "Skip to how it works", to: "how-it-works" }
   - { label: "Why an elevator", to: "why-an-elevator" }
