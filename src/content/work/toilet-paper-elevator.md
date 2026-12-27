@@ -11,7 +11,7 @@ summary: "Toilet paper use, measured in landmarks."
 tocLabels:
   "A daily habit nobody in the house ever sees": "The habit"
   "Measuring the roll in feet climbed": "Why an elevator"
-  "Three screens that update while nobody is looking": "The screens"
+  "A screen that only changes between visits": "The screens"
   "What changed after testing the screens with people": "Testing the screens"
   "Magnets in the roll count every square": "How it counts"
   "Fitting it into a bathroom": "Fitting it in"
@@ -41,6 +41,35 @@ facts:
   - { label: "Stack", value: "Arduino MKR · Hall effect sensor · Waveshare 4.2\" e-paper · 3.7V LiPo" }
   - { label: "Tools", value: "Arduino IDE · Fusion 360 · Prusa MK3S" }
 ---
+
+## A daily habit nobody in the house ever sees
+
+The bathroom is one of the few idle spaces left in a day. We sit and wait, or reach for our phone. Everyone in a home uses toilet paper there every day, and nobody sees how much. I wanted to make that habit visible and a little playful, in the one room where people least want to feel observed.
+
+<figure class="wide tpe-mech" aria-label="Animation: the roll turns, its four magnets pass the Hall sensor, the square count climbs, and the e-paper screen updates from ground floor to the Hollywood Sign">
+  <div class="m-stage">
+    <div class="m-roll-wrap">
+      <svg viewBox="0 0 340 290" role="img" aria-hidden="true"></svg>
+      <p class="m-legend"><span><i class="lg-sensor"></i>Hall sensor</span><span><i class="lg-mag"></i>4 magnets in the sleeve</span></p>
+      <p class="m-later" hidden>Months later</p>
+      <dl class="m-read"><div><dt>Squares</dt><dd data-k="squares">0</dd></div><div><dt>Feet up</dt><dd data-k="feet">0</dd></div></dl>
+    </div>
+    <div class="m-screen"><div class="m-bezel"><img src="/work/tpe-assets/screen-g.png" alt="" /><span class="m-flash"></span></div></div>
+  </div>
+  <figcaption>Each magnet that passes the sensor counts a square, and squares become feet climbed.</figcaption>
+</figure>
+<script src="/work/tpe-assets/mechanism.js" defer></script>
+
+Because it's such a private room, I gave myself a few rules from the start. The display had to count for the whole household, stay anonymous, and never single anyone out or ask for attention. It also couldn't preach about sustainability, because that would turn a curious object into a lecture.
+
+Those rules decided what got cut. The first thing to go was a per-session trip summary. It was interesting data, and exactly the kind that makes someone feel watched.
+
+<div id="why-an-elevator" style="scroll-margin-top:88px"></div>
+
+## Measuring the roll in feet climbed
+
+A first version measured miles from City Hall to the Santa Monica Pier, but a household barely moved the needle. Height moves every day, so the screen climbs from the ground floor past eighteen landmarks, from the <span class="peek" tabindex="0">Hollywood Sign<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-00.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Eiffel Tower<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-12.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Burj Khalifa<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-17.webp" alt="" loading="lazy" /></span></span>.
+
 <figure class="ba ride-top">
   <div class="ba-col">
     <span class="ba-tag">Squares become feet become floors</span>
@@ -57,26 +86,7 @@ facts:
   </div>
 </figure>
 
-## A daily habit nobody in the house ever sees
-
-The bathroom is one of the few idle spaces left in a day. We sit and wait, or reach for our phone. Everyone in a home uses toilet paper there every day, and nobody sees how much. I wanted to make that habit visible and a little playful, in the one room where people least want to feel observed.
-
-Because it's such a private room, I gave myself a few rules from the start. The display had to count for the whole household, stay anonymous, and never single anyone out or ask for attention. It also couldn't preach about sustainability, because that would turn a curious object into a lecture.
-
-Those rules decided what got cut. The first thing to go was a per-session trip summary. It was interesting data, and exactly the kind that makes someone feel watched.
-
-<figure class="medium">
-  <img src="/work/tpe-assets/final-wall.webp" alt="The finished version: the gray pod showing 4 ft up above the holder and sleeve"/>
-  <figcaption>On the wall, the screen sits right above the roll.</figcaption>
-</figure>
-
-<div id="why-an-elevator" style="scroll-margin-top:88px"></div>
-
-## Measuring the roll in feet climbed
-
-A first version measured miles from City Hall to the Santa Monica Pier, but a household barely moved the needle. Height moves every day, so the screen climbs from the ground floor past eighteen landmarks, from the <span class="peek" tabindex="0">Hollywood Sign<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-00.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Eiffel Tower<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-12.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Burj Khalifa<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-17.webp" alt="" loading="lazy" /></span></span>.
-
-## Three screens that update while nobody is looking
+## A screen that only changes between visits
 
 The screen is a small state machine. It starts on G, climbs while nobody's looking, and shows an arrival screen for one visit when the count passes a landmark.
 
@@ -134,31 +144,7 @@ Landmarks people already know replaced the world's tallest buildings.
 
 ## Magnets in the roll count every square
 
-<figure class="wide tpe-mech" aria-label="Animation: the roll turns, its four magnets pass the Hall sensor, the square count climbs, and the e-paper screen updates from ground floor to the Hollywood Sign">
-  <div class="m-stage">
-    <div class="m-roll-wrap">
-      <svg viewBox="0 0 340 290" role="img" aria-hidden="true"></svg>
-      <p class="m-legend"><span><i class="lg-sensor"></i>Hall sensor</span><span><i class="lg-mag"></i>4 magnets in the sleeve</span></p>
-      <p class="m-later" hidden>Months later</p>
-      <dl class="m-read"><div><dt>Squares</dt><dd data-k="squares">0</dd></div><div><dt>Feet up</dt><dd data-k="feet">0</dd></div></dl>
-    </div>
-    <div class="m-screen"><div class="m-bezel"><img src="/work/tpe-assets/screen-g.png" alt="" /><span class="m-flash"></span></div></div>
-  </div>
-  <figcaption>Each magnet that passes the sensor counts a square, and squares become feet climbed.</figcaption>
-</figure>
-<script src="/work/tpe-assets/mechanism.js" defer></script>
-
 A sleeve inside the roll holds four magnets, and a Hall effect sensor pulses each time one goes by. An Arduino counts the squares, works out the height, and draws the screen.
-
-<div class="hub" aria-label="Wiring: the Arduino MKR connects to a LiPo battery, the e-paper screen, and the Hall effect sensor">
-  <div class="hub-part" style="grid-row:1"><b>3.7V LiPo</b><small>Power, so it runs without a cable</small></div>
-  <div class="hub-link" style="grid-row:1"><span>Power</span></div>
-  <div class="hub-part" style="grid-row:2"><b>Waveshare 4.2" e-paper</b><small>The screen</small></div>
-  <div class="hub-link" style="grid-row:2"><span>SPI</span></div>
-  <div class="hub-part focal" style="grid-row:3"><b>Hall effect sensor</b><small>Pulses each time a magnet passes</small></div>
-  <div class="hub-link focal" style="grid-row:3"><span>Pulse</span></div>
-  <div class="hub-board"><b>Arduino MKR</b><small>Counts squares, works out the height, and draws the screen</small></div>
-</div>
 
 I measured my own roll: 300 squares of 100 mm, wound from a 64 mm radius down to a 21 mm core. Each magnet is a quarter turn, so the code shrinks the paper per pulse as the roll gets thinner.
 
@@ -182,11 +168,9 @@ float mmForNextPulse() {
 
 </div>
 
-<figure class="grid3 four">
-  <div><img src="/work/tpe-assets/full-vs-empty.webp" alt="A full roll on the holder above an empty tube with an early cardboard insert holding a magnet"/><p>A full roll and an empty tube: the two sizes the code works between.</p></div>
+<figure class="grid3 two">
   <div><img src="/work/tpe-assets/measure-tube.webp" alt="Calipers measuring the inside of a cardboard tube at 39 mm"/><p>Measuring the inside of the tube the sleeve fits into.</p></div>
   <div><video src="/work/tpe-assets/sensor-test.mp4" poster="/work/tpe-assets/sensor-test-poster.jpg" autoplay muted loop playsinline aria-label="A green LED blinking each time a magnet in the sleeve passes the sensor"></video><p>First test: an LED blinks each time a magnet passes the sensor.</p></div>
-  <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
 </figure>
 
 <figure class="v3d-fig wide">
@@ -202,16 +186,9 @@ float mmForNextPulse() {
 
 I designed the pod in Fusion and printed everything in gray. The LiPo sits trapped in a closed shell, and the display's own screws and brass standoffs hold it together.
 
-<figure class="grid3">
-  <div><img src="/work/tpe-assets/fusion-shell.webp" alt="The pod shell in Fusion 360, shown see-through with the screen opening, screw bosses, and cable openings"/><p>The pod shell in Fusion.</p></div>
-  <div><img src="/work/tpe-assets/fusion-standoff.webp" alt="Close-up of a printed boss with a hex pocket that traps a nut"/><p>A hex pocket traps each nut.</p></div>
+<figure class="grid3 two">
   <div><img src="/work/tpe-assets/standoff-test-photo.webp" alt="The printed test pieces: the brass standoff pressed into the sixth hex pocket, and a screw through the strip"/><p>A 15-minute test print of six pocket sizes. The standoff fit the 4.9 mm one.</p></div>
-</figure>
-
-<figure class="grid3 portrait-imgs">
-  <div><img src="/work/tpe-assets/pod-side-view.webp" alt="The pod from the side, held in a hand: the back plate, the LiPo battery, the printed carrier, and the Arduino stacked between the shell layers"/><p>Battery, carrier, and Arduino, stacked.</p></div>
   <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>The pod, opened.</p></div>
-  <div><img src="/work/tpe-assets/bts-counter.webp" alt="Everything on the counter, wired up: the pod reading 15 ft up, the gray raceway with the sensor wires running down it, and the magnet sleeve in hand"/><p>Everything wired on the counter before it went on the wall.</p></div>
 </figure>
 
 Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. Paper and string on the wall worked out the raceway that carries the sensor to the magnets.
@@ -230,6 +207,18 @@ Getting the wire to the screen took three printed designs. Exposed jumpers looke
 </figure>
 
 I modeled everything in Fusion 360, and this pod taught me most of what I know about tolerances.
+
+<details class="more-photos">
+<summary>More build photos</summary>
+<figure class="grid3">
+  <div><img src="/work/tpe-assets/fusion-shell.webp" alt="The pod shell in Fusion 360, shown see-through with the screen opening, screw bosses, and cable openings"/><p>The pod shell in Fusion.</p></div>
+  <div><img src="/work/tpe-assets/fusion-standoff.webp" alt="Close-up of a printed boss with a hex pocket that traps a nut"/><p>A hex pocket traps each nut.</p></div>
+  <div><img src="/work/tpe-assets/pod-side-view.webp" alt="The pod from the side, held in a hand: the back plate, the LiPo battery, the printed carrier, and the Arduino stacked between the shell layers"/><p>Battery, carrier, and Arduino, stacked.</p></div>
+  <div><img src="/work/tpe-assets/bts-counter.webp" alt="Everything on the counter, wired up: the pod reading 15 ft up, the gray raceway with the sensor wires running down it, and the magnet sleeve in hand"/><p>Everything wired on the counter before it went on the wall.</p></div>
+  <div><img src="/work/tpe-assets/full-vs-empty.webp" alt="A full roll on the holder above an empty tube with an early cardboard insert holding a magnet"/><p>A full roll and an empty tube: the two sizes the code works between.</p></div>
+  <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
+</figure>
+</details>
 
 ## Visitors got curious and started talking
 
