@@ -27,11 +27,10 @@ jumps:
 short:
   - { lead: "The question.", text: "How do you make an invisible, private, slightly taboo habit visible, without making anyone in the house feel watched?" }
   - { lead: "What I built.", text: "A sleeve inside the roll counts every square. A quiet e-ink screen above the holder turns the total into a climb: 4 ft up, next stop, the Hollywood Sign." }
-  - { lead: "What happened.", text: "Visitors started talking about how much paper a house uses in a year." }
 skills: [Physical computing, Fabrication, Interaction design]
 contributions:
   - { skill: "Physical computing", text: "Wired the Hall effect sensor, e-paper screen, and LiPo to an Arduino and wrote the counting code" }
-  - { skill: "Fabrication", text: "Modeled the pod, sleeve, and raceway in Fusion 360, test-printed the tolerances, and worked the wire housing through five versions on a Prusa" }
+  - { skill: "Fabrication", text: "Modeled the pod, sleeve, and raceway in Fusion 360, test-printed the fits, and iterated the wire housing five times" }
   - { skill: "Interaction design", text: "Designed the screens and the states between them, then tested them with people" }
 facts:
   - { label: "Project", value: "Personal project" }
@@ -222,12 +221,12 @@ Each part went from a model to a quick test print before the real one.
   <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>Printed: the pod, opened.</p></div>
 </figure>
 
-Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. Paper and string on the wall worked out the raceway that carries the sensor to the magnets.
+Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. So I started over with paper and string on the wall to get a feel for the dimensions, which led to the raceway that carries the sensor to the magnets.
 
 <figure class="grid5">
   <div><img src="/work/tpe-assets/iter-1-exposed.webp" alt="The first version: the pod on the wall with loose orange and yellow jumper wires running to the holder"/><p>1. Exposed jumpers and a collar worked but looked unfinished.</p></div>
   <div><img src="/work/tpe-assets/iter-2-braided.webp" alt="The pod with a black braided cord looping down to a gray collar on the holder"/><p>2. A braided cord hid the wires, but it drooped.</p></div>
-  <div><img src="/work/tpe-assets/mock-paper.webp" alt="A paper rectangle taped to the wall with a string running down to the holder"/><p>3. Paper and string to work out the dimensions first.</p></div>
+  <div><img src="/work/tpe-assets/mock-paper.webp" alt="A paper rectangle taped to the wall with a string running down to the holder"/><p>3. Started over with paper and string to get a feel for the dimensions.</p></div>
   <div><img src="/work/tpe-assets/iter-3-purple-collar.webp" alt="A purple raceway down the wall into a purple collar around the holder's arm"/><p>4. The purple collar held things flat but blocked changing the roll.</p></div>
   <div><img src="/work/tpe-assets/iter-4-final.webp" alt="The final version: the gray pod and slim gray raceway, whose arm runs along the holder to the sleeve"/><p>5. The raceway alone carries the sensor to the sleeve.</p></div>
 </figure>
