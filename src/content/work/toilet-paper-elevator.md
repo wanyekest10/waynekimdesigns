@@ -100,6 +100,8 @@ The screen is a small state machine. It starts on G, climbs while nobody's looki
 
 The slow e-paper refresh is on purpose. The number never flashes or animates while you're in the room, and it's just different the next time you look.
 
+<div class="code-fold screen-fold" data-note="Why the screen looks the way it does, and how testing changed it." data-btn="Show the screen details">
+
 <figure class="anno" aria-label="The climbing screen with five numbered callouts">
   <div class="anno-img">
     <img src="/work/tpe-assets/screens/climb-01.webp" alt="The climbing screen: 25 ft up, 76 squares since Oct 11, previous stop Ground floor, next stop Hollywood Sign, Los Angeles, USA, 45 ft tall" loading="lazy" />
@@ -119,8 +121,7 @@ The slow e-paper refresh is on purpose. The number never flashes or animates whi
   <figcaption>The climbing screen, annotated. Arrival screens show one landmark at a time, never two names at once.</figcaption>
 </figure>
 
-<details class="more-photos">
-<summary>How testing changed the screens</summary>
+**How testing changed the screens**
 
 I tested the first screens with people and iterated. The final version adds the stop you just passed, the squares and start date, and a city and height for each landmark.
 
@@ -140,7 +141,7 @@ Landmarks people already know replaced the world's tallest buildings.
   </div>
 </figure>
 
-</details>
+</div>
 
 <div class="code-fold" data-note="The arrival check: how the screen decides to show a landmark, and only once.">
 

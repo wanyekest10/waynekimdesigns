@@ -1037,3 +1037,8 @@ article .anno-list li { counter-increment: an; position: relative; padding-left:
 article .anno-list li::before { content: counter(an); position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; font: 500 11px/20px var(--sans); text-align: center; }
 article figure.anno figcaption { grid-column: 1 / -1; }
 @media (max-width: 720px) { article figure.anno { grid-template-columns: 1fr; } article .anno .pin { width: 18px; height: 18px; font-size: 10px; line-height: 18px; } }
+/* Screen details fold: a taller preview so the annotated screen shows before it fades. */
+.code-fold.screen-fold.folded { max-height: 360px; }
+.code-fold.screen-fold > figure.anno:first-child { margin-top: 8px; }
+.code-fold.screen-fold { max-width: var(--wide); }
+.code-fold.screen-fold figure.anno { align-items: start; }
