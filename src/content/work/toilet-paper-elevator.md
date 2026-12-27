@@ -11,7 +11,7 @@ summary: "Toilet paper use, measured in landmarks."
 tocLabels:
   "A daily habit nobody in the house ever sees": "The habit"
   "Measuring the roll in feet climbed": "Why an elevator"
-  "A screen that only changes between visits": "The screens"
+  "Designing the display": "The display"
   "Magnets in the roll count every square": "How it counts"
   "Modeling and printing the pod": "Modeling the pod"
   "Visitors got curious and started talking": "What happened"
@@ -85,7 +85,7 @@ A first version measured miles from City Hall to the Santa Monica Pier, but a ho
   </div>
 </figure>
 
-## A screen that only changes between visits
+## Designing the display
 
 The screen is a small state machine. It starts on G, climbs while nobody's looking, and shows an arrival screen for one visit when the count passes a landmark.
 
