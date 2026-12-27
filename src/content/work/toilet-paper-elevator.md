@@ -12,7 +12,6 @@ tocLabels:
   "A daily habit nobody in the house ever sees": "The habit"
   "Measuring the roll in feet climbed": "Why an elevator"
   "A screen that only changes between visits": "The screens"
-  "What changed after testing the screens with people": "Testing the screens"
   "Magnets in the roll count every square": "How it counts"
   "Modeling and printing the pod": "Modeling the pod"
   "Visitors got curious and started talking": "What happened"
@@ -120,6 +119,29 @@ The slow e-paper refresh is on purpose. The number never flashes or animates whi
   <figcaption>The climbing screen, annotated. Arrival screens show one landmark at a time, never two names at once.</figcaption>
 </figure>
 
+<details class="more-photos">
+<summary>How testing changed the screens</summary>
+
+I tested the first screens with people and iterated. The final version adds the stop you just passed, the squares and start date, and a city and height for each landmark.
+
+Landmarks people already know replaced the world's tallest buildings.
+
+<figure class="ba solo">
+  <div class="ba-col">
+    <span class="ba-tag">Before and after</span>
+    <div class="cmp" style="--pos:50%">
+      <img src="/work/tpe-assets/screens/climb-01.webp" alt="The final climbing screen: ft up, squares and start date, previous stop and next stop with its height"/>
+      <img class="cmp-top" src="/work/tpe-assets/screen-early-climb-orange.webp" alt="An early climbing screen in an orange printed frame: 26 ft up, next stop Hollywood Sign, 19 ft to go, 80 squares so far"/>
+      <span class="cmp-lb l">First version</span><span class="cmp-lb r">Final</span>
+      <span class="cmp-bar" aria-hidden="true"><span class="cmp-knob">↔</span></span>
+      <input class="cmp-in" type="range" min="0" max="100" value="50" aria-label="Compare the first screen with the final screen"/>
+    </div>
+    <p class="ba-note">Drag to compare. The early screen sat on the bare module, before testing with people.</p>
+  </div>
+</figure>
+
+</details>
+
 <div class="code-fold" data-note="The arrival check: how the screen decides to show a landmark, and only once.">
 
 ```cpp
@@ -226,26 +248,6 @@ I modeled everything in Fusion 360, and this pod taught me most of what I know a
   <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
 </figure>
 </details>
-
-## What changed after testing the screens with people
-
-I tested the first screens with people and iterated. The final version adds the stop you just passed, the squares and start date, and a city and height for each landmark.
-
-Landmarks people already know replaced the world's tallest buildings.
-
-<figure class="ba solo">
-  <div class="ba-col">
-    <span class="ba-tag">Before and after</span>
-    <div class="cmp" style="--pos:50%">
-      <img src="/work/tpe-assets/screens/climb-01.webp" alt="The final climbing screen: ft up, squares and start date, previous stop and next stop with its height"/>
-      <img class="cmp-top" src="/work/tpe-assets/screen-early-climb-orange.webp" alt="An early climbing screen in an orange printed frame: 26 ft up, next stop Hollywood Sign, 19 ft to go, 80 squares so far"/>
-      <span class="cmp-lb l">First version</span><span class="cmp-lb r">Final</span>
-      <span class="cmp-bar" aria-hidden="true"><span class="cmp-knob">↔</span></span>
-      <input class="cmp-in" type="range" min="0" max="100" value="50" aria-label="Compare the first screen with the final screen"/>
-    </div>
-    <p class="ba-note">Drag to compare. The early screen sat on the bare module, before testing with people.</p>
-  </div>
-</figure>
 
 ## Visitors got curious and started talking
 
