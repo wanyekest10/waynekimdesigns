@@ -189,10 +189,16 @@ float mmForNextPulse() {
 
 </div>
 
+<div class="code-fold photo-fold" data-note="How the counting started on the bench." data-btn="Show more bench photos">
+
 <figure class="grid3 two">
+  <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
   <div><img src="/work/tpe-assets/measure-tube.webp" alt="Calipers measuring the inside of a cardboard tube at 39 mm"/><p>Measuring the inside of the tube the sleeve fits into.</p></div>
+  <div><img src="/work/tpe-assets/full-vs-empty.webp" alt="A full roll on the holder above an empty tube with an early cardboard insert holding a magnet"/><p>A full roll and an empty tube: the two sizes the code works between.</p></div>
   <div><video src="/work/tpe-assets/sensor-test.mp4" poster="/work/tpe-assets/sensor-test-poster.jpg" autoplay muted loop playsinline aria-label="A green LED blinking each time a magnet in the sleeve passes the sensor"></video><p>First test: an LED blinks each time a magnet passes the sensor.</p></div>
 </figure>
+
+</div>
 
 ## Modeling and printing the pod
 
@@ -214,12 +220,20 @@ I designed the pod in Fusion and printed everything in gray. The LiPo sits trapp
 
 Each part went from a model to a quick test print before the real one.
 
+<div class="code-fold photo-fold" data-note="Three parts, each from Fusion to print." data-btn="Show all three">
+
 <figure class="grid3 two">
   <div><img src="/work/tpe-assets/standoff-test.webp" alt="A test strip in Fusion 360 with six hex pockets of slightly different sizes"/><p>In Fusion: six hex pocket sizes on one test strip.</p></div>
   <div><img src="/work/tpe-assets/standoff-test-photo.webp" alt="The printed test pieces: the brass standoff pressed into the sixth hex pocket, and a screw through the strip"/><p>Printed in 15 minutes. The standoff fit the 4.9 mm pocket.</p></div>
   <div><img src="/work/tpe-assets/fusion-shell.webp" alt="The pod shell in Fusion 360, shown see-through with the screen opening, screw bosses, and cable openings"/><p>In Fusion: the shell, with the screen opening and screw bosses.</p></div>
   <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>Printed: the pod, opened.</p></div>
+  <div><img src="/work/tpe-assets/fusion-standoff.webp" alt="Close-up of a printed boss with a hex pocket that traps a nut"/><p>In Fusion: a hex pocket traps each nut.</p></div>
+  <div><img src="/work/tpe-assets/pod-side-view.webp" alt="The pod from the side, held in a hand: the back plate, the LiPo battery, the printed carrier, and the Arduino stacked between the shell layers"/><p>Printed: battery, carrier, and Arduino stacked inside.</p></div>
 </figure>
+
+</div>
+
+I modeled everything in Fusion 360, and this pod taught me most of what I know about tolerances.
 
 Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. So I started over with paper and string on the wall to get a feel for the dimensions, which led to the raceway that carries the sensor to the magnets.
 
@@ -231,23 +245,10 @@ Getting the wire to the screen took three printed designs. Exposed jumpers looke
   <div><img src="/work/tpe-assets/iter-4-final.webp" alt="The final version: the gray pod and slim gray raceway, whose arm runs along the holder to the sleeve"/><p>5. The raceway alone carries the sensor to the sleeve.</p></div>
 </figure>
 
-<figure class="medium">
-  <img src="/work/tpe-assets/wall-full-length.webp" alt="The full length on the wall: the pod at the top, the raceway down to the holder, and a roll of toilet paper on the bar"/>
-  <figcaption>The full install: pod, raceway, and a roll on the bar.</figcaption>
-</figure>
-
-I modeled everything in Fusion 360, and this pod taught me most of what I know about tolerances.
-
-<details class="more-photos">
-<summary>More build photos</summary>
-<figure class="grid3">
-  <div><img src="/work/tpe-assets/fusion-standoff.webp" alt="Close-up of a printed boss with a hex pocket that traps a nut"/><p>A hex pocket traps each nut.</p></div>
-  <div><img src="/work/tpe-assets/pod-side-view.webp" alt="The pod from the side, held in a hand: the back plate, the LiPo battery, the printed carrier, and the Arduino stacked between the shell layers"/><p>Battery, carrier, and Arduino, stacked.</p></div>
+<figure class="grid3 two">
   <div><img src="/work/tpe-assets/bts-counter.webp" alt="Everything on the counter, wired up: the pod reading 15 ft up, the gray raceway with the sensor wires running down it, and the magnet sleeve in hand"/><p>Everything wired on the counter before it went on the wall.</p></div>
-  <div><img src="/work/tpe-assets/full-vs-empty.webp" alt="A full roll on the holder above an empty tube with an early cardboard insert holding a magnet"/><p>A full roll and an empty tube: the two sizes the code works between.</p></div>
-  <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
+  <div><img src="/work/tpe-assets/wall-full-length.webp" alt="The full length on the wall: the pod at the top, the raceway down to the holder, and a roll of toilet paper on the bar"/><p>The full install: pod, raceway, and a roll on the bar.</p></div>
 </figure>
-</details>
 
 ## Visitors got curious and started talking
 

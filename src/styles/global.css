@@ -1042,3 +1042,7 @@ article figure.anno figcaption { grid-column: 1 / -1; }
 .code-fold.screen-fold > figure.anno:first-child { margin-top: 8px; }
 .code-fold.screen-fold { max-width: var(--wide); }
 .code-fold.screen-fold figure.anno { align-items: start; }
+/* Photo fold: the first row shows, the rest fades until opened. */
+.code-fold.photo-fold { max-width: var(--wide); }
+.code-fold.photo-fold.folded { max-height: 330px; }
+.code-fold.photo-fold > figure { margin-top: 8px; }
