@@ -11,11 +11,10 @@ summary: "Toilet paper use, measured in landmarks."
 tocLabels:
   "A daily habit nobody in the house ever sees": "The habit"
   "Measuring the roll in feet climbed": "Why an elevator"
-  "Magnets in the roll count every square": "How it counts"
   "Three screens that update while nobody is looking": "The screens"
   "What changed after testing the screens with people": "Testing the screens"
-  "Counting a roll that gets thinner as it turns": "The math"
-  "Three designs to house the wire in a bathroom": "Housing the wire"
+  "Magnets in the roll count every square": "How it counts"
+  "Fitting it into a bathroom": "Fitting it in"
   "Visitors got curious and started talking": "What happened"
 cardVideo: "/work/tpe-assets/card-loop.mp4"
 hero: "/work/tpe-assets/hero-wall.webp"
@@ -64,6 +63,8 @@ The bathroom is one of the few idle spaces left in a day. We sit and wait, or re
 
 Because it's such a private room, I gave myself a few rules from the start. The display had to count for the whole household, stay anonymous, and never single anyone out or ask for attention. It also couldn't preach about sustainability, because that would turn a curious object into a lecture.
 
+Those rules decided what got cut. The first thing to go was a per-session trip summary. It was interesting data, and exactly the kind that makes someone feel watched.
+
 <figure class="medium">
   <img src="/work/tpe-assets/final-wall.webp" alt="The finished version: the gray pod showing 4 ft up above the holder and sleeve"/>
   <figcaption>On the wall, the screen sits right above the roll.</figcaption>
@@ -71,7 +72,63 @@ Because it's such a private room, I gave myself a few rules from the start. The 
 
 <div id="why-an-elevator" style="scroll-margin-top:88px"></div>
 
+## Measuring the roll in feet climbed
+
 A first version measured miles from City Hall to the Santa Monica Pier, but a household barely moved the needle. Height moves every day, so the screen climbs from the ground floor past eighteen landmarks, from the <span class="peek" tabindex="0">Hollywood Sign<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-00.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Eiffel Tower<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-12.webp" alt="" loading="lazy" /></span></span> to the <span class="peek" tabindex="0">Burj Khalifa<span class="peek-pics" aria-hidden="true"><img src="/work/tpe-assets/screens/arrival-17.webp" alt="" loading="lazy" /></span></span>.
+
+## Three screens that update while nobody is looking
+
+The screen is a small state machine. It starts on G, climbs while nobody's looking, and shows an arrival screen for one visit when the count passes a landmark.
+
+<div class="flow" role="list" aria-label="Screen states">
+  <div class="step"><span class="n">01</span><b>Start</b><small>G, ground floor. First stop, the Hollywood Sign.</small></div>
+  <span class="to" aria-hidden="true">→</span>
+  <div class="step"><span class="n">02</span><b>Climbing</b><small>Feet up, with the stops behind and ahead.</small></div>
+  <span class="to" aria-hidden="true">→</span>
+  <div class="step focal"><span class="n">03</span><b>Arriving</b><small>Passed a landmark. Shown for one visit.</small></div>
+</div>
+<p class="flow-note">↻ After an arrival, it goes back to climbing toward the next stop.</p>
+
+The slow e-paper refresh is on purpose. The number never flashes or animates while you're in the room, and it's just different the next time you look.
+
+<div class="code-fold" data-note="The arrival check: how the screen decides to show a landmark, and only once.">
+
+```cpp
+void endSession() {
+  stats.lifetimeMm += sessionMm;
+  int passed = passedIndex(heightFt());
+  if (passed > stats.lastShown) {   // a new landmark
+    stats.arrivalIdx = passed;      // show the arrival
+    stats.lastShown = passed;       // only once
+  } else {
+    stats.arrivalIdx = -1;          // back to climbing
+  }
+  saveStats();
+  render();
+}
+```
+
+</div>
+
+## What changed after testing the screens with people
+
+I tested the first screens with people and iterated. The final version adds the stop you just passed, the squares and start date, and a city and height for each landmark.
+
+Landmarks people already know replaced the world's tallest buildings.
+
+<figure class="ba solo">
+  <div class="ba-col">
+    <span class="ba-tag">Before and after</span>
+    <div class="cmp" style="--pos:50%">
+      <img src="/work/tpe-assets/screens/climb-01.webp" alt="The final climbing screen: ft up, squares and start date, previous stop and next stop with its height"/>
+      <img class="cmp-top" src="/work/tpe-assets/screen-early-climb-orange.webp" alt="An early climbing screen in an orange printed frame: 26 ft up, next stop Hollywood Sign, 19 ft to go, 80 squares so far"/>
+      <span class="cmp-lb l">First version</span><span class="cmp-lb r">Final</span>
+      <span class="cmp-bar" aria-hidden="true"><span class="cmp-knob">↔</span></span>
+      <input class="cmp-in" type="range" min="0" max="100" value="50" aria-label="Compare the first screen with the final screen"/>
+    </div>
+    <p class="ba-note">Drag to compare. The early screen sat on the bare module, before testing with people.</p>
+  </div>
+</figure>
 
 <div id="how-it-works" style="scroll-margin-top:88px"></div>
 
@@ -93,15 +150,6 @@ A first version measured miles from City Hall to the Santa Monica Pier, but a ho
 
 A sleeve inside the roll holds four magnets, and a Hall effect sensor pulses each time one goes by. An Arduino counts the squares, works out the height, and draws the screen.
 
-<figure class="v3d-fig wide">
-  <div class="v3d" data-src="/work/tpe-assets/tpe.glb"><canvas aria-label="3D model of Toilet Paper Elevator. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
-  <div class="v3d-ui">
-    <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Whole</button><button type="button" data-view="pod">Pod</button><button type="button" data-view="sensor">Sensor</button></div>
-    <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
-  </div>
-  <figcaption>Drag to turn the model, pull it apart, and tap any part to name it.</figcaption>
-</figure>
-
 <div class="hub" aria-label="Wiring: the Arduino MKR connects to a LiPo battery, the e-paper screen, and the Hall effect sensor">
   <div class="hub-part" style="grid-row:1"><b>3.7V LiPo</b><small>Power, so it runs without a cable</small></div>
   <div class="hub-link" style="grid-row:1"><span>Power</span></div>
@@ -111,62 +159,6 @@ A sleeve inside the roll holds four magnets, and a Hall effect sensor pulses eac
   <div class="hub-link focal" style="grid-row:3"><span>Pulse</span></div>
   <div class="hub-board"><b>Arduino MKR</b><small>Counts squares, works out the height, and draws the screen</small></div>
 </div>
-
-The slow e-paper refresh is on purpose. The number never flashes or animates while you're in the room, and it's just different the next time you look.
-
-## Three screens that update while nobody is looking
-
-The screen is a small state machine. It starts on G, climbs while nobody's looking, and shows an arrival screen for one visit when the count passes a landmark.
-
-<div class="flow" role="list" aria-label="Screen states">
-  <div class="step"><span class="n">01</span><b>Start</b><small>G, ground floor. First stop, the Hollywood Sign.</small></div>
-  <span class="to" aria-hidden="true">→</span>
-  <div class="step"><span class="n">02</span><b>Climbing</b><small>Feet up, with the stops behind and ahead.</small></div>
-  <span class="to" aria-hidden="true">→</span>
-  <div class="step focal"><span class="n">03</span><b>Arriving</b><small>Passed a landmark. Shown for one visit.</small></div>
-</div>
-<p class="flow-note">↻ After an arrival, it goes back to climbing toward the next stop.</p>
-
-<div class="code-fold" data-note="The arrival check: how the screen decides to show a landmark, and only once.">
-
-```cpp
-void endSession() {
-  stats.lifetimeMm += sessionMm;
-  int passed = passedIndex(heightFt());
-  if (passed > stats.lastShown) {   // a new landmark
-    stats.arrivalIdx = passed;      // show the arrival
-    stats.lastShown = passed;       // only once
-  } else {
-    stats.arrivalIdx = -1;          // back to climbing
-  }
-  saveStats();
-  render();
-}
-```
-
-</div>
-
-### What changed after testing the screens with people
-
-I tested the first screens with people and iterated. The final version adds the stop you just passed, the squares and start date, and a city and height for each landmark.
-
-Landmarks people already know replaced the world's tallest buildings.
-
-<figure class="ba solo">
-  <div class="ba-col">
-    <span class="ba-tag">Before and after</span>
-    <div class="cmp" style="--pos:50%">
-      <img src="/work/tpe-assets/screens/climb-01.webp" alt="The final climbing screen: ft up, squares and start date, previous stop and next stop with its height"/>
-      <img class="cmp-top" src="/work/tpe-assets/screen-early-climb-orange.webp" alt="An early climbing screen in an orange printed frame: 26 ft up, next stop Hollywood Sign, 19 ft to go, 80 squares so far"/>
-      <span class="cmp-lb l">First version</span><span class="cmp-lb r">Final</span>
-      <span class="cmp-bar" aria-hidden="true"><span class="cmp-knob">↔</span></span>
-      <input class="cmp-in" type="range" min="0" max="100" value="50" aria-label="Compare the first screen with the final screen"/>
-    </div>
-    <p class="ba-note">Drag to compare. The early screen sat on the bare module, before testing with people.</p>
-  </div>
-</figure>
-
-## The build
 
 I measured my own roll: 300 squares of 100 mm, wound from a 64 mm radius down to a 21 mm core. Each magnet is a quarter turn, so the code shrinks the paper per pulse as the roll gets thinner.
 
@@ -197,6 +189,17 @@ float mmForNextPulse() {
   <div><img src="/work/tpe-assets/parts-early.webp" alt="The e-paper module, breadboard, Arduino, and a tube with an orange printed insert holding magnets"/><p>The first parts on the bench: screen, Arduino, and magnet insert.</p></div>
 </figure>
 
+<figure class="v3d-fig wide">
+  <div class="v3d" data-src="/work/tpe-assets/tpe.glb"><canvas aria-label="3D model of Toilet Paper Elevator. Drag to turn it, and use the slider to pull the parts apart."></canvas><p class="v3d-load">Loading the 3D model…</p><span class="v3d-part" hidden></span></div>
+  <div class="v3d-ui">
+    <div class="v3d-views" role="group" aria-label="View"><button type="button" data-view="whole" aria-pressed="true">Whole</button><button type="button" data-view="pod">Pod</button><button type="button" data-view="sensor">Sensor</button></div>
+    <label class="v3d-slide"><span>Assembled</span><input class="v3d-explode" type="range" min="0" max="100" value="0" aria-label="Pull the parts apart" /><span>Apart</span></label>
+  </div>
+  <figcaption>Drag to turn the model, pull it apart, and tap any part to name it.</figcaption>
+</figure>
+
+## Fitting it into a bathroom
+
 I designed the pod in Fusion and printed everything in gray. The LiPo sits trapped in a closed shell, and the display's own screws and brass standoffs hold it together.
 
 <figure class="grid3">
@@ -210,8 +213,6 @@ I designed the pod in Fusion and printed everything in gray. The LiPo sits trapp
   <div><img src="/work/tpe-assets/pod-open.webp" alt="The pod opened up: the e-paper screen tilted back, the Arduino on a breadboard on its printed carrier, the shell behind, and the magnet sleeve beside it"/><p>The pod, opened.</p></div>
   <div><img src="/work/tpe-assets/bts-counter.webp" alt="Everything on the counter, wired up: the pod reading 15 ft up, the gray raceway with the sensor wires running down it, and the magnet sleeve in hand"/><p>Everything wired on the counter before it went on the wall.</p></div>
 </figure>
-
-## Three designs to house the wire
 
 Getting the wire to the screen took three printed designs. Exposed jumpers looked unfinished, a braided cord drooped, and a collar blocked changing the roll. Paper and string on the wall worked out the raceway that carries the sensor to the magnets.
 
@@ -228,13 +229,11 @@ Getting the wire to the screen took three printed designs. Exposed jumpers looke
   <figcaption>The full install: pod, raceway, and a roll on the bar.</figcaption>
 </figure>
 
+I modeled everything in Fusion 360, and this pod taught me most of what I know about tolerances.
+
 ## Visitors got curious and started talking
 
 Visitors who used it got curious about it. It led to talk about how much a household goes through in a year.
-
-The first thing I cut was a per-session trip summary. It was interesting data, and exactly the kind that makes someone feel watched.
-
-I modeled everything in Fusion 360, and this pod taught me most of what I know about tolerances.
 
 I keep designing for small pauses like this one, at my desk with [room_tone](/work/room-tone/) and in a shared home with [Linee](/work/linee/), where it started.
 
