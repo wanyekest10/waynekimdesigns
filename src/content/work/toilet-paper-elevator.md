@@ -165,7 +165,7 @@ void endSession() {
 
 ## Magnets in the roll count every square
 
-A sleeve inside the roll holds four magnets, and a Hall effect sensor pulses each time one goes by. An Arduino counts the squares, works out the height, and draws the screen.
+A sleeve inside the roll holds four magnets, and a Hall effect sensor pulses each time one goes by. An Arduino counts the squares, works out the height, and draws the screen. I picked magnets and a Hall sensor on purpose: they only know the roll turned. There's no camera, no microphone, and nothing that knows who is in the room, so the privacy rules are built into the hardware, not just the screen.
 
 I measured my own roll: 300 squares of 100 mm, wound from a 64 mm radius down to a 21 mm core. Each magnet is a quarter turn, so the code shrinks the paper per pulse as the roll gets thinner.
 
