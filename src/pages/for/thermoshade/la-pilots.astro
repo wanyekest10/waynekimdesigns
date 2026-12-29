@@ -116,17 +116,16 @@ import Base from '../../../layouts/Base.astro';
   .foot { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
   @media (max-width: 720px) {
     .hero h1 { font-size: 32px; }
-    .hero { margin-bottom: 64px; } .sec { margin-bottom: 64px; }
+    .hero { margin-bottom: 40px; }
+    .sec { margin-bottom: 44px; }
+    .sec h2 { margin-bottom: 14px; }
+    .question { font-size: 18px; padding-left: 12px; }
+    .scenes { margin: 0 0 16px; }
+    .grid3 { grid-template-columns: 1fr; gap: 12px; }
     .grid4 { grid-template-columns: 1fr 1fr; }
-    .grid3 { grid-template-columns: 1fr; }
-    .two { grid-template-columns: 1fr; gap: 32px; }
-    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-  .two h3 { font: var(--label); font-size: 15px; margin: 0 0 10px; }
-  .qs { list-style: none; padding: 0; }
-  .qs li { padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--gray); font-size: 15.5px; position: relative; }
-  .qs li::before { content: '?'; position: absolute; left: 2px; top: 8px; font: var(--meta); color: #B4531A; }
-  .extra { grid-template-columns: 1fr; gap: 16px; } .extra-img { max-width: 280px; }
+    .two { grid-template-columns: 1fr; gap: 28px; }
+    .season { margin-top: 20px; padding: 14px 16px; }
+    .extra { grid-template-columns: 1fr; gap: 14px; margin-bottom: 44px; }
     .sites, .tools { grid-template-columns: 1fr; }
-    .question { font-size: 18px; }
   }
 </style>
