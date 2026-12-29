@@ -1,9 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
-import fs from 'node:fs';
-// Unlisted overview for ThermoShade (Dec 2026): past work grouped by capability, then a preview of the LA pilot proposal.
-// Not in search, not linked from the site. The proposal lives at /for/thermoshade/la-pilots/.
+// Unlisted page for ThermoShade's pilot fellowship (Dec 2026): what I heard on the call, how I'd help, and the work that shows I can.
+// Not in search, not linked from the site.
 
 // Three capabilities, each with a few images from the case studies and deep links into them.
 const capabilities = [
@@ -30,36 +29,39 @@ const capabilities = [
       { src: '/work/facilitation-assets/board.webp', alt: 'A workshop board with a column of sticky notes for each prompt', fit: 'contain', caption: 'Facilitation: Glorify C-suite workshop board' },
     ],
   },
-  {
-    id: 'prototyping', title: 'Building research tools',
-    text: 'I model, wire, and print my own prototypes. Toilet Paper Elevator counts every turn of the roll with magnets and a Hall sensor, with no camera, and shows it on e-ink. Turtle Buoy is a sealed sensor buoy I modeled in SolidWorks at LACI.',
-    links: [{ href: '/work/toilet-paper-elevator/', label: 'Toilet Paper Elevator', jump: { href: '/work/toilet-paper-elevator/#magnets-in-the-roll-count-every-square', label: 'Skip to the sensing' } }, { href: '/work/turtle-buoy/', label: 'Turtle Buoy', jump: { href: '/work/turtle-buoy/#staying-dry', label: 'Skip to the sealing' } }],
-    images: [
-      { src: '/work/tpe-assets/installed.webp', alt: 'Toilet Paper Elevator installed on the wall above the roll', fit: 'contain', caption: 'Toilet Paper Elevator: installed and running' },
-      { src: '/work/turtle-buoy-assets/cutaway.webp', alt: 'A cutaway render of Turtle Buoy showing the sealed electronics tray inside the shell', caption: 'Turtle Buoy: sealed electronics, cutaway' },
-      { src: '/work/turtle-buoy-assets/process.webp', alt: 'Four SolidWorks modeling steps in a grid', fit: 'contain', caption: 'Turtle Buoy: modeling steps in SolidWorks' },
-      { src: '/work/tpe-assets/exploded-b.webp', alt: 'The printed parts laid out beside the electronics: shell, magnet sleeve, e-paper screen, and wiring', caption: 'Toilet Paper Elevator: printed parts and electronics' },
-    ],
-  },
 ];
 
-// Pilot preview photos. Drop files at these paths and they show up; until then the preview is text only.
-const pilotPhotos = [
-  { src: '/work/thermoshade-assets/bus-shelter.webp', alt: 'A bus shelter in Los Angeles', caption: 'Bus shelter' },
-  { src: '/work/thermoshade-assets/park.webp', alt: 'A park in Los Angeles', caption: 'Park' },
-].filter((p) => fs.existsSync(`public${p.src}`));
 ---
-<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/raiseme-portal/', '/work/facilitation/', '/work/toilet-paper-elevator/', '/work/turtle-buoy/'] }} noindex>
+<Base title="Wayne Kim, Field research that turns into decisions" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#help', label: 'How I’d help' }, { href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <header class="intro">
-    <p class="hello">Emily, following our call, here’s the work most relevant to ThermoShade, plus some early thinking on the LA pilots.</p>
-    <h1 class="brush" aria-label="Field research meets physical prototyping">Field research meets physical prototyping</h1>
-    <p class="method">I design the study, fabricate the tools, test them in the field, and turn the resulting evidence into product decisions.</p>
+    <p class="hello">Emily, thanks for the call today. Here’s what I heard, how I’d help with the LA pilots, and the work that shows I can.</p>
+    <h1 class="brush" aria-label="Field research that turns into decisions">Field research that turns into decisions</h1>
+    <p class="method">I design field studies, run them on site, and turn what I find into evidence a team can act on.</p>
     <p class="status"><span class="dot" aria-hidden="true"></span><span>Exploring a pilot research fellowship with ThermoShade</span></p>
-    <p class="jump-top"><a href="/for/thermoshade/la-pilots/">Or jump to my LA pilot proposal →</a></p>
   </header>
 
+  <section id="heard" class="block">
+    <h2 class="section-title">What I heard</h2>
+    <ul class="ticks">
+      <li>2027 is about finishing the panel and Oasis designs, completing demos, and collecting the data that leads to repeat orders.</li>
+      <li>Two LA pilots run January to April: a bus shelter, and Oasis units at a park.</li>
+      <li>The team needs help with testing and data collection, so each pilot becomes a case study and a good experience for the customer.</li>
+      <li>Objective measurements matter, alongside surveys and user feedback. And skeptics come around once they feel it.</li>
+    </ul>
+  </section>
+
+  <section id="help" class="block">
+    <h2 class="section-title">How I'd help</h2>
+    <ul class="plan">
+      <li><span class="n">01</span><b>Run the data collection</b><p>Plan and run measurements, surveys, observation, and conversations with site staff at both pilots.</p></li>
+      <li><span class="n">02</span><b>Make the case</b><p>Turn readings and quotes into case studies a buyer can trust.</p></li>
+      <li><span class="n">03</span><b>Feed the product</b><p>Share what we learn with the team to shape the next panel and Oasis.</p></li>
+    </ul>
+    <p class="later">Later, if the data shows gaps the panels can't capture, I could prototype simple tools to fill them, like a one-button comfort check at each site.</p>
+  </section>
+
   <section id="experience" class="block">
-    <h2 class="section-title">Relevant experience</h2>
+    <h2 class="section-title">I’ve done this before</h2>
     {capabilities.map((c, i) => (
       <article class="cap">
         <div class="cap-text">
@@ -69,33 +71,20 @@ const pilotPhotos = [
           {(c as any).quote && <blockquote class="cap-quote"><p>“{(c as any).quote.text}”</p><cite>{(c as any).quote.who}</cite></blockquote>}
           <ul class="cap-links">{c.links.map((l: any) => <li><a href={l.href}>Read the {l.label} case study →</a>{l.jump && <a class="jump" href={l.jump.href}>{l.jump.label}</a>}</li>)}</ul>
         </div>
-        <div class="carousel" data-carousel>
-          <div class="track" tabindex="0" aria-label={`${c.title}, images`}>
-            {c.images.map((im) => (
-              <figure><img class:list={["photo", { contain: (im as any).fit === 'contain' }]} src={im.src} alt={im.alt} loading="lazy" /><figcaption>{im.caption}</figcaption></figure>
-            ))}
-          </div>
-          <div class="ctrl">
-            <button type="button" class="prev" aria-label="Previous image">←</button>
-            <span class="count" aria-live="polite">1 / {c.images.length}</span>
-            <button type="button" class="next" aria-label="Next image">→</button>
-          </div>
+        <div class="thumbs">
+          {c.images.map((im) => (
+            <figure><img class:list={["photo", { contain: (im as any).fit === 'contain' }]} src={im.src} alt={im.alt} loading="lazy" /><figcaption>{im.caption}</figcaption></figure>
+          ))}
         </div>
       </article>
     ))}
     <p class="more"><a href="/for/thermoshade/archive/">See the archive →</a></p>
   </section>
 
-  <section id="pilots" class="block">
-    <h2 class="section-title">Applying this to ThermoShade</h2>
-    {pilotPhotos.length > 0 && (
-      <div class="pilot-photos">
-        {pilotPhotos.map((p) => <figure><img class="photo" src={p.src} alt={p.alt} loading="lazy" /><figcaption>{p.caption}</figcaption></figure>)}
-      </div>
-    )}
-    <p class="pilot-line">An exploratory approach to understanding how ThermoShade's cooling technology influences human comfort and the way people use public spaces.</p>
-    <p class="pilot-cta"><a href="/for/thermoshade/la-pilots/">Explore my LA pilot proposal →</a></p>
-    <p class="open">It’s a first pass. I’m open to shaping the role around what the team needs most, and happy to talk it through.</p>
+  <section id="ask" class="block">
+    <h2 class="section-title">The fellowship</h2>
+    <p class="ask-line">I’d love to support the LA pilots as a LACI fellow. I can start in January, and I’m open to shaping the role around what the team needs most.</p>
+    <p class="ask-links"><a href="mailto:waynekimdesigns@gmail.com">Email me →</a><a href="/resume-thermoshade.pdf">Resume</a></p>
   </section>
 
   <section id="about" class="block">
@@ -105,7 +94,6 @@ const pilotPhotos = [
       <p>For seven years I did field research for tech companies, at <a class="peek" href="https://www.designit.com/">Designit<span class="peek-pics" aria-hidden="true"><img src="/about/designit-drivers-map.webp" alt="" loading="lazy" /></span></a> and at startups backed by a16z, YC, and SoftBank. Interviews, site visits, and watching how people actually use things taught me how to design a study, and how to turn findings into decisions that leadership, sales, and engineering could get behind.</p>
       <p>At <a class="peek" href="https://ciid.dk/">CIID<span class="peek-pics" aria-hidden="true"><img src="/about/ciid-studio-night.webp" alt="" loading="lazy" /></span></a>, I trained in interaction design and learned to build what I used to only study, with electronics, code, and fabrication, then test it with people.</p>
       <p>At <a href="https://laci.org/">LACI</a>'s Product Design and Development Fellowship, I added CAD and hands-on prototyping, modeling <a href="/work/turtle-buoy/">Turtle Buoy</a>, a sealed sensor buoy for the LA River, in SolidWorks.</p>
-      <p>I'd love to help turn the LA pilots into evidence that shapes ThermoShade's go-to-market and shows customers the value.</p>
       <p>Outside of work, I <span class="peek" tabindex="0">surf<span class="peek-pics" aria-hidden="true"><img src="/about/surf-turn.webp" alt="" loading="lazy" /><img src="/about/surf-paddle.webp" alt="" loading="lazy" /></span></span> and go to museums.</p>
     </div>
     <p class="about-links"><CopyEmail label="Email" /><a href="/resume-thermoshade.pdf">Resume</a><a href="https://www.linkedin.com/in/waynewkim/">LinkedIn</a></p>
@@ -183,29 +171,6 @@ const pilotPhotos = [
         step();
       }, 500);
     })();
-    // Manual carousels: arrows step one image at a time; swipe or scroll also works. No autoplay.
-    document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((c) => {
-      const track = c.querySelector<HTMLElement>('.track')!;
-      const items = [...track.children] as HTMLElement[];
-      const count = c.querySelector<HTMLElement>('.count')!;
-      const prev = c.querySelector<HTMLButtonElement>('.prev')!, next = c.querySelector<HTMLButtonElement>('.next')!;
-      const index = () => Math.round(track.scrollLeft / (items[0].offsetWidth + 12));
-      const update = () => {
-        const i = Math.min(index(), items.length - 1);
-        count.textContent = `${i + 1} / ${items.length}`;
-        prev.disabled = track.scrollLeft < 4;
-        next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-      };
-      const go = (d: number) => {
-        const i = Math.max(0, Math.min(items.length - 1, index() + d));
-        track.scrollTo({ left: items[i].offsetLeft - track.offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-      };
-      prev.addEventListener('click', () => go(-1));
-      next.addEventListener('click', () => go(1));
-      track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
-      track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-      update();
-    });
   </script>
 </Base>
 
@@ -238,28 +203,23 @@ const pilotPhotos = [
   .cap-links .jump { font-size: 13.5px; color: var(--gray); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
   .cap-links .jump:hover { color: var(--ink); }
 
-  .carousel { min-width: 0; }
-  .track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
-  .track::-webkit-scrollbar { display: none; }
-  .track:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
-  .track figure { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
-  .track img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; background: #f1f0ee; }
-  .track img.contain { object-fit: contain; padding: 12px; box-sizing: border-box; }
-  .track figcaption { font: var(--small); color: var(--gray); margin-top: 8px; }
-  .ctrl { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 8px; }
-  .ctrl button { all: unset; cursor: pointer; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--rule); border-radius: 50%; font-size: 14px; color: var(--ink); }
-  .ctrl button:hover:not(:disabled) { border-color: var(--ink); }
-  .ctrl button:disabled { opacity: 0.3; cursor: default; }
-  .ctrl button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .count { font: var(--meta); color: var(--gray); min-width: 3.5em; text-align: center; }
+  .thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; min-width: 0; align-content: start; }
+  .thumbs figure { margin: 0; }
+  .thumbs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; background: #f1f0ee; }
+  .thumbs img.contain { object-fit: contain; padding: 8px; box-sizing: border-box; }
+  .thumbs figcaption { font: var(--small); color: var(--gray); margin-top: 6px; line-height: 1.35; }
 
-  .pilot-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
-  .pilot-photos figure { margin: 0; }
-  .pilot-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
-  .pilot-photos figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
-  .pilot-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
-  .open { color: var(--gray); font-size: 15px; max-width: 34em; margin-top: 20px; }
-  .pilot-cta { margin-top: 16px; font-size: 16px; }
+  .ticks { list-style: none; padding: 0; max-width: 40em; }
+  .ticks li { position: relative; padding: 10px 0 10px 22px; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.5; }
+  .ticks li::before { content: ''; position: absolute; left: 2px; top: 19px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
+  .plan { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
+  .plan li { border-top: 1px solid var(--ink); padding-top: 12px; }
+  .plan .n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
+  .plan b { font: var(--label); display: block; margin-bottom: 6px; }
+  .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .later { color: var(--gray); font-size: 15px; max-width: 40em; margin-top: 20px; padding-left: 12px; border-left: 2px solid var(--rule); }
+  .ask-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
+  .ask-links { display: flex; gap: 24px; margin-top: 16px; font-size: 16px; }
 
   .about { max-width: var(--measure); margin-bottom: 20px; }
   .about p { color: var(--gray); margin-bottom: 16px; }
@@ -269,5 +229,6 @@ const pilotPhotos = [
     .intro h1 { font-size: 34px; }
     .intro, .block { margin-bottom: 80px; }
     .cap { grid-template-columns: 1fr; gap: 20px; padding: 24px 0; }
+    .plan { grid-template-columns: 1fr; gap: 20px; }
   }
 </style>
