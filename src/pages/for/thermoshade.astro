@@ -19,17 +19,6 @@ const capabilities = [
     ],
   },
   {
-    id: 'prototyping', title: 'Building research tools',
-    text: 'I model, wire, and print my own prototypes. Toilet Paper Elevator counts every turn of the roll with magnets and a Hall sensor, with no camera, and shows it on e-ink. Turtle Buoy is a sealed sensor buoy I modeled in SolidWorks at LACI.',
-    links: [{ href: '/work/toilet-paper-elevator/', label: 'Toilet Paper Elevator', jump: { href: '/work/toilet-paper-elevator/#magnets-in-the-roll-count-every-square', label: 'Skip to the sensing' } }, { href: '/work/turtle-buoy/', label: 'Turtle Buoy', jump: { href: '/work/turtle-buoy/#staying-dry', label: 'Skip to the sealing' } }],
-    images: [
-      { src: '/work/tpe-assets/installed.webp', alt: 'Toilet Paper Elevator installed on the wall above the roll', fit: 'contain', caption: 'Toilet Paper Elevator: installed and running' },
-      { src: '/work/turtle-buoy-assets/cutaway.webp', alt: 'A cutaway render of Turtle Buoy showing the sealed electronics tray inside the shell', caption: 'Turtle Buoy: sealed electronics, cutaway' },
-      { src: '/work/turtle-buoy-assets/process.webp', alt: 'Four SolidWorks modeling steps in a grid', fit: 'contain', caption: 'Turtle Buoy: modeling steps in SolidWorks' },
-      { src: '/work/tpe-assets/exploded-b.webp', alt: 'The printed parts laid out beside the electronics: shell, magnet sleeve, e-paper screen, and wiring', caption: 'Toilet Paper Elevator: printed parts and electronics' },
-    ],
-  },
-  {
     id: 'decisions', title: 'Stakeholder management and decisions',
     text: 'At RaiseMe, I tied what college partners said about our data portal to what each one paid, and took the case to the CEO. The rebuild helped keep <b>90%+</b> of projected revenue through COVID. I also run workshops that get leaders and stakeholders aligned.',
     quote: { text: 'Wayne drove real change in our product roadmap and client success trajectory by tying client needs directly to ROI.', who: 'VP of Partner Success, RaiseMe' },
@@ -41,6 +30,17 @@ const capabilities = [
       { src: '/work/facilitation-assets/board.webp', alt: 'A workshop board with a column of sticky notes for each prompt', fit: 'contain', caption: 'Facilitation: Glorify C-suite workshop board' },
     ],
   },
+  {
+    id: 'prototyping', title: 'Building research tools',
+    text: 'I model, wire, and print my own prototypes. Toilet Paper Elevator counts every turn of the roll with magnets and a Hall sensor, with no camera, and shows it on e-ink. Turtle Buoy is a sealed sensor buoy I modeled in SolidWorks at LACI.',
+    links: [{ href: '/work/toilet-paper-elevator/', label: 'Toilet Paper Elevator', jump: { href: '/work/toilet-paper-elevator/#magnets-in-the-roll-count-every-square', label: 'Skip to the sensing' } }, { href: '/work/turtle-buoy/', label: 'Turtle Buoy', jump: { href: '/work/turtle-buoy/#staying-dry', label: 'Skip to the sealing' } }],
+    images: [
+      { src: '/work/tpe-assets/installed.webp', alt: 'Toilet Paper Elevator installed on the wall above the roll', fit: 'contain', caption: 'Toilet Paper Elevator: installed and running' },
+      { src: '/work/turtle-buoy-assets/cutaway.webp', alt: 'A cutaway render of Turtle Buoy showing the sealed electronics tray inside the shell', caption: 'Turtle Buoy: sealed electronics, cutaway' },
+      { src: '/work/turtle-buoy-assets/process.webp', alt: 'Four SolidWorks modeling steps in a grid', fit: 'contain', caption: 'Turtle Buoy: modeling steps in SolidWorks' },
+      { src: '/work/tpe-assets/exploded-b.webp', alt: 'The printed parts laid out beside the electronics: shell, magnet sleeve, e-paper screen, and wiring', caption: 'Toilet Paper Elevator: printed parts and electronics' },
+    ],
+  },
 ];
 
 // Pilot preview photos. Drop files at these paths and they show up; until then the preview is text only.
@@ -49,7 +49,7 @@ const pilotPhotos = [
   { src: '/work/thermoshade-assets/park.webp', alt: 'A park in Los Angeles', caption: 'Park' },
 ].filter((p) => fs.existsSync(`public${p.src}`));
 ---
-<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
+<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/raiseme-portal/', '/work/facilitation/', '/work/toilet-paper-elevator/', '/work/turtle-buoy/'] }} noindex>
   <header class="intro">
     <p class="hello">Emily, following our call, here’s the work most relevant to ThermoShade, plus some early thinking on the LA pilots.</p>
     <h1 class="brush" aria-label="Field research meets physical prototyping">Field research meets physical prototyping</h1>
