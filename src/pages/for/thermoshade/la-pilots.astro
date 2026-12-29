@@ -1,0 +1,99 @@
+---
+import Base from '../../../layouts/Base.astro';
+// Unlisted: a short starting point for ThermoShade's LA pilots (Dec 2026). Proposed work, linked from /for/thermoshade/.
+---
+<Base title="LA pilots: a starting point, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#help', label: 'How I’d help' }, { href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
+  <header class="hero">
+    <p class="tag">Proposed work · To shape together</p>
+    <h1>LA pilots: a starting point</h1>
+    <p class="subtitle">Early thoughts after our call. I'm open to shaping all of this around what the team and the role need.</p>
+  </header>
+
+  <section class="sec">
+    <h2><span class="n">01</span>The goal</h2>
+    <p class="question">What evidence will convince LA Metro and the park to order more?</p>
+    <p class="body after-q">Your panels already measure the heat. I'd add what people feel and do, and what site staff experience.</p>
+  </section>
+
+  <section class="sec">
+    <h2><span class="n">02</span>How I'd do it</h2>
+    <ul class="grid3">
+      <li><span class="k">Comfort</span><p>Quick feedback and short interviews with riders and park visitors, matched to your panel readings.</p></li>
+      <li><span class="k">Behavior</span><p>Observe where people wait or gather, and how long they stay, compared with conventional shade.</p></li>
+      <li><span class="k">Customer experience</span><p>Talk with Metro and park staff about upkeep, complaints, and appetite for more.</p></li>
+    </ul>
+    <p class="fine">January to April is cooler, so I'd use it to set baselines and refine a method that carries into summer. If gaps show up, I could prototype simple tools to fill them.</p>
+  </section>
+
+  <section class="sec">
+    <h2><span class="n">03</span>What you'd get by April</h2>
+    <ul class="ticks">
+      <li>Case study material for customer conversations and repeat orders</li>
+      <li>Product and experience recommendations</li>
+      <li>A tested, repeatable method for the next pilots, from summer to farms</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2><span class="n">04</span>Questions to settle together</h2>
+    <ul class="ticks">
+      <li>What data do the panels and Oasis units already collect?</li>
+      <li>Which sites and permissions are confirmed, and who are the contacts?</li>
+      <li>Who decides on more panels at each site, and who influences them?</li>
+      <li>What would count as a strong result before summer?</li>
+    </ul>
+  </section>
+
+  <p class="foot"><a href="/for/thermoshade/">← Back</a><a href="mailto:waynekimdesigns@gmail.com">Talk it through →</a></p>
+</Base>
+
+<style>
+  .back { margin-bottom: 32px; font-size: 15px; }
+  .hero { margin-bottom: 96px; max-width: 40em; }
+  .tag { display: inline-block; font: var(--meta); color: #B4531A; border: 1px solid currentColor; border-radius: 999px; padding: 2px 10px; margin-bottom: 20px; }
+  .hero h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 16px; text-wrap: balance; }
+  .subtitle { color: var(--gray); max-width: 34em; }
+  .sec { margin-bottom: 88px; max-width: 960px; }
+  .sec h2 { font: var(--label); font-size: 20px; letter-spacing: -0.01em; padding-top: 14px; border-top: 1px solid var(--ink); margin-bottom: 16px; }
+  .sec h2 .n { font: var(--meta); color: var(--gray); margin-right: 12px; }
+  .body { color: var(--gray); max-width: 36em; margin-bottom: 20px; }
+  .k { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+  .pair figure { margin: 0; }
+  .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+  .pair figcaption, .fine { font: var(--small); color: var(--gray); margin-top: 6px; }
+  .question { font-size: 21px; line-height: 1.4; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; padding-left: 16px; border-left: 2px solid #E07B39; }
+  .ticks { list-style: none; max-width: 36em; }
+  .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 15.5px; }
+  .ticks li::before { content: ''; position: absolute; left: 2px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
+  .conds + .grid4, .diagram + .grid4 { margin-top: 8px; }
+  .after-q { margin-top: 16px; }
+  .grid3 { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
+  .grid3 li { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .grid3 p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .grid4 { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .grid4 li { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .grid4 b { font: var(--label); display: block; line-height: 1.4; }
+  .conds { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 24px; max-width: 640px; }
+  .conds li { text-align: center; padding: 10px 8px; border-radius: 4px; background: #f1f0ee; font: var(--label); font-size: 14px; }
+  .conds li.focal { background: #FBE9DC; color: #8A3D10; }
+  .diagram { margin: 0 0 24px; } .diagram img { width: 100%; max-width: 760px; display: block; }
+  .sites { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 760px; }
+  .sites div { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .sites p, .tools p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 760px; }
+  .tools article { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .tools b { font: var(--label); display: block; margin-bottom: 6px; }
+  .tool-art { width: 100%; max-width: 320px; display: block; margin-bottom: 12px; }
+  .fine { margin-top: 16px; max-width: 40em; }
+  .open-end { max-width: 34em; margin: -24px 0 48px; color: var(--ink); }
+  .foot { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 32px; }
+    .hero { margin-bottom: 64px; } .sec { margin-bottom: 64px; }
+    .grid4 { grid-template-columns: 1fr 1fr; }
+    .grid3 { grid-template-columns: 1fr; }
+    .sites, .tools { grid-template-columns: 1fr; }
+    .question { font-size: 18px; }
+  }
+</style>
