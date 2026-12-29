@@ -11,18 +11,18 @@ import Base from '../../../layouts/Base.astro';
 
   <section class="sec">
     <h2><span class="n">01</span>The goal</h2>
-    <p class="question">What evidence will convince LA Metro and the park to order more?</p>
-    <p class="body after-q">Your panels already measure the heat. I'd add what people feel and do, and what site staff experience.</p>
+    <p class="question">What evidence would help customers decide to deploy more ThermoShade units?</p>
   </section>
 
   <section class="sec">
     <h2><span class="n">02</span>How I'd do it</h2>
+    <figure class="scenes"><img src="/work/thermoshade-assets/storyboard.webp" alt="Three line drawings: a researcher interviewing a rider at a bus shelter, a researcher observing people gathered under a park shade, and a researcher talking with a site operator who points at the panel" loading="lazy" /></figure>
     <ul class="grid3">
-      <li><span class="k">Comfort</span><p>Quick feedback and short interviews with riders and park visitors, matched to your panel readings.</p></li>
-      <li><span class="k">Behavior</span><p>Observe where people wait or gather, and how long they stay, compared with conventional shade.</p></li>
-      <li><span class="k">Customer experience</span><p>Talk with Metro and park staff about upkeep, complaints, and appetite for more.</p></li>
+      <li><span class="k">Perceived value</span><b>What difference does ThermoShade make to people's experience?</b><p>Understand what difference cooling makes to visitors.</p></li>
+      <li><span class="k">Behavior</span><b>Does it change how people use public spaces?</b><p>Observe where people gather and how long they stay.</p></li>
+      <li><span class="k">Customer experience</span><b>Does it meet the needs of the people operating and purchasing it?</b><p>Understand operational needs, who decides on more units, and what would convince them.</p></li>
     </ul>
-    <p class="fine">January to April is cooler, so I'd use it to set baselines and refine a method that carries into summer. If gaps show up, I could prototype simple tools to fill them.</p>
+    <div class="season"><b>A seasonal consideration</b><p>Use the cooler pilot months to establish baselines and refine a method that carries into summer.</p></div>
   </section>
 
   <section class="sec">
@@ -67,7 +67,11 @@ import Base from '../../../layouts/Base.astro';
   .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 15.5px; }
   .ticks li::before { content: ''; position: absolute; left: 2px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
   .conds + .grid4, .diagram + .grid4 { margin-top: 8px; }
-  .after-q { margin-top: 16px; }
+  .scenes { margin: 8px 0 24px; } .scenes img { width: 100%; display: block; }
+  .grid3 b { font: var(--label); display: block; line-height: 1.4; margin-bottom: 6px; }
+  .season { margin-top: 28px; background: #f4f3f1; border-radius: 6px; padding: 16px 20px; max-width: 760px; }
+  .season b { font: var(--label); display: block; margin-bottom: 4px; }
+  .season p { color: var(--gray); font-size: 15px; }
   .grid3 { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
   .grid3 li { border-top: 1px solid var(--rule); padding-top: 12px; }
   .grid3 p { color: var(--gray); font-size: 15px; line-height: 1.55; }
