@@ -8,7 +8,7 @@ import fs from 'node:fs';
 // Three capabilities, each with a few images from the case studies and deep links into them.
 const capabilities = [
   {
-    id: 'research', title: 'Designing and running studies',
+    id: 'research', title: 'Research and on-site studies',
     text: 'At Glorify, I ran a two-week prototype study with <b>82 people</b> in their real small groups. Leadership launched the feature, now used by <b>1.8M+</b> people. At CIID, I did field research and led expert interviews in a valley that swings between drought and floods.',
     links: [{ href: '/work/glorify-groups/', label: 'Glorify Groups', jump: { href: '/work/glorify-groups/#watching-what-people-actually-did', label: 'Skip to the 82-person study' } }, { href: '/play/larvae-lagoon/', label: 'Larvae Lagoon', jump: { href: '/play/larvae-lagoon/#research-and-insights', label: 'Skip to the research' } }],
     images: [
@@ -30,8 +30,9 @@ const capabilities = [
     ],
   },
   {
-    id: 'decisions', title: 'Turning evidence into decisions',
+    id: 'decisions', title: 'Stakeholder management and decisions',
     text: 'At RaiseMe, I tied what college partners said about our data portal to what each one paid, and took the case to the CEO. The rebuild helped keep <b>90%+</b> of projected revenue through COVID. I also run workshops that get leaders and stakeholders aligned.',
+    quote: { text: 'Wayne drove real change in our product roadmap and client success trajectory by tying client needs directly to ROI.', who: 'VP of Partner Success, RaiseMe' },
     links: [{ href: '/work/raiseme-portal/', label: 'RaiseMe Portal', jump: { href: '/work/raiseme-portal/#survey-and-contract-data-showed-revenue-at-risk', label: 'Skip to the revenue case' } }, { href: '/work/facilitation/', label: 'Facilitation', jump: { href: '/work/facilitation/#ciid-x-bergamo', label: 'Skip to Bergamo student housing' } }],
     images: [
       { src: '/work/facilitation-assets/busan-wall.webp', alt: 'Wayne talking participants through a wall of sticky notes', caption: 'Facilitation: synthesis with Busan Design Council' },
@@ -48,7 +49,7 @@ const pilotPhotos = [
   { src: '/work/thermoshade-assets/park.webp', alt: 'A park in Los Angeles', caption: 'Park' },
 ].filter((p) => fs.existsSync(`public${p.src}`));
 ---
-<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
+<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <header class="intro">
     <p class="hello">Emily, following our call, here’s the work most relevant to ThermoShade, plus some early thinking on the LA pilots.</p>
     <h1 class="brush" aria-label="Field research meets physical prototyping">Field research meets physical prototyping</h1>
@@ -65,6 +66,7 @@ const pilotPhotos = [
           <span class="cap-n">0{i + 1}</span>
           <h3>{c.title}</h3>
           <p set:html={c.text} />
+          {(c as any).quote && <blockquote class="cap-quote"><p>“{(c as any).quote.text}”</p><cite>{(c as any).quote.who}</cite></blockquote>}
           <ul class="cap-links">{c.links.map((l: any) => <li><a href={l.href}>Read the {l.label} case study →</a>{l.jump && <a class="jump" href={l.jump.href}>{l.jump.label}</a>}</li>)}</ul>
         </div>
         <div class="carousel" data-carousel>
@@ -93,6 +95,7 @@ const pilotPhotos = [
     )}
     <p class="pilot-line">An exploratory approach to understanding how ThermoShade's cooling technology influences human comfort and the way people use public spaces.</p>
     <p class="pilot-cta"><a href="/for/thermoshade/la-pilots/">Explore my LA pilot proposal →</a></p>
+    <p class="open">It’s a first pass. I’m open to shaping the role around what the team needs most, and happy to talk it through.</p>
   </section>
 
   <section id="about" class="block">
@@ -105,7 +108,7 @@ const pilotPhotos = [
       <p>I'd love to help turn the LA pilots into evidence that shapes ThermoShade's go-to-market and shows customers the value.</p>
       <p>Outside of work, I <span class="peek" tabindex="0">surf<span class="peek-pics" aria-hidden="true"><img src="/about/surf-turn.webp" alt="" loading="lazy" /><img src="/about/surf-paddle.webp" alt="" loading="lazy" /></span></span> and go to museums.</p>
     </div>
-    <p class="about-links"><CopyEmail label="Email" /><a href="/resume.pdf">Resume</a><a href="https://www.linkedin.com/in/waynewkim/">LinkedIn</a></p>
+    <p class="about-links"><CopyEmail label="Email" /><a href="/resume-thermoshade.pdf">Resume</a><a href="https://www.linkedin.com/in/waynewkim/">LinkedIn</a></p>
   </section>
 
   <script>
@@ -227,6 +230,9 @@ const pilotPhotos = [
   .cap h3 { font: var(--label); font-size: 20px; letter-spacing: -0.01em; margin-bottom: 12px; }
   .cap-text :global(b) { color: var(--ink); font-weight: 500; }
   .cap-text p { color: var(--gray); font-size: 15.5px; line-height: 1.6; }
+  .cap-quote { margin: 16px 0 0; padding: 0 0 0 12px; border: 0; border-left: 2px solid #E07B39; border-radius: 0; background: none; box-shadow: none; }
+  .cap-quote p { color: var(--ink); font-size: 15px; line-height: 1.5; }
+  .cap-quote cite { display: block; font: var(--small); font-style: normal; color: var(--gray); margin-top: 4px; }
   .cap-links { list-style: none; padding: 0; margin-top: 16px; font-size: 15px; }
   .cap-links li { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 4px 0; }
   .cap-links .jump { font-size: 13.5px; color: var(--gray); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
@@ -252,6 +258,7 @@ const pilotPhotos = [
   .pilot-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
   .pilot-photos figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
   .pilot-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
+  .open { color: var(--gray); font-size: 15px; max-width: 34em; margin-top: 20px; }
   .pilot-cta { margin-top: 16px; font-size: 16px; }
 
   .about { max-width: var(--measure); margin-bottom: 20px; }

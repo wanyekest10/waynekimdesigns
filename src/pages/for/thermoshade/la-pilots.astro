@@ -13,68 +13,50 @@ const diagram = [`${A}/comparison.svg`, `${A}/comparison.webp`].find(has);
 const art = (name: string) => [`${A}/${name}.svg`, `${A}/${name}.webp`].find(has);
 
 const evidence = [
-  { k: 'Environmental', q: 'Is the thermal environment cooler?' },
+  { k: 'Environmental', q: 'Is it cooler?' },
   { k: 'Experiential', q: 'Are people more comfortable?' },
-  { k: 'Behavioral', q: 'Does comfort change how people use the space?' },
-  { k: 'Operational', q: 'How well does the product work for customers and site operators?' },
+  { k: 'Behavioral', q: 'Do people use the space differently?' },
+  { k: 'Operational', q: 'Does it work for site operators?' },
 ];
 const instruments = [
-  { name: 'Interactive comfort station', art: art('comfort-station'), alt: 'Concept drawing of the comfort station in use', text: 'A portable, mountable feedback device that captures timestamped thermal comfort responses through three tactile buttons: too cold, comfortable, and too hot. An optional QR survey adds context about people’s preferences, experiences, and why they chose a spot.' },
-  { name: 'Shade-use sensor', art: art('shade-sensor'), alt: 'Concept drawing of the shade-use sensor in use', text: 'A camera-free sensing prototype to explore occupancy and how people use shaded spaces. Start with basic occupancy, check it against manual observation, then explore position and how long people stay where it helps.' },
+  { name: 'Interactive comfort station', art: art('comfort-station'), alt: 'Concept drawing of the comfort station in use', text: 'Three tactile buttons, too cold, comfortable, too hot, log timestamped comfort ratings. An optional QR survey asks why people chose the spot.' },
+  { name: 'Shade-use sensor', art: art('shade-sensor'), alt: 'Concept drawing of the shade-use sensor in use', text: 'Camera-free sensing of how many people use each shade, checked against manual observation, then where they stand and how long they stay.' },
 ];
 const outcomes = [
-  'Preliminary evidence of differences in thermal comfort and behavior, where the weather allows.',
-  'Recommendations for product and user experience improvements.',
-  'Credible case study material for customer conversations and repeat orders.',
-  'A tested, repeatable data collection method that can continue into summer.',
+  'Early evidence of comfort and behavior differences, where the weather allows.',
+  'Product and experience recommendations.',
+  'Case study material for customer conversations and repeat orders.',
+  'A tested data collection method that continues into summer.',
 ];
 ---
-<Base title="LA pilots: a research and prototyping proposal, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
+<Base title="LA pilots: a research and prototyping proposal, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <p class="back"><a href="/for/thermoshade/">← Back to overview</a></p>
   <header class="hero">
     <p class="tag">Proposed work · Not a completed case study</p>
     <h1>Understanding the impact of cooler public spaces</h1>
-    <p class="subtitle">An exploratory research and prototyping proposal for ThermoShade's LA pilots. A starting point for conversation, to be shaped with the team.</p>
+    <p class="subtitle">An exploratory research and prototyping proposal for ThermoShade's LA pilots. A starting point for conversation: I’m open to shaping it around what the team and the role need.</p>
   </header>
 
   <section class="sec">
-    <h2><span class="n">01</span>Context</h2>
-    <p class="body">ThermoShade's next LA deployments put its cooling in two very different public spaces: a bus shelter, where people wait, and Oasis units at a park, where people choose to stay.</p>
+    <h2><span class="n">01</span>The question</h2>
+    <p class="body">The LA pilots put ThermoShade in two very different public spaces: a bus shelter, where people wait, and Oasis units at a park, where people choose to stay.</p>
     {context.length > 0 && <div class="pair">{context.map((p) => <figure><img class="photo" src={p.src} alt={p.alt} loading="lazy" /><figcaption>{p.caption}</figcaption></figure>)}</div>}
-    <p class="question"><span class="k">Research question</span>Under what environmental conditions does ThermoShade meaningfully improve people's outdoor experience compared with conventional shade?</p>
+    <p class="question">Under what conditions does ThermoShade meaningfully improve people's outdoor experience, compared with conventional shade?</p>
+    <p class="fine">January to April is LA's cooler season, so I'd use it to set baselines, capture feedback across changing weather, and build a method that carries into summer.</p>
   </section>
 
   <section class="sec">
-    <h2><span class="n">02</span>The research constraint</h2>
-    <p class="body">The January to April pilot window falls in LA's cooler months, so cooling won't always be what people want. Rather than assume it is, I'd use this window to:</p>
-    <ul class="ticks">
-      <li>Establish baseline behavior at each site.</li>
-      <li>Capture feedback across varying weather, from cool mornings to warm afternoons.</li>
-      <li>Develop a repeatable method that can extend into summer.</li>
-    </ul>
-  </section>
-
-  <section class="sec">
-    <h2><span class="n">03</span>Four types of evidence</h2>
+    <h2><span class="n">02</span>What I'd compare</h2>
+    <ol class="conds"><li>Open sun</li><li>Conventional shade</li><li class="focal">ThermoShade</li></ol>
+    {diagram && <figure class="diagram"><img src={diagram} alt="Diagram comparing open sun, conventional shade, and ThermoShade" loading="lazy" /></figure>}
     <ul class="grid4">
       {evidence.map((e) => <li><span class="k">{e.k}</span><b>{e.q}</b></li>)}
     </ul>
   </section>
 
   <section class="sec">
-    <h2><span class="n">04</span>Comparative approach</h2>
-    <p class="body">Compare three conditions under comparable environmental conditions.</p>
-    <ol class="conds"><li>Open sun</li><li>Conventional shade</li><li class="focal">ThermoShade</li></ol>
-    {diagram && <figure class="diagram"><img src={diagram} alt="Diagram comparing open sun, conventional shade, and ThermoShade" loading="lazy" /></figure>}
-    <div class="sites">
-      <div><span class="k">Bus shelter</span><p>Where people choose to wait, and how comfortable they feel.</p></div>
-      <div><span class="k">Park</span><p>Where people gather, what they do, and how long they stay.</p></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2><span class="n">05</span>Research instruments I could prototype</h2>
-    <p class="body">Using LACI's Advanced Prototyping Center, I'd explore lightweight physical research instruments that complement existing panel instrumentation.</p>
+    <h2><span class="n">03</span>Instruments I could prototype</h2>
+    <p class="body">Using LACI's Advanced Prototyping Center, I'd build simple tools that add evidence of comfort and behavior to what the panels already measure.</p>
     <div class="tools">
       {instruments.map((t) => (
         <article>
@@ -84,26 +66,25 @@ const outcomes = [
         </article>
       ))}
     </div>
-    <p class="fine">Both are exploratory, and depend on available data, site requirements, and permissions.</p>
+    <p class="fine">Exploratory, and shaped by available data, site requirements, and permissions.</p>
   </section>
 
   <section class="sec">
-    <h2><span class="n">06</span>Questions for the team</h2>
-    <p class="body">A few things I'd want to settle together before starting:</p>
-    <ul class="ticks">
-      <li>What do the panels already measure, and could I work with that data?</li>
-      <li>Which sites and permissions are confirmed, and who are the contacts at each?</li>
-      <li>Given the January to April window, what would count as a strong result before summer?</li>
-      <li>Who will read the case studies, and what do they need to see to reorder?</li>
-    </ul>
-  </section>
-
-  <section class="sec">
-    <h2><span class="n">07</span>Intended outcomes</h2>
-    <p class="body">By the end of the initial pilot period:</p>
+    <h2><span class="n">04</span>What you'd get by April</h2>
     <ul class="ticks">{outcomes.map((o) => <li>{o}</li>)}</ul>
   </section>
 
+  <section class="sec">
+    <h2><span class="n">05</span>Questions to settle together</h2>
+    <ul class="ticks">
+      <li>What do the panels already measure, and could I work with that data?</li>
+      <li>Which sites and permissions are confirmed, and who are the contacts?</li>
+      <li>What would count as a strong result before summer?</li>
+      <li>Who will read the case studies, and what do they need to see?</li>
+    </ul>
+  </section>
+
+  <p class="open-end">Happy to adjust any of this. If the role calls for something different, I’d love to hear what would help most.</p>
   <p class="foot"><a href="/for/thermoshade/">← Back to overview</a><a href="mailto:waynekimdesigns@gmail.com">Talk it through →</a></p>
 </Base>
 
@@ -126,6 +107,7 @@ const outcomes = [
   .ticks { list-style: none; max-width: 36em; }
   .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 15.5px; }
   .ticks li::before { content: ''; position: absolute; left: 2px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
+  .conds + .grid4, .diagram + .grid4 { margin-top: 8px; }
   .grid4 { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .grid4 li { border-top: 1px solid var(--rule); padding-top: 12px; }
   .grid4 b { font: var(--label); display: block; line-height: 1.4; }
@@ -140,7 +122,8 @@ const outcomes = [
   .tools article { border-top: 1px solid var(--rule); padding-top: 12px; }
   .tools b { font: var(--label); display: block; margin-bottom: 6px; }
   .tool-art { width: 100%; max-width: 320px; display: block; margin-bottom: 12px; }
-  .fine { margin-top: 16px; }
+  .fine { margin-top: 16px; max-width: 40em; }
+  .open-end { max-width: 34em; margin: -24px 0 48px; color: var(--ink); }
   .foot { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
   @media (max-width: 720px) {
     .hero h1 { font-size: 32px; }
