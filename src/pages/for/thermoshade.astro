@@ -26,14 +26,14 @@ const anchors = {
   'toilet-paper-elevator': 'magnets-in-the-roll-count-every-square',
   'facilitation': 'ciid-x-bergamo',
 };
-// Labels lead with what each project shows for field pilots.
+// Labels name the part of the research and prototyping process each project shows.
 const labels = {
-  'raiseme-portal': 'Research and stakeholder alignment',
-  'glorify-groups': 'Field study and data collection',
-  'larvae-lagoon': 'On-site research, climate',
-  'turtle-buoy': 'CAD and outdoor hardware',
-  'toilet-paper-elevator': 'Sensors and data display',
-  'facilitation': 'Stakeholder workshops',
+  'glorify-groups': 'Real-world pilots and behavioral research',
+  'raiseme-portal': 'Research into a business case',
+  'larvae-lagoon': 'Environmental and on-site research',
+  'turtle-buoy': 'Outdoor hardware, CAD, and fabrication',
+  'toilet-paper-elevator': 'Physical interaction and sensing',
+  'facilitation': 'Stakeholder alignment and decisions',
 };
 const images = { 'turtle-buoy': '/work/turtle-buoy-assets/cutaway.webp' };
 
@@ -68,24 +68,26 @@ const years = [
 
   <section id="pilots" class="block">
     <h2 class="section-title">How I'd approach the LA pilots</h2>
-    <p class="sub">Sensor readings tell you it's cooler. People tell you it matters. A case study needs both.</p>
-    <ol class="plan">
-      <li><span class="n">01</span><b>Set the comparison</b><p>Align with customers on what success looks like. Compare open sun, ordinary shade, and ThermoShade across comparable conditions.</p></li>
-      <li><span class="n">02</span><b>Watch it in use</b><p>Pair environmental readings with observations, short surveys, and feedback from visitors and site staff.</p></li>
-      <li><span class="n">03</span><b>Make the case</b><p>Turn the evidence into credible case studies that support repeat orders and inform future product iterations.</p></li>
-    </ol>
+    <p class="lead-q">Does ThermoShade make a meaningful difference to people's experience of being outdoors, compared with conventional shade?</p>
+    <ul class="plan">
+      <li><span class="n">Environmental</span><b>Is it cooler?</b><p>Compare environmental readings across open sun, conventional shade, and ThermoShade under comparable conditions.</p></li>
+      <li><span class="n">Experiential</span><b>Are people more comfortable?</b><p>Capture people's thermal comfort through quick feedback, intercept interviews, and conversations with site staff.</p></li>
+      <li><span class="n">Behavioral</span><b>Does comfort change how people use the space?</b><p>Observe where people gather, which spaces they choose, and how long they stay.</p></li>
+    </ul>
+    <p class="sub after">Together, these three sources of evidence can help demonstrate value to customers, support repeat orders, and inform future product improvements.</p>
 
     <h3 class="build-title">Tools I could prototype at LACI</h3>
-    <p class="sub">Using LACI's Advanced Prototyping Center (APC), I'd explore lightweight tools that complement existing panel data with evidence of human comfort and behavior.</p>
+    <p class="sub">Using LACI's Advanced Prototyping Center (APC), I'd explore simple physical prototypes that complement existing panel instrumentation with evidence of human comfort and behavior.</p>
     <ul class="plan builds">
-      <li><b>Interactive comfort station</b><p>A physical feedback device that captures how comfortable people feel through a quick, timestamped interaction.</p></li>
-      <li><b>Shade-use sensor</b><p>Camera-free sensing to understand where people gather and how long they stay.</p></li>
+      <li><b>Interactive comfort station</b><p>A portable, mountable device that captures anonymous, timestamped feedback about thermal comfort through a single button press. Responses could be paired with environmental readings across different shade conditions.</p></li>
+      <li><b>Shade-use sensor</b><p>A camera-free sensing prototype to explore occupancy, where people gather, and how long they stay.</p></li>
     </ul>
+    <p class="note-small">Both are exploratory concepts, to be shaped around the pilots' needs, existing sensing, and site permissions.</p>
   </section>
 
   <section id="work" class="block">
     <h2 class="section-title">Selected projects</h2>
-    <p class="sub">Each one opens at the part most relevant to your pilots. Scroll up for a 30-second summary.</p>
+    <p class="sub">Together, they cover the process from study design to build to decision. Each opens at the part most relevant to your pilots.</p>
     <Cards items={work} lines={lines} labels={labels} images={images} anchors={anchors} />
     <p class="more"><a href="/for/thermoshade/archive/">See the archive →</a></p>
   </section>
@@ -281,6 +283,10 @@ const years = [
   .plan .n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
   .plan b { font: var(--label); display: block; margin-bottom: 6px; }
   .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .lead-q { font-size: 20px; line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); max-width: 30em; margin-bottom: 28px; text-wrap: balance; }
+  .sub.after { margin: 24px 0 0; }
+  .note-small { font: var(--small); color: var(--gray); margin-top: 16px; max-width: 40em; }
+  .plan li { display: flex; flex-direction: column; }
   .build-title { font: var(--label); font-size: 17px; margin: 56px 0 8px; }
   .plan.builds { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
   .plan.builds li { border-top-color: var(--rule); }
