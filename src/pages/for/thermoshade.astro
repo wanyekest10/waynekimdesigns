@@ -62,18 +62,25 @@ const years = [
 <Base title="Wayne Kim, Field research and prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#pilots', label: 'Pilots' }, { href: '/for/thermoshade/#work', label: 'Work' }, { href: '/for/thermoshade/archive/', label: 'Archive' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Selected projects' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/work/raiseme-portal/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/facilitation/'] }} noindex>
   <header class="intro">
     <h1 class="brush" aria-label="Field research and prototyping">Field research and prototyping</h1>
-    <p class="method">I go where people use things, watch what they actually do,<br class="wide-br"> and turn it into decisions and the evidence to back them.</p>
+    <p class="method">I design the study, fabricate the tools, test them in the field, and turn the resulting evidence into product decisions.</p>
     <p class="status"><span class="dot" aria-hidden="true"></span><span>Open to ThermoShade's pilot data and research fellowship</span></p>
   </header>
 
   <section id="pilots" class="block">
-    <h2 class="section-title">How I'd run the LA pilots</h2>
-    <p class="sub">For the bus shelter and the Oasis units at the park: sensor readings tell you it's cooler, people tell you it matters. A case study needs both.</p>
+    <h2 class="section-title">How I'd approach the LA pilots</h2>
+    <p class="sub">Sensor readings tell you it's cooler. People tell you it matters. A case study needs both.</p>
     <ol class="plan">
-      <li><span class="n">01</span><b>Before install</b><p>Agree with the customer on what success looks like. Set up a baseline: a shaded spot and an unshaded one, same hours, same days.</p></li>
-      <li><span class="n">02</span><b>On site</b><p>Pair the panel readings with short intercept surveys and observation: where people stand, how long they stay, and what they say about the heat.</p></li>
-      <li><span class="n">03</span><b>After</b><p>Turn readings and quotes into a case study a buyer can trust, plus a list of what to fix in the next panel and Oasis.</p></li>
+      <li><span class="n">01</span><b>Set the comparison</b><p>Align with customers on what success looks like. Compare open sun, ordinary shade, and ThermoShade across comparable conditions.</p></li>
+      <li><span class="n">02</span><b>Watch it in use</b><p>Pair environmental readings with observations, short surveys, and feedback from visitors and site staff.</p></li>
+      <li><span class="n">03</span><b>Make the case</b><p>Turn the evidence into credible case studies that support repeat orders and inform future product iterations.</p></li>
     </ol>
+
+    <h3 class="build-title">Tools I could prototype at LACI</h3>
+    <p class="sub">Using LACI's Advanced Prototyping Center (APC), I'd explore lightweight tools that complement existing panel data with evidence of human comfort and behavior.</p>
+    <ul class="plan builds">
+      <li><b>Interactive comfort station</b><p>A physical feedback device that captures how comfortable people feel through a quick, timestamped interaction.</p></li>
+      <li><b>Shade-use sensor</b><p>Camera-free sensing to understand where people gather and how long they stay.</p></li>
+    </ul>
   </section>
 
   <section id="work" class="block">
@@ -87,9 +94,10 @@ const years = [
   <section id="about" class="block">
     <h2 class="section-title">About</h2>
     <div class="about">
-      <p>I'm Wayne, an interaction designer in LA.</p>
-      <p>For about seven years I did field research for tech companies, at <a class="peek" href="https://www.designit.com/">Designit<span class="peek-pics" aria-hidden="true"><img src="/about/designit-drivers-map.webp" alt="" loading="lazy" /></span></a> and at startups backed by a16z, YC, and SoftBank. That meant interviews, site visits, and watching how people actually use things, then turning what I saw into product decisions that leadership, sales, and engineering could get behind.</p>
-      <p>Then I did a master's at <a class="peek" href="https://ciid.dk/">CIID<span class="peek-pics" aria-hidden="true"><img src="/about/ciid-studio-night.webp" alt="" loading="lazy" /></span></a> to learn to build with electronics and code. Most recently, I completed the Product Design and Development Fellowship at <a href="https://laci.org/">LACI</a>, where I modeled <a href="/work/turtle-buoy/">Turtle Buoy</a>, a sealed sensor buoy for the LA River, in SolidWorks.</p>
+      <p>I'm Wayne, an interaction designer in LA. I work across the whole loop: designing the study, building the tools, and turning what we learn into evidence a team can act on.</p>
+      <p>For seven years I did field research for tech companies, at <a class="peek" href="https://www.designit.com/">Designit<span class="peek-pics" aria-hidden="true"><img src="/about/designit-drivers-map.webp" alt="" loading="lazy" /></span></a> and at startups backed by a16z, YC, and SoftBank. Interviews, site visits, and watching how people actually use things taught me how to design a study, and how to turn findings into decisions that leadership, sales, and engineering could get behind.</p>
+      <p>At <a class="peek" href="https://ciid.dk/">CIID<span class="peek-pics" aria-hidden="true"><img src="/about/ciid-studio-night.webp" alt="" loading="lazy" /></span></a>, I trained in interaction design and learned to build what I used to only study, with electronics, code, and fabrication, then test it with people.</p>
+      <p>At <a href="https://laci.org/">LACI</a>'s Product Design and Development Fellowship, I added CAD and hands-on prototyping, modeling <a href="/work/turtle-buoy/">Turtle Buoy</a>, a sealed sensor buoy for the LA River, in SolidWorks.</p>
       <p>I'd love to help turn ThermoShade's LA pilots into proof.</p>
       <p>Outside of work, I <span class="peek" tabindex="0">surf<span class="peek-pics" aria-hidden="true"><img src="/about/surf-turn.webp" alt="" loading="lazy" /><img src="/about/surf-paddle.webp" alt="" loading="lazy" /></span></span> and go to museums.</p>
     </div>
@@ -273,7 +281,10 @@ const years = [
   .plan .n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
   .plan b { font: var(--label); display: block; margin-bottom: 6px; }
   .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
-  @media (max-width: 720px) { .plan { grid-template-columns: 1fr; gap: 20px; } }
+  .build-title { font: var(--label); font-size: 17px; margin: 56px 0 8px; }
+  .plan.builds { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
+  .plan.builds li { border-top-color: var(--rule); }
+  @media (max-width: 720px) { .plan, .plan.builds { grid-template-columns: 1fr; gap: 20px; } }
   .block { margin-bottom: 120px; scroll-margin-top: 24px; }
   #about.block { margin-bottom: 0; }
   .years { list-style: none; max-width: 760px; }
