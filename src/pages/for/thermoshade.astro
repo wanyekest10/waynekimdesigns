@@ -1,97 +1,99 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getCollection } from 'astro:content';
-import Cards from '../../components/Cards.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
-// Unlisted homepage for ThermoShade's pilot data and research fellowship (Dec 2026). Not in search, not linked from the site.
-const pick = ['glorify-groups', 'raiseme-portal', 'larvae-lagoon', 'turtle-buoy', 'toilet-paper-elevator', 'facilitation'];
-const all = await getCollection('work');
-const work = pick.map((id) => all.find((w) => w.id === id)!);
-// Card one-liners say what each thing is or what changed, in plain words.
-// Each line says why the project matters for ThermoShade's pilots.
-const lines = {
-  'glorify-groups': 'Like your pilots: real users, a real setting, two weeks, then a decision.',
-  'raiseme-portal': 'Turned customer data into a case that won a CEO commitment.',
-  'larvae-lagoon': 'Site visits and expert interviews, designing for drought and floods.',
-  'turtle-buoy': 'Sealed sensors built to last outdoors, modeled in SolidWorks.',
-  'toilet-paper-elevator': 'Sensor data shown so people get it at a glance.',
-  'facilitation': 'Getting different stakeholders to agree, from CEOs to landlords.',
-};
-// Each card opens at the section most relevant to the pilots.
-const anchors = {
-  'glorify-groups': 'watching-what-people-actually-did',
-  'raiseme-portal': 'survey-and-contract-data-showed-revenue-at-risk',
-  'larvae-lagoon': 'research-and-insights',
-  'turtle-buoy': 'staying-dry',
-  'toilet-paper-elevator': 'magnets-in-the-roll-count-every-square',
-  'facilitation': 'ciid-x-bergamo',
-};
-// Labels name the part of the research and prototyping process each project shows.
-const labels = {
-  'glorify-groups': 'Real-world pilots and behavioral research',
-  'raiseme-portal': 'Research into a business case',
-  'larvae-lagoon': 'Environmental and on-site research',
-  'turtle-buoy': 'Outdoor hardware, CAD, and fabrication',
-  'toilet-paper-elevator': 'Physical interaction and sensing',
-  'facilitation': 'Stakeholder alignment and decisions',
-};
-const images = { 'turtle-buoy': '/work/turtle-buoy-assets/cutaway.webp' };
+import fs from 'node:fs';
+// Unlisted overview for ThermoShade (Dec 2026): past work grouped by capability, then a preview of the LA pilot proposal.
+// Not in search, not linked from the site. The proposal lives at /for/thermoshade/la-pilots/.
 
-const travel = [
-  { src: '/about/travel-camino-perdon.webp', alt: 'Five hikers in front of rusted metal pilgrim silhouettes on a hilltop', caption: 'Alto del Perdón' },
-  { src: '/about/travel-sunset.webp', alt: 'A pink and violet sunset in Bordeaux, people silhouetted walking across shallow water', caption: 'Bordeaux, France' },
-  { src: '/about/travel-chefchaouen.webp', alt: 'Wayne and his best friend above a hillside city of blue and white houses', caption: 'Chefchaouen, Morocco' },
+// Three capabilities, each with a few images from the case studies and deep links into them.
+const capabilities = [
+  {
+    id: 'research', title: 'Designing and running studies',
+    text: 'At Glorify, I ran a two-week prototype study with <b>82 people</b> in their real small groups. Leadership launched the feature, now used by <b>1.8M+</b> people. At CIID, I did field research and led expert interviews in a valley that swings between drought and floods.',
+    links: [{ href: '/work/glorify-groups/', label: 'Glorify Groups', jump: { href: '/work/glorify-groups/#watching-what-people-actually-did', label: 'Skip to the field study' } }, { href: '/play/larvae-lagoon/', label: 'Larvae Lagoon', jump: { href: '/play/larvae-lagoon/#research-and-insights', label: 'Skip to the research' } }],
+    images: [
+      { src: '/work/larvae-assets/experts.webp', alt: 'Wayne holding an umbrella over a local ecological expert during a conversation in the botanical garden', caption: 'Larvae Lagoon: talking with a local expert on site' },
+      { src: '/work/glorify-assets/testflight-share.webp', alt: 'Group chat and shared scripture in the Glorify prototype', fit: 'contain', caption: 'Glorify: the prototype 82 people used for two weeks' },
+      { src: '/work/glorify-assets/offsite.webp', alt: 'Presenting findings to the product, design, and engineering team around a conference table', caption: 'Glorify: presenting findings to the team' },
+      { src: '/work/larvae-assets/site-map.webp', alt: 'Black and white aerial map of the valley with survey sites marked', fit: 'contain', caption: 'Larvae Lagoon: mapping survey sites' },
+    ],
+  },
+  {
+    id: 'prototyping', title: 'Building research tools',
+    text: 'I model, wire, and print my own prototypes. Toilet Paper Elevator counts every turn of the roll with magnets and a Hall sensor, with no camera, and shows it on e-ink. Turtle Buoy is a sealed sensor buoy I modeled in SolidWorks at LACI.',
+    links: [{ href: '/work/toilet-paper-elevator/', label: 'Toilet Paper Elevator', jump: { href: '/work/toilet-paper-elevator/#magnets-in-the-roll-count-every-square', label: 'Skip to the sensing' } }, { href: '/work/turtle-buoy/', label: 'Turtle Buoy', jump: { href: '/work/turtle-buoy/#staying-dry', label: 'Skip to the sealing' } }],
+    images: [
+      { src: '/work/tpe-assets/installed.webp', alt: 'Toilet Paper Elevator installed on the wall above the roll', fit: 'contain', caption: 'Toilet Paper Elevator: installed and running' },
+      { src: '/work/turtle-buoy-assets/cutaway.webp', alt: 'A cutaway render of Turtle Buoy showing the sealed electronics tray inside the shell', caption: 'Turtle Buoy: sealed electronics, cutaway' },
+      { src: '/work/turtle-buoy-assets/process.webp', alt: 'Four SolidWorks modeling steps in a grid', fit: 'contain', caption: 'Turtle Buoy: modeling steps in SolidWorks' },
+      { src: '/work/tpe-assets/exploded-b.webp', alt: 'The printed parts laid out beside the electronics: shell, magnet sleeve, e-paper screen, and wiring', caption: 'Toilet Paper Elevator: printed parts and electronics' },
+    ],
+  },
+  {
+    id: 'decisions', title: 'Turning evidence into decisions',
+    text: 'At RaiseMe, I tied what college partners said about our data portal to what each one paid, and took the case to the CEO. The rebuild helped keep <b>90%+</b> of projected revenue through COVID. I also run workshops that get leaders and stakeholders aligned.',
+    links: [{ href: '/work/raiseme-portal/', label: 'RaiseMe Portal', jump: { href: '/work/raiseme-portal/#survey-and-contract-data-showed-revenue-at-risk', label: 'Skip to the revenue case' } }, { href: '/work/facilitation/', label: 'Facilitation', jump: { href: '/work/facilitation/#ciid-x-bergamo', label: 'Skip to Bergamo' } }],
+    images: [
+      { src: '/work/facilitation-assets/busan-wall.webp', alt: 'Wayne talking participants through a wall of sticky notes', caption: 'Facilitation: synthesis with Busan Design Council' },
+      { src: '/work/raiseme-assets/hero-before-after.webp', alt: 'Before: the old portal with an error banner. After: automated weekly downloads', fit: 'contain', caption: 'RaiseMe: the portal, before and after' },
+      { src: '/work/raiseme-assets/journey-map.webp', alt: 'A partner journey map for college data operators', fit: 'contain', caption: 'RaiseMe: journey map of college data teams' },
+      { src: '/work/facilitation-assets/board.webp', alt: 'A workshop board with a column of sticky notes for each prompt', fit: 'contain', caption: 'Facilitation: Glorify C-suite workshop board' },
+    ],
+  },
 ];
 
-const years = [
-  { when: "'25–now", what: 'Interaction designer, independent', note: 'Building calm tech for the home, like <a href="/work/room-tone/">room_tone</a> and <a href="/work/toilet-paper-elevator/">Toilet Paper Elevator</a>.<br>Completed the Product Design and Development Fellowship at <a href="https://laci.org/">LACI</a>, designing in SolidWorks.' },
-  { when: "'24–'25", what: 'M.S. Interaction Design, CIID', film: [
-    { src: '/about/ciid-studio-night.webp', alt: 'Classmates around a long studio table covered in laptops, breadboards and wood prototypes', caption: 'Studio nights' },
-    { src: '/about/ciid-linee-show.webp', alt: 'Wayne laughing and reaching up to Linee on the wall, with two teammates beside him', caption: 'Linee, final show' },
-    { src: '/about/ciid-graduation.webp', alt: 'The class in flower crowns, holding up their certificates', caption: 'Graduation day' },
-  ], note: 'A year building with code, electronics, and fabrication: <a href="/work/linee/">Linee</a>, <a href="/work/living-fm/">Living.fm</a>, and <a href="/work/lume/">Lume</a>.' },
-  { when: "'23–'24", what: 'Senior Design Researcher, Glorify', note: 'Watched 82 people use a prototype in their real small groups for two weeks. It became <a href="/work/glorify-groups/">Glorify Groups</a> (1.8M+ users). Built the research practice and led 3 researchers.' },
-  { when: "'21–'23", what: 'Design Researcher, Designit', note: 'Led field research for Fortune 500 clients and ran hands-on workshops, including a 3-day session for 60 people.' },
-  { when: "'20–'21", what: 'Independent designer and researcher', note: 'Projects for Y Combinator companies like Govly, Rally.Video, and Measured.' },
-  { when: "'17–'20", what: 'UX Strategist, RaiseMe', note: 'Watched how college partners used our data portal, which led to <a href="/work/raiseme-portal/">rebuilding it</a>.' },
-  { when: "'15–'17", what: 'Assistant Dean, Reed College', note: 'Designed the <a href="https://www.reed.edu/admission-aid/visit/multicultural-programs/junior-scholars.html">Junior Scholars program</a> from 0 to 1, then grew applicants 8x.' },
-  { egg: true },
-  { when: "'10–'14", what: 'B.A. Sociology, Colby College', note: 'Coursework in Philosophy and STS (Science, Technology, and Society).' },
-];
+// Pilot preview photos. Drop files at these paths and they show up; until then the preview is text only.
+const pilotPhotos = [
+  { src: '/work/thermoshade-assets/bus-shelter.webp', alt: 'A bus shelter in Los Angeles', caption: 'Bus shelter' },
+  { src: '/work/thermoshade-assets/park.webp', alt: 'A park in Los Angeles', caption: 'Park' },
+].filter((p) => fs.existsSync(`public${p.src}`));
 ---
-<Base title="Wayne Kim, Field research and prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#pilots', label: 'Pilots' }, { href: '/for/thermoshade/#work', label: 'Work' }, { href: '/for/thermoshade/archive/', label: 'Archive' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Selected projects' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/work/raiseme-portal/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/facilitation/'] }} noindex>
+<Base title="Wayne Kim, Field research meets physical prototyping" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <header class="intro">
-    <h1 class="brush" aria-label="Field research and prototyping">Field research and prototyping</h1>
+    <p class="hello">Emily, following our call, here’s the work most relevant to ThermoShade, plus some early thinking on the LA pilots.</p>
+    <h1 class="brush" aria-label="Field research meets physical prototyping">Field research meets physical prototyping</h1>
     <p class="method">I design the study, fabricate the tools, test them in the field, and turn the resulting evidence into product decisions.</p>
-    <p class="status"><span class="dot" aria-hidden="true"></span><span>Open to ThermoShade's pilot data and research fellowship</span></p>
+    <p class="status"><span class="dot" aria-hidden="true"></span><span>Exploring a pilot research fellowship with ThermoShade</span></p>
+    <p class="jump-top"><a href="/for/thermoshade/la-pilots/">Or jump to my LA pilot proposal →</a></p>
   </header>
 
-  <section id="pilots" class="block">
-    <h2 class="section-title">How I'd approach the LA pilots</h2>
-    <p class="lead-q">Does ThermoShade make a meaningful difference to people's experience of being outdoors, compared with conventional shade?</p>
-    <ul class="plan">
-      <li><span class="n">Environmental</span><b>Is it cooler?</b><p>Compare environmental readings across open sun, conventional shade, and ThermoShade under comparable conditions.</p></li>
-      <li><span class="n">Experiential</span><b>Are people more comfortable?</b><p>Capture people's thermal comfort through quick feedback, intercept interviews, and conversations with site staff.</p></li>
-      <li><span class="n">Behavioral</span><b>Does comfort change how people use the space?</b><p>Observe where people gather, which spaces they choose, and how long they stay.</p></li>
-    </ul>
-    <p class="sub after">Together, these three sources of evidence can help demonstrate value to customers, support repeat orders, and inform future product improvements.</p>
-
-    <h3 class="build-title">Tools I could prototype at LACI</h3>
-    <p class="sub">Using LACI's Advanced Prototyping Center (APC), I'd explore simple physical prototypes that complement existing panel instrumentation with evidence of human comfort and behavior.</p>
-    <ul class="plan builds">
-      <li><b>Interactive comfort station</b><p>A portable, mountable device that captures anonymous, timestamped feedback about thermal comfort through a single button press. Responses could be paired with environmental readings across different shade conditions.</p></li>
-      <li><b>Shade-use sensor</b><p>A camera-free sensing prototype to explore occupancy, where people gather, and how long they stay.</p></li>
-    </ul>
-    <p class="note-small">Both are exploratory concepts, to be shaped around the pilots' needs, existing sensing, and site permissions.</p>
-  </section>
-
-  <section id="work" class="block">
-    <h2 class="section-title">Selected projects</h2>
-    <p class="sub">Together, they cover the process from study design to build to decision. Each opens at the part most relevant to your pilots.</p>
-    <Cards items={work} lines={lines} labels={labels} images={images} anchors={anchors} />
+  <section id="experience" class="block">
+    <h2 class="section-title">Relevant experience</h2>
+    {capabilities.map((c, i) => (
+      <article class="cap">
+        <div class="cap-text">
+          <span class="cap-n">0{i + 1}</span>
+          <h3>{c.title}</h3>
+          <p set:html={c.text} />
+          <ul class="cap-links">{c.links.map((l: any) => <li><a href={l.href}>Read the {l.label} case study →</a>{l.jump && <a class="jump" href={l.jump.href}>{l.jump.label}</a>}</li>)}</ul>
+        </div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0" aria-label={`${c.title}, images`}>
+            {c.images.map((im) => (
+              <figure><img class:list={["photo", { contain: (im as any).fit === 'contain' }]} src={im.src} alt={im.alt} loading="lazy" /><figcaption>{im.caption}</figcaption></figure>
+            ))}
+          </div>
+          <div class="ctrl">
+            <button type="button" class="prev" aria-label="Previous image">←</button>
+            <span class="count" aria-live="polite">1 / {c.images.length}</span>
+            <button type="button" class="next" aria-label="Next image">→</button>
+          </div>
+        </div>
+      </article>
+    ))}
     <p class="more"><a href="/for/thermoshade/archive/">See the archive →</a></p>
   </section>
 
+  <section id="pilots" class="block">
+    <h2 class="section-title">Applying this to ThermoShade</h2>
+    {pilotPhotos.length > 0 && (
+      <div class="pilot-photos">
+        {pilotPhotos.map((p) => <figure><img class="photo" src={p.src} alt={p.alt} loading="lazy" /><figcaption>{p.caption}</figcaption></figure>)}
+      </div>
+    )}
+    <p class="pilot-line">An exploratory approach to understanding how ThermoShade's cooling technology influences human comfort and the way people use public spaces.</p>
+    <p class="pilot-cta"><a href="/for/thermoshade/la-pilots/">Explore my LA pilot proposal →</a></p>
+  </section>
 
   <section id="about" class="block">
     <h2 class="section-title">About</h2>
@@ -104,26 +106,8 @@ const years = [
       <p>Outside of work, I <span class="peek" tabindex="0">surf<span class="peek-pics" aria-hidden="true"><img src="/about/surf-turn.webp" alt="" loading="lazy" /><img src="/about/surf-paddle.webp" alt="" loading="lazy" /></span></span> and go to museums.</p>
     </div>
     <p class="about-links"><CopyEmail label="Email" /><a href="/resume.pdf">Resume</a><a href="https://www.linkedin.com/in/waynewkim/">LinkedIn</a></p>
-    <ul class="years">
-      {years.map((y: any) => y.egg ? (
-        <li class="egg">
-          <button class="egg-line" type="button" aria-expanded="false" aria-label="Something between Colby and Reed"></button>
-          <div class="egg-body"><div class="egg-in">
-            <span class="when">'14<span class="egg-yay">Congrats, you found an Easter egg :)</span></span>
-            <span><strong>Three months on the road</strong><span class="note">Walked the Camino de Santiago with my best friend, spent time in Portugal and France, then Essaouira to Chefchaouen in Morocco. Met people from all walks of life along the way.</span>
-              <span class="film">{travel.map((t) => <figure><img class="zoom photo" src={t.src} alt={t.alt} loading="lazy" /><figcaption>{t.caption}</figcaption></figure>)}</span>
-            </span>
-          </div></div>
-        </li>
-      ) : (
-        <li class:list={{ reveal: y.film }}><span class="when">{y.when}</span><span>{y.film ? (
-          <button class="reveal-title" type="button" aria-expanded="false"><strong>{y.what}</strong></button>
-        ) : <strong>{y.what}</strong>}{y.note && <span class="note" set:html={y.note} />}{y.film && (
-          <span class="reveal-body"><span class="reveal-in"><span class="film">{y.film.map((t: any) => <figure><img class="zoom photo" src={t.src} alt={t.alt} loading="lazy" /><figcaption>{t.caption}</figcaption></figure>)}</span></span></span>
-        )}</span></li>
-      ))}
-    </ul>
   </section>
+
   <script>
     // Brush and settle: letters you brush past tip and slide a little, then spring back.
     (() => {
@@ -196,139 +180,87 @@ const years = [
         step();
       }, 500);
     })();
-
-    document.querySelectorAll('.egg').forEach((egg) => {
-      const btn = egg.querySelector('.egg-line') as HTMLButtonElement;
-      const yay = egg.querySelector<HTMLElement>('.egg-yay');
-      let letters: HTMLElement[] = [];
-      // Split the note into letters so it can spin when the egg opens.
-      const render = (t: string) => {
-        if (!yay) return;
-        yay.setAttribute('aria-label', t); yay.textContent = ''; letters = [];
-        t.split(' ').forEach((w, i, arr) => {
-          const word = document.createElement('span'); word.style.whiteSpace = 'nowrap'; word.setAttribute('aria-hidden', 'true');
-          for (const c of w) { const l = document.createElement('span'); l.className = 'ey'; l.textContent = c; word.appendChild(l); letters.push(l); }
-          yay.appendChild(word); if (i < arr.length - 1) yay.appendChild(document.createTextNode(' '));
-        });
+    // Manual carousels: arrows step one image at a time; swipe or scroll also works. No autoplay.
+    document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((c) => {
+      const track = c.querySelector<HTMLElement>('.track')!;
+      const items = [...track.children] as HTMLElement[];
+      const count = c.querySelector<HTMLElement>('.count')!;
+      const prev = c.querySelector<HTMLButtonElement>('.prev')!, next = c.querySelector<HTMLButtonElement>('.next')!;
+      const index = () => Math.round(track.scrollLeft / (items[0].offsetWidth + 12));
+      const update = () => {
+        const i = Math.min(index(), items.length - 1);
+        count.textContent = `${i + 1} / ${items.length}`;
+        prev.disabled = track.scrollLeft < 4;
+        next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
       };
-      // Finder count: one shared number on the server, and a flag in this browser so it only counts once.
-      // Show the running total: "You and N others found this Easter egg :)"
-      const finderText = (total: number) => {
-        const others = total - 1;
-        if (others <= 0) return "You're the first to find this Easter egg :)";
-        return `You and ${others.toLocaleString()} ${others === 1 ? 'other person' : 'others'} found this Easter egg :)`;
+      const go = (d: number) => {
+        const i = Math.max(0, Math.min(items.length - 1, index() + d));
+        track.scrollTo({ left: items[i].offsetLeft - track.offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       };
-      const KEY = 'egg-finder';
-      let mine = 0;
-      try { mine = parseInt(localStorage.getItem(KEY) || '0', 10) || 0; } catch (e) {}
-      let shown = '';
-      const show = (total: number) => { const t = finderText(total); if (t !== shown) { shown = t; render(t); } };
-      if (mine) show(mine); else render(yay?.textContent || '');
-      let counting = false;
-      const count = async () => {
-        if (counting) return;
-        counting = true;
-        try {
-          // First find adds one to the total; after that, just read the latest total.
-          const r = await fetch('/api/egg', { method: mine ? 'GET' : 'POST' });
-          if (!r.ok) return;
-          const { count: n } = await r.json();
-          if (!n) return;
-          const first = !mine;
-          if (first) { mine = n; try { localStorage.setItem(KEY, String(n)); } catch (e) {} }
-          show(Math.max(n, mine)); if (first) cheer();
-        } catch (e) { /* offline or local preview: keep the plain note */ }
-        finally { counting = false; }
-      };
-      const cheer = () => {
-        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        letters.forEach((l, i) => l.animate([{ transform: 'rotate(0deg) translateY(0)' }, { transform: 'rotate(180deg) translateY(-3px)' }, { transform: 'rotate(360deg) translateY(0)' }], { duration: 650, delay: 250 + i * 28, easing: 'cubic-bezier(.2,.75,.25,1.05)' }));
-      };
-      const set = (on: boolean) => { const was = egg.classList.contains('open'); egg.classList.toggle('open', on); btn.setAttribute('aria-expanded', String(on)); if (on && !was) { cheer(); count(); } };
-      btn.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') set(true); });
-      egg.addEventListener('pointerleave', (e) => { if ((e as PointerEvent).pointerType === 'mouse') set(false); });
-      btn.addEventListener('click', (e) => { if ((e as PointerEvent).pointerType === 'mouse') return set(true); set(!egg.classList.contains('open')); });
-    });
-    document.querySelectorAll('.reveal').forEach((row) => {
-      const btn = row.querySelector('.reveal-title') as HTMLButtonElement;
-      const set = (on: boolean) => { row.classList.toggle('open', on); btn.setAttribute('aria-expanded', String(on)); };
-      row.addEventListener('pointerenter', (e) => { if ((e as PointerEvent).pointerType === 'mouse') set(true); });
-      row.addEventListener('pointerleave', (e) => { if ((e as PointerEvent).pointerType === 'mouse') set(false); });
-      btn.addEventListener('click', (e) => { if ((e as PointerEvent).pointerType === 'mouse') return set(true); set(!row.classList.contains('open')); });
+      prev.addEventListener('click', () => go(-1));
+      next.addEventListener('click', () => go(1));
+      track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+      track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+      update();
     });
   </script>
 </Base>
 
 <style>
   .intro { margin-bottom: 120px; }
-  /* The letter spans are made by script, so they need global rules. */
   :global(h1.brush .bw) { display: inline-block; white-space: nowrap; }
   :global(h1.brush .bc) { display: inline-block; will-change: transform; }
   h1.brush { cursor: default; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
   .intro h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 16px; text-wrap: balance; }
   .method { color: var(--ink); max-width: 30em; }
-  @media (max-width: 720px) { .intro h1 { font-size: 34px; } }
-  .status { display: flex; align-items: flex-start; gap: 8px; font: var(--meta); letter-spacing: -0.02em; color: var(--gray); margin-top: 12px; }
-  .nowbefore { margin: 24px 0 0; display: grid; grid-template-columns: 64px 1fr; gap: 4px 12px; max-width: 34em; }
-  .nowbefore dt { font: 400 11px/1.95 var(--mono); letter-spacing: 0.06em; color: var(--gray); }
-  .nowbefore dd { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--gray); }
-  .method + .status { margin-top: 24px; }
-  @media (max-width: 720px) { .nowbefore { grid-template-columns: 52px 1fr; gap: 4px 10px; } .nowbefore dd { font-size: 14px; } }
+  .status { display: flex; align-items: flex-start; gap: 8px; font: var(--meta); letter-spacing: -0.02em; color: var(--gray); margin-top: 24px; }
+  .hello { font-size: 15px; color: var(--gray); max-width: 34em; margin-bottom: 28px; padding-left: 12px; border-left: 2px solid #E07B39; }
+  .jump-top { margin-top: 16px; font-size: 15px; }
   .dot { flex: none; margin: calc(0.8em - 3.5px) 0 0 3px; width: 7px; height: 7px; border-radius: 50%; background: #1E9E5A; box-shadow: 0 0 0 3px rgba(30,158,90,.15); }
-  .sub { color: var(--gray); max-width: 36em; margin-bottom: 28px; }
-  /* Pilot lines run long, so let them wrap on this page. */
-  #work :global(.card-line) { white-space: normal; overflow: visible; text-overflow: clip; display: block; -webkit-line-clamp: unset; }
-  .plan { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
-  .plan li { border-top: 1px solid var(--ink); padding-top: 12px; }
-  .plan .n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
-  .plan b { font: var(--label); display: block; margin-bottom: 6px; }
-  .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
-  .lead-q { font-size: 20px; line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); max-width: 30em; margin-bottom: 28px; text-wrap: balance; }
-  .sub.after { margin: 24px 0 0; }
-  .note-small { font: var(--small); color: var(--gray); margin-top: 16px; max-width: 40em; }
-  .plan li { display: flex; flex-direction: column; }
-  .build-title { font: var(--label); font-size: 17px; margin: 56px 0 8px; }
-  .plan.builds { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
-  .plan.builds li { border-top-color: var(--rule); }
-  @media (max-width: 720px) { .plan, .plan.builds { grid-template-columns: 1fr; gap: 20px; } }
   .block { margin-bottom: 120px; scroll-margin-top: 24px; }
   #about.block { margin-bottom: 0; }
-  .years { list-style: none; max-width: 760px; }
-  .more { margin-top: 24px; text-align: right; font-size: 15px; }
-  .block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: 20px; }
-  .block-head .section-title { margin-bottom: 0; }
-  .block-sub { color: var(--gray); font-size: 15px; }
+  .more { margin-top: 8px; text-align: right; font-size: 15px; }
+
+  .cap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; padding: 32px 0; border-top: 1px solid var(--rule); }
+  .cap:first-of-type { border-top: 1px solid var(--ink); }
+  .cap-n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 8px; }
+  .cap h3 { font: var(--label); font-size: 20px; letter-spacing: -0.01em; margin-bottom: 12px; }
+  .cap-text :global(b) { color: var(--ink); font-weight: 500; }
+  .cap-text p { color: var(--gray); font-size: 15.5px; line-height: 1.6; }
+  .cap-links { list-style: none; padding: 0; margin-top: 16px; font-size: 15px; }
+  .cap-links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 4px 0; }
+  .cap-links .jump { font-size: 13.5px; color: var(--gray); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .cap-links .jump:hover { color: var(--ink); }
+
+  .carousel { min-width: 0; }
+  .track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .track::-webkit-scrollbar { display: none; }
+  .track:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+  .track figure { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+  .track img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; background: #f1f0ee; }
+  .track img.contain { object-fit: contain; padding: 12px; box-sizing: border-box; }
+  .track figcaption { font: var(--small); color: var(--gray); margin-top: 8px; }
+  .ctrl { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+  .ctrl button { all: unset; cursor: pointer; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--rule); border-radius: 50%; font-size: 14px; color: var(--ink); }
+  .ctrl button:hover:not(:disabled) { border-color: var(--ink); }
+  .ctrl button:disabled { opacity: 0.3; cursor: default; }
+  .ctrl button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .count { font: var(--meta); color: var(--gray); min-width: 3.5em; text-align: center; }
+
+  .pilot-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+  .pilot-photos figure { margin: 0; }
+  .pilot-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+  .pilot-photos figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
+  .pilot-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
+  .pilot-cta { margin-top: 16px; font-size: 16px; }
+
   .about { max-width: var(--measure); margin-bottom: 20px; }
-  .about-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; font-size: 15px; margin-bottom: 40px; }
   .about p { color: var(--gray); margin-bottom: 16px; }
-  .years li { display: grid; grid-template-columns: 80px 1fr; gap: 24px; padding: 12px 0; border-top: 1px solid var(--rule); }
-  .when { font: var(--meta); color: var(--gray); padding-top: 3px; }
-  .years li.egg { display: block; padding: 0; border-top: 0; position: relative; }
-  .egg-line { position: absolute; left: 0; right: 0; top: -8px; height: 17px; z-index: 1; border: 0; padding: 0; background: none; cursor: pointer; }
-  .egg-line:focus-visible { outline: 2px solid var(--ink); outline-offset: -6px; }
-  .egg-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s ease; }
-  .egg.open .egg-body { grid-template-rows: 1fr; }
-  .egg-in { overflow: hidden; display: grid; grid-template-columns: 80px 1fr; gap: 24px; min-height: 0; }
-  .egg-in > * { padding: 0; }
-  .egg.open .egg-in { border-top: 1px solid var(--rule); padding: 12px 0 16px; }
-  .egg.open .egg-line { top: 0; height: 12px; }
-  .egg-yay { display: block; margin-top: 10px; font: var(--meta); font-size: 12px; line-height: 1.5; color: var(--accent); }
-  :global(.egg-yay .ey) { display: inline-block; }
-  .film { display: flex; gap: 8px; margin-top: 12px; overflow-x: auto; scrollbar-width: none; }
-  .film::-webkit-scrollbar { display: none; }
-  .egg-in > span:last-child, .reveal > span:last-child { min-width: 0; }
-  .film figure { flex: 0 0 auto; margin: 0; }
-  .film img { height: 130px; width: auto; border-radius: 4px; display: block; }
-  .film figcaption { font: var(--small); color: var(--gray); margin-top: 4px; width: 0; min-width: 100%; }
-  .reveal-title { all: unset; cursor: pointer; display: block; }
-  .reveal-title:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .reveal-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s ease; }
-  .reveal.open .reveal-body { grid-template-rows: 1fr; }
-  .reveal-in { overflow: hidden; min-height: 0; display: block; }
-  @media (max-width: 720px) { .film img { height: 110px; } }
-  .years strong { font: var(--label); display: block; }
-  .note { display: block; color: var(--gray); font-size: 15px; }
+  .about-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; font-size: 15px; }
+
   @media (max-width: 720px) {
+    .intro h1 { font-size: 34px; }
     .intro, .block { margin-bottom: 80px; }
+    .cap { grid-template-columns: 1fr; gap: 20px; padding: 24px 0; }
   }
 </style>

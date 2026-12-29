@@ -11,11 +11,11 @@ const workRow = (id: string) => {
 };
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
 const GROUPS = [
-  { title: 'Selected for ThermoShade', rows: ['glorify-groups', 'raiseme-portal', 'larvae-lagoon', 'turtle-buoy', 'toilet-paper-elevator', 'facilitation'].map(workRow).map((r) => r.href === '/work/turtle-buoy/' ? { ...r, image: '/work/turtle-buoy-assets/cutaway.webp' } : r) },
+  { title: 'Selected for ThermoShade', rows: ['glorify-groups', 'larvae-lagoon', 'turtle-buoy', 'toilet-paper-elevator', 'raiseme-portal', 'facilitation'].map(workRow).map((r) => r.href === '/work/turtle-buoy/' ? { ...r, image: '/work/turtle-buoy-assets/cutaway.webp' } : r) },
   { title: 'More research and strategy', rows: [workRow('designit-futures'), workRow('bureau-of-sanctioned-sketching')] },
   { title: 'More physical prototypes', rows: [workRow('room-tone'), workRow('linee'), workRow('cloffice-desk'), workRow('lume'), playRow('A Serious Fan')] },
 ];---
-<Base title="Archive, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#pilots', label: 'Pilots' }, { href: '/for/thermoshade/#work', label: 'Work' }, { href: '/for/thermoshade/archive/', label: 'Archive' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Selected projects' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/work/raiseme-portal/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/facilitation/'] }} noindex>
+<Base title="Archive, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/for/thermoshade/la-pilots/', label: 'Proposal' }, { href: '/resume.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <p class="back"><a href="/for/thermoshade/">← Selected projects</a></p>
   <h1>Archive</h1>
   <p class="lead">Field research, workshops, and the hardware I've built.</p>
