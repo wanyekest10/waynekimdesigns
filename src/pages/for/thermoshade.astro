@@ -56,6 +56,10 @@ const capabilities = [
       <li><span class="n">02</span><b>Make the case</b><p>Turn readings and quotes into case studies a buyer can trust.</p></li>
       <li><span class="n">03</span><b>Feed the product</b><p>Share what we learn with the team to shape the next panel and Oasis.</p></li>
     </ul>
+    <a class="pilot-peek" href="/for/thermoshade/la-pilots/">
+      <img src="/work/thermoshade-assets/storyboard.webp" alt="Three line drawings: interviewing a rider at a bus shelter, observing people under a park shade, and talking with a site operator" loading="lazy" />
+      <span class="peek-text"><b>Early thoughts on the LA pilots</b><span>What I'd study: perceived value, behavior, and customer experience. Open to shaping it with the team.</span><span class="go">Read the starting point →</span></span>
+    </a>
   </section>
 
   <section id="experience" class="block">
@@ -83,7 +87,6 @@ const capabilities = [
     <h2 class="section-title">The fellowship</h2>
     <p class="ask-line">I’d love to support the LA pilots as a LACI fellow. I can start in January, and I’m open to shaping the role around what the team needs most.</p>
     <p class="ask-links"><a href="mailto:waynekimdesigns@gmail.com">Email me →</a><a href="/resume-thermoshade.pdf">Resume</a></p>
-    <p class="early"><a href="/for/thermoshade/la-pilots/">Early thoughts on the LA pilots →</a></p>
   </section>
 
   <section id="about" class="block">
@@ -217,6 +220,13 @@ const capabilities = [
   .plan b { font: var(--label); display: block; margin-bottom: 6px; }
   .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
   .later { color: var(--gray); font-size: 15px; max-width: 40em; margin-top: 20px; padding-left: 12px; border-left: 2px solid var(--rule); }
+  .pilot-peek { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; align-items: center; margin-top: 40px; padding: 20px; border: 1px solid var(--rule); border-radius: 8px; color: inherit; text-decoration: none; max-width: 960px; transition: border-color .15s; }
+  .pilot-peek:hover { border-color: var(--ink); }
+  .pilot-peek img { width: 100%; display: block; margin: 0; }
+  .peek-text { display: flex; flex-direction: column; gap: 8px; }
+  .peek-text b { font: var(--label); font-size: 18px; }
+  .peek-text span { color: var(--gray); font-size: 15px; line-height: 1.5; }
+  .peek-text .go { color: var(--link, #002BBA); }
   .ask-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
   .early { margin-top: 12px; font-size: 15px; }
   .ask-links { display: flex; gap: 24px; margin-top: 16px; font-size: 16px; }
@@ -230,5 +240,6 @@ const capabilities = [
     .intro, .block { margin-bottom: 80px; }
     .cap { grid-template-columns: 1fr; gap: 20px; padding: 24px 0; }
     .plan { grid-template-columns: 1fr; gap: 20px; }
+    .pilot-peek { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
   }
 </style>
