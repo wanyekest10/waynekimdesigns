@@ -66,15 +66,15 @@ import Base from '../../../layouts/Base.astro';
   .hero h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 16px; text-wrap: balance; }
   .subtitle { color: var(--gray); max-width: 34em; }
   .sec { margin-bottom: 64px; max-width: 960px; }
-  .sec h2 { display: flex; align-items: baseline; gap: 10px; font: var(--label); font-size: 20px; letter-spacing: -0.01em; padding-top: 14px; border-top: 1px solid var(--ink); margin-bottom: 20px; }
-  .sec h2 .n { font: var(--meta); color: var(--gray); }
+  .sec h2 { display: flex; align-items: center; gap: 10px; font: var(--label); font-size: 20px; letter-spacing: -0.01em; padding-top: 14px; border-top: 1px solid var(--ink); margin-bottom: 20px; }
+  .sec h2 .n { font: var(--meta); line-height: 1; color: var(--gray); position: relative; top: 1px; }
   .body { color: var(--gray); max-width: 36em; margin-bottom: 20px; }
   .k { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
   .pair figure { margin: 0; }
   .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
   .pair figcaption, .fine { font: var(--small); color: var(--gray); margin-top: 6px; }
-  .question { font-size: 21px; line-height: 1.4; letter-spacing: -0.01em; max-width: 36em; text-wrap: pretty; padding-left: 16px; border-left: 2px solid #E07B39; }
+  .question { font-size: 21px; line-height: 1.4; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; padding-left: 16px; border-left: 2px solid #E07B39; }
   .ticks { list-style: none; max-width: 36em; }
   .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 15.5px; }
   .ticks li::before { content: ''; position: absolute; left: 2px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
