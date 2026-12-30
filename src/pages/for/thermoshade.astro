@@ -76,7 +76,7 @@ const capabilities = [
         </div>
         <div class="thumbs">
           {c.images.map((im) => (
-            <figure><img class:list={["photo", { contain: (im as any).fit === 'contain' }]} src={im.src} alt={im.alt} loading="lazy" /><figcaption>{im.caption}</figcaption></figure>
+            <figure><img class:list={["photo", "zoom", { contain: (im as any).fit === 'contain' }]} src={im.src} alt={im.alt} loading="lazy" /><figcaption>{im.caption}</figcaption></figure>
           ))}
         </div>
       </article>
