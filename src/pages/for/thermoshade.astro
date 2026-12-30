@@ -59,7 +59,7 @@ const capabilities = [
     </ul>
     <a class="pilot-peek" href="/for/thermoshade/la-pilots/">
       <img src="/work/thermoshade-assets/storyboard.webp" alt="Three line drawings: interviewing a rider at a bus shelter, observing people under a park shade, and talking with a site operator" loading="lazy" />
-      <span class="peek-text"><b>Early thoughts on the LA pilots</b><span>What I'd study: perceived value, behavior, and customer experience. Open to shaping it with the team.</span><span class="go">Read the starting point →</span></span>
+      <span class="peek-text"><b>Early thoughts on the LA pilots</b><span>What I'd study: how it feels, how people use the space, and what would convince customers to order more. Open to shaping it with the team.</span><span class="go">Read the starting point →</span></span>
     </a>
   </section>
 
@@ -190,6 +190,7 @@ const capabilities = [
   .jump-top { margin-top: 16px; font-size: 15px; }
   .dot { flex: none; margin: calc(0.8em - 3.5px) 0 0 3px; width: 7px; height: 7px; border-radius: 50%; background: #1E9E5A; box-shadow: 0 0 0 3px rgba(30,158,90,.15); }
   .block { margin-bottom: 88px; scroll-margin-top: 24px; }
+  .block > .section-title { font-size: 24px; letter-spacing: -0.015em; margin-bottom: 24px; }
   #about.block { margin-bottom: 0; }
   .more { margin-top: 8px; text-align: right; font-size: 15px; }
 
@@ -198,13 +199,13 @@ const capabilities = [
   .cap-n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
   .cap h3 { font: var(--label); font-size: 20px; letter-spacing: -0.01em; margin: 0 0 12px; }
   .cap-text :global(b) { color: var(--ink); font-weight: 500; }
-  .cap-text p { color: var(--gray); font-size: 15.5px; line-height: 1.6; }
+  .cap-text p { color: var(--gray); font-size: 16px; line-height: 1.6; }
   .cap-quote { margin: 16px 0 0; padding: 0 0 0 12px; border: 0; border-left: 2px solid #E07B39; border-radius: 0; background: none; box-shadow: none; }
   .cap-quote p { color: var(--ink); font-size: 15px; line-height: 1.5; }
   .cap-quote cite { display: block; font: var(--small); font-style: normal; color: var(--gray); margin-top: 4px; }
   .cap-links { list-style: none; padding: 0; margin-top: 16px; font-size: 15px; }
   .cap-links li { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 4px 0; }
-  .cap-links .jump { font-size: 13.5px; color: var(--gray); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .cap-links .jump { font-size: 13px; color: var(--gray); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
   .cap-links .jump:hover { color: var(--ink); }
 
   .thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; min-width: 0; align-content: start; }
@@ -219,8 +220,8 @@ const capabilities = [
   .plan { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
   .plan li { border-top: 1px solid var(--ink); padding-top: 12px; }
   .plan .n { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
-  .plan b { font: var(--label); display: block; margin-bottom: 6px; }
-  .plan p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .plan b { font: var(--label); font-size: 17px; color: var(--ink); display: block; line-height: 1.35; margin-bottom: 8px; }
+  .plan p { color: var(--gray); font-size: 16px; line-height: 1.55; }
   .later { color: var(--gray); font-size: 15px; max-width: 40em; margin-top: 20px; padding-left: 12px; border-left: 2px solid var(--rule); }
   .pilot-peek { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; align-items: center; margin-top: 40px; padding: 20px; border: 1px solid var(--rule); border-radius: 8px; color: inherit; text-decoration: none; max-width: 960px; transition: border-color .15s; }
   .pilot-peek:hover { border-color: var(--ink); }
@@ -231,7 +232,7 @@ const capabilities = [
   .peek-text .go { color: var(--link, #002BBA); }
   .ask-line { font-size: 20px; line-height: 1.45; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
   .early { margin-top: 12px; font-size: 15px; }
-  .bonus { color: var(--gray); font-size: 15.5px; line-height: 1.55; max-width: 36em; margin-top: 12px; }
+  .bonus { color: var(--gray); font-size: 16px; line-height: 1.55; max-width: 36em; margin-top: 12px; }
   .ask-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; font-size: 16px; }
 
   .about { max-width: var(--measure); margin-bottom: 20px; }
@@ -243,6 +244,7 @@ const capabilities = [
     .intro, .block { margin-bottom: 56px; }
     .cap { grid-template-columns: 1fr; gap: 20px; padding: 24px 0; }
     .plan { grid-template-columns: 1fr; gap: 20px; }
+    .block > .section-title { font-size: 21px; }
     .pilot-peek { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
   }
 </style>
