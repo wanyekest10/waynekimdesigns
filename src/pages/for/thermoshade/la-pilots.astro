@@ -70,37 +70,37 @@ import Base from '../../../layouts/Base.astro';
   .hero h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 16px; text-wrap: balance; }
   .subtitle { color: var(--gray); max-width: 34em; }
   .sec { margin-bottom: 64px; max-width: 960px; }
-  .sec h2 { display: flex; align-items: center; gap: 10px; font: var(--label); font-size: 20px; letter-spacing: -0.01em; padding-top: 14px; border-top: 1px solid var(--ink); margin-bottom: 20px; }
+  .sec h2 { display: flex; align-items: center; gap: 10px; font: var(--label); font-size: 24px; letter-spacing: -0.015em; padding-top: 16px; border-top: 1px solid var(--ink); margin-bottom: 24px; }
   .sec h2 .n { font: var(--meta); line-height: 1; color: var(--gray); position: relative; top: 1px; }
   .body { color: var(--gray); max-width: 36em; margin-bottom: 20px; }
   .k { display: block; font: var(--meta); color: var(--gray); margin-bottom: 6px; }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
   .pair figure { margin: 0; }
   .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
-  .pair figcaption, .fine { font: var(--small); color: var(--gray); margin-top: 6px; }
-  .question { font-size: 21px; line-height: 1.4; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; padding-left: 16px; border-left: 2px solid #E07B39; }
+  .pair figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
+  .question { font-size: 20px; line-height: 1.4; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; padding-left: 16px; border-left: 2px solid #E07B39; }
   .ticks { list-style: none; max-width: 36em; }
-  .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 15.5px; }
+  .ticks li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--ink); font-size: 16px; }
   .ticks li::before { content: ''; position: absolute; left: 2px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #E07B39; }
   .conds + .grid4, .diagram + .grid4 { margin-top: 8px; }
   .scenes { margin: 8px 0 24px; } .scenes img { width: 100%; display: block; }
-  .grid3 b { font: var(--label); display: block; line-height: 1.4; margin-bottom: 6px; }
+  .grid3 b { font: var(--label); font-size: 17px; color: var(--ink); display: block; line-height: 1.35; margin-bottom: 8px; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-  .two h3 { font: var(--label); font-size: 15px; margin: 0 0 10px; }
+  .two h3 { font: var(--label); font-size: 17px; margin: 0 0 12px; }
   .qs { list-style: none; padding: 0; }
-  .qs li { padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--gray); font-size: 15.5px; position: relative; }
+  .qs li { padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--gray); font-size: 16px; position: relative; }
   .qs li::before { content: '?'; position: absolute; left: 2px; top: 8px; font: var(--meta); color: #B4531A; }
   .extra { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: center; max-width: 960px; margin: 0 0 64px; padding-top: 24px; border-top: 1px solid var(--rule); }
   .extra-img { margin: 0; } .extra-img img { width: 100%; display: block; }
   .extra-img figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
   .extra h3 { font: var(--label); font-size: 17px; margin: 0 0 8px; }
-  .extra p { color: var(--gray); font-size: 15.5px; line-height: 1.55; }
+  .extra p { color: var(--gray); font-size: 16px; line-height: 1.55; }
   .season { margin-top: 28px; background: #f4f3f1; border-radius: 6px; padding: 16px 20px; max-width: 760px; }
   .season b { font: var(--label); display: block; margin-bottom: 4px; }
   .season p { color: var(--gray); font-size: 15px; }
   .grid3 { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; }
   .grid3 li { border-top: 1px solid var(--rule); padding-top: 12px; }
-  .grid3 p { color: var(--gray); font-size: 15px; line-height: 1.55; }
+  .grid3 p { color: var(--gray); font-size: 16px; line-height: 1.55; }
   .grid4 { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .grid4 li { border-top: 1px solid var(--rule); padding-top: 12px; }
   .grid4 b { font: var(--label); display: block; line-height: 1.4; }
@@ -115,7 +115,7 @@ import Base from '../../../layouts/Base.astro';
   .tools article { border-top: 1px solid var(--rule); padding-top: 12px; }
   .tools b { font: var(--label); display: block; margin-bottom: 6px; }
   .tool-art { width: 100%; max-width: 320px; display: block; margin-bottom: 12px; }
-  .fine { margin-top: 16px; max-width: 40em; }
+  .fine { font-size: 16px; line-height: 1.55; color: var(--gray); margin-top: 20px; max-width: 36em; }
   .open-end { max-width: 34em; margin: -24px 0 48px; color: var(--ink); }
   .foot { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
   @media (max-width: 720px) {
@@ -124,6 +124,7 @@ import Base from '../../../layouts/Base.astro';
     .sec { margin-bottom: 44px; }
     .sec h2 { margin-bottom: 14px; }
     .question { font-size: 18px; padding-left: 12px; }
+    .sec h2 { font-size: 21px; }
     .scenes { margin: 0 0 16px; }
     .grid3 { grid-template-columns: 1fr; gap: 12px; }
     .grid4 { grid-template-columns: 1fr 1fr; }
