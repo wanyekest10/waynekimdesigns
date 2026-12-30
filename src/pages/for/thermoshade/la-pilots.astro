@@ -23,8 +23,10 @@ import Base from '../../../layouts/Base.astro';
       <li><span class="k">Behavior</span><b>Does it change where people wait or gather?</b><p>Observation of where people stand and how long they stay.</p></li>
       <li><span class="k">Site staff and decision-makers</span><b>Is it easy to run, and what would convince them to order more?</b><p>Conversations with site staff, and with Metro and the park on how they define success.</p></li>
     </ul>
-    <p class="fine">January to April is cooler, so I'd use it to set baselines and refine a method that carries into summer.</p>
-    <p class="fine">Your <a href="https://www.getthermoshade.com/survey" target="_blank" rel="noopener">30-second comfort survey</a> is a starting point. I'd review the responses so far, then improve it in small steps, testing changes at one site first, and pair it with your panel readings.</p>
+    <div class="notes">
+      <p class="note">January to April is cooler, so I'd use it to set baselines and refine a method that carries into summer.</p>
+      <p class="note">Your <a href="https://www.getthermoshade.com/survey" target="_blank" rel="noopener">30-second comfort survey</a> is a starting point. I'd review the responses so far, then improve it in small steps, testing changes at one site first, and pair it with your panel readings.</p>
+    </div>
   </section>
 
   <section class="sec">
@@ -90,6 +92,8 @@ import Base from '../../../layouts/Base.astro';
   .qs { list-style: none; padding: 0; }
   .qs li { padding: 8px 0 8px 22px; border-top: 1px solid var(--rule); color: var(--gray); font-size: 16px; position: relative; }
   .qs li::before { content: '?'; position: absolute; left: 2px; top: 8px; font: var(--meta); color: #B4531A; }
+  .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 24px; max-width: 960px; }
+  .note { font-size: 16px; line-height: 1.55; color: var(--gray); padding-top: 12px; border-top: 1px solid var(--rule); }
   .extra { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: center; max-width: 960px; margin: 0 0 64px; padding-top: 24px; border-top: 1px solid var(--rule); }
   .extra-img { margin: 0; } .extra-img img { width: 100%; display: block; }
   .extra-img figcaption { font: var(--small); color: var(--gray); margin-top: 6px; }
@@ -129,6 +133,7 @@ import Base from '../../../layouts/Base.astro';
     .grid3 { grid-template-columns: 1fr; gap: 12px; }
     .grid4 { grid-template-columns: 1fr 1fr; }
     .two { grid-template-columns: 1fr; gap: 28px; }
+    .notes { grid-template-columns: 1fr; gap: 16px; }
     .season { margin-top: 20px; padding: 14px 16px; }
     .extra { grid-template-columns: 1fr; gap: 14px; margin-bottom: 44px; }
     .sites, .tools { grid-template-columns: 1fr; }
