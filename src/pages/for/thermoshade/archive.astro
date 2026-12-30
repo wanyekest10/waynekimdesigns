@@ -1,5 +1,5 @@
 ---
-// Archive for the ThermoShade page (/for/thermoshade/): the selected research first, then more research, hardware, and play. Unlisted.
+// Archive for the ThermoShade page (/for/thermoshade/): the selected work first, then hardware, more research, and play. Unlisted.
 import Base from '../../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import Rows from '../../../components/Rows.astro';
@@ -12,8 +12,8 @@ const workRow = (id: string) => {
 const playRow = (name: string) => experiments.find((e: any) => e.name === name)!;
 const GROUPS = [
   { title: 'Selected for ThermoShade', rows: ['glorify-groups', 'larvae-lagoon', 'raiseme-portal', 'facilitation'].map(workRow) },
-  { title: 'More research and strategy', rows: [workRow('designit-futures'), workRow('bureau-of-sanctioned-sketching')] },
   { title: 'Physical prototypes', rows: [{ ...workRow('turtle-buoy'), image: '/work/turtle-buoy-assets/cutaway.webp' }, workRow('toilet-paper-elevator'), workRow('room-tone'), workRow('linee'), workRow('cloffice-desk'), workRow('lume'), playRow('A Serious Fan')] },
+  { title: 'More research and strategy', rows: [workRow('designit-futures'), workRow('bureau-of-sanctioned-sketching')] },
   { title: 'Play', rows: [playRow('Disco Never Died'), playRow('Dear Theo, Ever Yours'), playRow('Mosaic of Memories'), playRow('Mirrored Canvas'), playRow('Tamer Kebap Eating Club')] },
 ];---
 <Base title="Archive, Wayne Kim" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#help', label: 'How I’d help' }, { href: '/for/thermoshade/#experience', label: 'Experience' }, { href: '/resume-thermoshade.pdf', label: 'Resume' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/turtle-buoy/', '/work/toilet-paper-elevator/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
