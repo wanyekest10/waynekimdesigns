@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CopyEmail from '../../components/CopyEmail.astro';
+import ThermoTabs from '../../components/ThermoTabs.astro';
 // Unlisted page for ThermoShade's pilot fellowship (Dec 2026): what I heard on the call, how I'd help, and the work that shows I can.
 // Not in search, not linked from the site.
 
@@ -34,6 +35,7 @@ const capabilities = [
 ---
 <Base title="Wayne Kim, Turning pilots into proof" tailor={{ home: '/for/thermoshade/', links: [{ href: '/for/thermoshade/#help', label: 'How I’d help' }, { href: '/for/thermoshade/la-pilots/', label: 'LA pilots' }, { href: '/for/thermoshade/#experience', label: 'Experience' }], back: { href: '/for/thermoshade/', label: '← Back to overview' }, closing: { prompt: 'Let’s make the LA pilots count.', cta: 'Email me →', href: 'mailto:waynekimdesigns@gmail.com' }, resume: '/resume-thermoshade.pdf', picks: ['/work/glorify-groups/', '/play/larvae-lagoon/', '/work/raiseme-portal/', '/work/facilitation/'] }} noindex>
   <header class="intro">
+    <ThermoTabs current="overview" />
     <h1 class="brush" aria-label="Turning pilots into proof">Turning pilots into proof</h1>
     <p class="method">I design field studies, run them on site, and turn what I find into evidence a team can act on.</p>
     <p class="status"><span class="dot" aria-hidden="true"></span><span>Exploring a fellowship with ThermoShade</span></p>

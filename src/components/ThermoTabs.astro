@@ -1,0 +1,15 @@
+---
+// Two-page switcher for the ThermoShade pages: shows there are two pages and links between them.
+const { current } = Astro.props as { current: 'overview' | 'pilots' };
+---
+<nav class="ts-tabs" aria-label="ThermoShade pages">
+  <a href="/for/thermoshade/" aria-current={current === 'overview' ? 'page' : undefined}><span class="n">1</span>Overview</a>
+  <a href="/for/thermoshade/la-pilots/" aria-current={current === 'pilots' ? 'page' : undefined}><span class="n">2</span>LA pilots: a starting point</a>
+</nav>
+<style>
+  .ts-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--rule); border-radius: 999px; margin-bottom: 32px; }
+  .ts-tabs a { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 14px; color: var(--gray); text-decoration: none; transition: background .15s, color .15s; }
+  .ts-tabs a:hover { color: var(--ink); background: #f4f3f1; }
+  .ts-tabs a[aria-current="page"] { background: var(--ink); color: #fff; }
+  .ts-tabs .n { font: var(--meta); font-size: 11px; opacity: .7; }
+</style>
