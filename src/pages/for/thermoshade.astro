@@ -38,7 +38,13 @@ const capabilities = [
     <ThermoTabs current="overview" />
     <h1 class="brush" aria-label="Turning pilots into proof">Turning pilots into proof</h1>
     <p class="method">I design field studies, run them on site, and turn what I find into evidence a team can act on.</p>
-    <p class="status"><span class="dot" aria-hidden="true"></span><span>Exploring a fellowship with ThermoShade</span></p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Research fellow, LA pilots <span class="soft">(exploring)</span></dd></div>
+      <div><dt>Timing</dt><dd>Flexible, from January</dd></div>
+      <div><dt>Focus</dt><dd><span class="tag">Research</span><span class="tag">Stakeholders</span><span class="tag">Case studies</span></dd></div>
+      <div><dt>Sites</dt><dd>Bus shelter and Oasis at the park</dd></div>
+      <div><dt>Plan</dt><dd><a href="/for/thermoshade/la-pilots/">LA pilots: a starting point →</a></dd></div>
+    </dl>
   </header>
 
   <section id="heard" class="block">
@@ -190,6 +196,12 @@ const capabilities = [
   .status { display: flex; align-items: flex-start; gap: 8px; font: var(--meta); letter-spacing: -0.02em; color: var(--gray); margin-top: 24px; }
   .hello { font-size: 15px; color: var(--gray); max-width: 34em; margin-bottom: 28px; padding-left: 12px; border-left: 2px solid #E07B39; }
   .jump-top { margin-top: 16px; font-size: 15px; }
+  .facts { margin-top: 28px; max-width: 480px; border-top: 1px solid var(--rule); }
+  .facts div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .facts dt { font-size: 14px; color: var(--gray); }
+  .facts dd { margin: 0; font-size: 15px; color: var(--ink); display: flex; flex-wrap: wrap; gap: 6px; }
+  .facts .soft { color: var(--gray); }
+  .facts .tag { font-size: 13px; padding: 2px 8px; border-radius: 4px; background: #f1f0ee; }
   .dot { flex: none; margin: calc(0.8em - 3.5px) 0 0 3px; width: 7px; height: 7px; border-radius: 50%; background: #1E9E5A; box-shadow: 0 0 0 3px rgba(30,158,90,.15); }
   .block { margin-bottom: 88px; scroll-margin-top: 24px; }
   .block > .section-title { font-size: 24px; letter-spacing: -0.015em; margin-bottom: 24px; }
